@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T04:20:51Z",
+  "generated_at": "2026-11-30T08:55:56Z",
   "season": 2026,
   "week": 12,
   "schedule": {
     "games": 16,
     "from": "2026-11-25",
     "to": "2026-11-30",
-    "played": 14,
+    "played": 15,
     "kickoffs": [
       "13:00",
       "15:00",
@@ -19,10 +19,10 @@
     ]
   },
   "clocks": {
-    "research_as_of": "2026-11-30T04:20:51Z",
+    "research_as_of": "2026-11-30T08:55:56Z",
     "injuries_as_of": "week 12",
-    "roster_as_of": "2026-11-29T07:02:12Z",
-    "schedule_as_of": "2026-11-30T03:35:20Z"
+    "roster_as_of": "2026-11-30T07:04:39Z",
+    "schedule_as_of": "2026-11-30T07:45:19Z"
   },
   "injury_report": {
     "status": "PUBLISHED",
@@ -3247,7 +3247,7 @@
   },
   "jobs": {
     "status": "PUBLISHED",
-    "effective_at": "2026-11-29T07:01:16Z",
+    "effective_at": "2026-11-30T07:01:16Z",
     "teams": 32,
     "kickers": {
       "ARI": {
@@ -3343,10 +3343,12 @@
         "competition": []
       },
       "KC": {
-        "player_id": "00-0033303",
-        "player_name": "Harrison Butker",
-        "contested": false,
-        "competition": []
+        "player_id": "00-0029597",
+        "player_name": "Justin Tucker",
+        "contested": true,
+        "competition": [
+          "Harrison Butker"
+        ]
       },
       "LAC": {
         "player_id": "00-0037224",
@@ -15596,16 +15598,16 @@
     {
       "source": "injuries_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-11-29T07:01:04Z",
+      "retrieved_at": "2026-11-30T07:01:15Z",
       "status": "OK",
       "rows": 3834
     },
     {
       "source": "depth_charts_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-11-29T07:01:25Z",
+      "retrieved_at": "2026-11-30T07:01:25Z",
       "status": "OK",
-      "rows": 860213
+      "rows": 862617
     },
     {
       "source": "snap_counts_2026.parquet",
@@ -15630,8 +15632,14 @@
   "diff": {
     "against": "2026-11-29.json",
     "new": [],
-    "changed": [],
+    "changed": [
+      {
+        "key": "K:KC",
+        "was": "Harrison Butker",
+        "now": "Justin Tucker"
+      }
+    ],
     "removed": [],
-    "unchanged": 385
+    "unchanged": 384
   }
 }
