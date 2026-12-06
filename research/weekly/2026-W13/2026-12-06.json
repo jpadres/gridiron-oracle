@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:16:46Z",
+  "generated_at": "2026-12-06T13:33:29Z",
   "season": 2026,
   "week": 13,
   "schedule": {
@@ -16,10 +16,10 @@
     ]
   },
   "clocks": {
-    "research_as_of": "2026-12-06T03:16:46Z",
+    "research_as_of": "2026-12-06T13:33:29Z",
     "injuries_as_of": "week 13",
-    "roster_as_of": "2026-12-05T07:01:56Z",
-    "schedule_as_of": "2026-12-06T03:15:19Z"
+    "roster_as_of": "2026-12-06T07:02:57Z",
+    "schedule_as_of": "2026-12-06T13:15:19Z"
   },
   "injury_report": {
     "status": "PUBLISHED",
@@ -597,7 +597,7 @@
         "gsis_id": "00-0040738",
         "full_name": "Demetrius Knight Jr.",
         "position": "LB",
-        "report_status": "Questionable",
+        "report_status": "Out",
         "report_primary_injury": "Knee",
         "practice_status": "Limited Participation in Practice"
       },
@@ -660,8 +660,8 @@
         "gsis_id": "00-0040663",
         "full_name": "Harold Fannin Jr.",
         "position": "TE",
-        "report_status": "Questionable",
-        "report_primary_injury": "Concussion",
+        "report_status": null,
+        "report_primary_injury": null,
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -716,15 +716,15 @@
         "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "DAL",
         "gsis_id": "00-0037801",
         "full_name": "KaVontae Turpin",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Toe",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -732,8 +732,8 @@
         "gsis_id": "00-0038041",
         "full_name": "Jake Ferguson",
         "position": "TE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -741,8 +741,8 @@
         "gsis_id": "00-0038731",
         "full_name": "TJ Bass",
         "position": "G",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -750,8 +750,8 @@
         "gsis_id": "00-0039062",
         "full_name": "Jonathan Mingo",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Ankle",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -759,8 +759,8 @@
         "gsis_id": "00-0040007",
         "full_name": "Tyler Booker",
         "position": "G",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Ankle",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -786,8 +786,8 @@
         "gsis_id": "00-0040880",
         "full_name": "LT Overton",
         "position": "DT",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Shoulder",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -797,15 +797,15 @@
         "position": "WR",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "DAL",
         "gsis_id": "00-0041537",
         "full_name": "Malachi Lawrence",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Ankle",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -894,7 +894,7 @@
         "gsis_id": "00-0037197",
         "full_name": "Isiah Pacheco",
         "position": "RB",
-        "report_status": "Questionable",
+        "report_status": "Out",
         "report_primary_injury": "Back",
         "practice_status": "Full Participation in Practice"
       },
@@ -2505,8 +2505,8 @@
         "gsis_id": "00-0041396",
         "full_name": "Gennings Dunker",
         "position": "G",
-        "report_status": "Questionable",
-        "report_primary_injury": "Knee",
+        "report_status": null,
+        "report_primary_injury": null,
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -2516,7 +2516,7 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "SEA",
@@ -2525,15 +2525,15 @@
         "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "SEA",
         "gsis_id": "00-0032387",
         "full_name": "Jarran Reed",
         "position": "DT",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Toe",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2543,7 +2543,7 @@
         "position": "WR",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "SEA",
@@ -2561,7 +2561,7 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "SEA",
@@ -2570,15 +2570,15 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "SEA",
         "gsis_id": "00-0037812",
         "full_name": "Abraham Lucas",
         "position": "T",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Ankle",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2613,8 +2613,8 @@
         "gsis_id": "00-0039020",
         "full_name": "Anthony Bradford",
         "position": "G",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2649,8 +2649,8 @@
         "gsis_id": "00-0041512",
         "full_name": "Jadarian Price",
         "position": "RB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -3191,11 +3191,11 @@
     ],
     "teams_expected": 28,
     "teams_pending": [],
-    "with_designation": 151
+    "with_designation": 160
   },
   "jobs": {
     "status": "PUBLISHED",
-    "effective_at": "2026-12-05T07:00:59Z",
+    "effective_at": "2026-12-06T07:01:03Z",
     "teams": 32,
     "kickers": {
       "ARI": {
@@ -18332,16 +18332,16 @@
     {
       "source": "injuries_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-05T07:01:02Z",
+      "retrieved_at": "2026-12-06T07:01:07Z",
       "status": "OK",
       "rows": 4182
     },
     {
       "source": "depth_charts_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-05T07:01:07Z",
+      "retrieved_at": "2026-12-06T07:01:14Z",
       "status": "OK",
-      "rows": 874534
+      "rows": 876954
     },
     {
       "source": "snap_counts_2026.parquet",
@@ -18366,8 +18366,84 @@
   "diff": {
     "against": "2026-12-05.json",
     "new": [],
-    "changed": [],
+    "changed": [
+      {
+        "key": "CIN:Demetrius Knight Jr.",
+        "was": "Questionable",
+        "now": "Out"
+      },
+      {
+        "key": "CLE:Harold Fannin Jr.",
+        "was": "Questionable",
+        "now": "None"
+      },
+      {
+        "key": "DAL:KaVontae Turpin",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "DAL:Jake Ferguson",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "DAL:TJ Bass",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "DAL:Jonathan Mingo",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "DAL:Tyler Booker",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "DAL:LT Overton",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "DAL:Malachi Lawrence",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "DET:Isiah Pacheco",
+        "was": "Questionable",
+        "now": "Out"
+      },
+      {
+        "key": "PIT:Gennings Dunker",
+        "was": "Questionable",
+        "now": "None"
+      },
+      {
+        "key": "SEA:Jarran Reed",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "SEA:Abraham Lucas",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "SEA:Anthony Bradford",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "SEA:Jadarian Price",
+        "was": "None",
+        "now": "Out"
+      }
+    ],
     "removed": [],
-    "unchanged": 380
+    "unchanged": 365
   }
 }
