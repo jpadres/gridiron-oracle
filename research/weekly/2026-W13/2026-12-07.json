@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T03:32:18Z",
+  "generated_at": "2026-12-07T04:22:28Z",
   "season": 2026,
   "week": 13,
   "schedule": {
     "games": 14,
     "from": "2026-12-03",
     "to": "2026-12-07",
-    "played": 12,
+    "played": 13,
     "kickoffs": [
       "13:00",
       "16:05",
@@ -16,10 +16,10 @@
     ]
   },
   "clocks": {
-    "research_as_of": "2026-12-07T03:32:18Z",
+    "research_as_of": "2026-12-07T04:22:28Z",
     "injuries_as_of": "week 13",
     "roster_as_of": "2026-12-06T07:02:57Z",
-    "schedule_as_of": "2026-12-07T03:15:19Z"
+    "schedule_as_of": "2026-12-07T04:13:29Z"
   },
   "injury_report": {
     "status": "PUBLISHED",
