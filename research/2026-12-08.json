@@ -4,47 +4,23 @@
  "items": [
   {
    "beat": "Feeds",
-   "team": "CLE",
+   "team": "LAR",
    "players": [
-    "Deshaun Watson",
-    "Shedeur Sanders"
+    "Matthew Stafford"
    ],
-   "headline": "The Browns’ Shedeur Sanders Era is here and it looks … promising?",
-   "summary": "With Deshaun Watson almost certainly gone for good, it was time for a new quarterback to step up in Cleveland. The early results are encouraging",
-   "published": "2026-12-07T08:30:18Z",
-   "published_at": "2026-12-07T08:30:18Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
+   "headline": "Matthew Stafford’s legacy comes down to next 5 games",
+   "summary": "The next 5 games could determine if Rams’ Matthew Stafford is one of the best quarterbacks of all time",
+   "published": "2026-12-08T18:45:10Z",
+   "published_at": "2026-12-08T18:45:10Z",
+   "first_seen_at": "2026-12-08T18:59:11+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "sports.yahoo.com",
-     "title": "The Browns’ Shedeur Sanders Era is here and it looks … promising?",
-     "url": "https://sports.yahoo.com/nfl/articles/browns-shedeur-sanders-era-looks-083018727.html"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "SF",
-   "players": [
-    "Brock Purdy",
-    "George Kittle"
-   ],
-   "headline": "‘Makes All That Money Now… Must Be Nice,’ ‘I’m Not a $50 Million QB’ — George Kittle Teases Brock Purdy for Taking Private Jet to 49ers-Giants",
-   "summary": "",
-   "published": "2026-12-07T06:32:14Z",
-   "published_at": "2026-12-07T06:32:14Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "profootballnetwork.com",
-     "title": "‘Makes All That Money Now… Must Be Nice,’ ‘I’m Not a $50 Million QB’ — George Kittle Teases Brock Purdy for Taking Private Jet to 49ers-Giants",
-     "url": "https://www.profootballnetwork.com/george-kittle-teases-brock-purdy-private-jet-49ers-giants"
+     "title": "Matthew Stafford’s legacy comes down to next 5 games",
+     "url": "https://sports.yahoo.com/nfl/articles/matthew-stafford-legacy-comes-down-184510082.html"
     }
    ]
   },
@@ -54,129 +30,19 @@
    "players": [
     "Shedeur Sanders"
    ],
-   "headline": "‘Dad Did Have a Tough Year,’ ‘I’m Sure That Made Him Smile’ — Shedeur Sanders Explains Deion Sanders-Style High-Step in Browns Win",
+   "headline": "‘Shedeur (Sanders) Has Handled a Whole Lot’ — Browns Star Wins Cowboys Legend’s Respect After Powering Cleveland’s Win Over Bengals",
    "summary": "",
-   "published": "2026-12-07T06:10:05Z",
-   "published_at": "2026-12-07T06:10:05Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
+   "published": "2026-12-08T18:23:19Z",
+   "published_at": "2026-12-08T18:23:19Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "profootballnetwork.com",
-     "title": "‘Dad Did Have a Tough Year,’ ‘I’m Sure That Made Him Smile’ — Shedeur Sanders Explains Deion Sanders-Style High-Step in Browns Win",
-     "url": "https://www.profootballnetwork.com/shedeur-sanders-deion-sanders-high-step-tribute-browns-bengals"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "CLE",
-   "players": [
-    "Shedeur Sanders"
-   ],
-   "headline": "‘It’s Quite Contagious,’ ‘Keep Going’ — Shedeur Sanders Gets Rare Double Endorsement From Mike Tomlin and LeBron James After Big Browns Win",
-   "summary": "",
-   "published": "2026-12-07T05:58:00Z",
-   "published_at": "2026-12-07T05:58:00Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "profootballnetwork.com",
-     "title": "‘It’s Quite Contagious,’ ‘Keep Going’ — Shedeur Sanders Gets Rare Double Endorsement From Mike Tomlin and LeBron James After Big Browns Win",
-     "url": "https://www.profootballnetwork.com/mike-tomlin-lebron-james-shedeur-sanders-browns-bengals"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "BUF",
-   "players": [
-    "Josh Allen"
-   ],
-   "headline": "‘Josh Allen Might Be Overrated’ — Former Chiefs Super Bowl Champ Joins NFL World in Calling Out Bills Star’s ‘Regression’ After Week 13 Loss",
-   "summary": "",
-   "published": "2026-12-07T05:43:44Z",
-   "published_at": "2026-12-07T05:43:44Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "profootballnetwork.com",
-     "title": "‘Josh Allen Might Be Overrated’ — Former Chiefs Super Bowl Champ Joins NFL World in Calling Out Bills Star’s ‘Regression’ After Week 13 Loss",
-     "url": "https://www.profootballnetwork.com/former-chiefs-champ-joins-nfl-world-criticizing-josh-allen-regression"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "WAS",
-   "players": [
-    "Stefon Diggs"
-   ],
-   "headline": "‘Can’t Say That to the Media’ — Ex-NFL RB ‘Wouldn’t Be Surprised’ If Commanders Release Stefon Diggs After WR’s No-Holds-Barred Assessment",
-   "summary": "",
-   "published": "2026-12-07T05:26:41Z",
-   "published_at": "2026-12-07T05:26:41Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "profootballnetwork.com",
-     "title": "‘Can’t Say That to the Media’ — Ex-NFL RB ‘Wouldn’t Be Surprised’ If Commanders Release Stefon Diggs After WR’s No-Holds-Barred Assessment",
-     "url": "https://www.profootballnetwork.com/stefon-diggs-josh-harris-commanders-titans-comments"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "CLE",
-   "players": [
-    "Shedeur Sanders"
-   ],
-   "headline": "‘It Doesn’t Feel As Bad’ — Bengals Legend Shares Unexpected Reaction After Loss to Shedeur Sanders-Led Browns",
-   "summary": "",
-   "published": "2026-12-07T05:13:19Z",
-   "published_at": "2026-12-07T05:13:19Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "profootballnetwork.com",
-     "title": "‘It Doesn’t Feel As Bad’ — Bengals Legend Shares Unexpected Reaction After Loss to Shedeur Sanders-Led Browns",
-     "url": "https://www.profootballnetwork.com/bengals-legend-reaction-loss-shedeur-sanders-led-browns"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "BUF",
-   "players": [
-    "Keon Coleman"
-   ],
-   "headline": "Keon Coleman inactive due to disciplinary reasons in Week 13",
-   "summary": "Buffalo Bills wide receiver Keon Coleman was inactive for the Week 13 game against the New England Patriots due to disciplinary reasons",
-   "published": "2026-12-07T04:58:55Z",
-   "published_at": "2026-12-07T04:58:55Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "title": "Keon Coleman inactive due to disciplinary reasons in Week 13",
-     "url": "https://sports.yahoo.com/nfl/articles/keon-coleman-inactive-due-disciplinary-045855048.html"
+     "title": "‘Shedeur (Sanders) Has Handled a Whole Lot’ — Browns Star Wins Cowboys Legend’s Respect After Powering Cleveland’s Win Over Bengals",
+     "url": "https://www.profootballnetwork.com/shedeur-sanders-browns-star-legends-respect"
     }
    ]
   },
@@ -184,198 +50,43 @@
    "beat": "Feeds",
    "team": "PHI",
    "players": [
-    "Jalen Hurts"
+    "DeVonta Smith"
    ],
-   "headline": "‘Completely Detached From Reality,’ ‘Stop Letting the Strong Arm Fool You’ — Eagles Fans Rip Asante Samuel for Claiming ‘Joe Milton Is Better Than Jalen Hurts’",
+   "headline": "Week 14 fantasy wide receiver rankings: Top WR streamers, starts",
+   "summary": "After missing five games earlier in the season due to injury, Eagles WR DeVonta Smith is back and playing at a high level. See where he ranks this week.",
+   "published": "2026-12-08T18:19:00Z",
+   "published_at": "2026-12-08T18:19:00Z",
+   "first_seen_at": "2026-12-08T18:59:11+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Week 14 fantasy wide receiver rankings: Top WR streamers, starts",
+     "url": "https://sports.yahoo.com/fantasy/articles/week-14-fantasy-wide-receiver-181900348.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "Dak Prescott"
+   ],
+   "headline": "‘Get This Man a Defense, Please’ — Cowboys Fans Take Notice As Dak Prescott Weighs Whether the Clock Is Ticking on His Career",
    "summary": "",
-   "published": "2026-12-07T04:39:57Z",
-   "published_at": "2026-12-07T04:39:57Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
+   "published": "2026-12-08T18:10:10Z",
+   "published_at": "2026-12-08T18:10:10Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "profootballnetwork.com",
-     "title": "‘Completely Detached From Reality,’ ‘Stop Letting the Strong Arm Fool You’ — Eagles Fans Rip Asante Samuel for Claiming ‘Joe Milton Is Better Than Jalen Hurts’",
-     "url": "https://www.profootballnetwork.com/eagles-fans-rip-asante-samuel-joe-milton-better-than-jalen-hurts"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "BUF",
-   "players": [
-    "Dalton Kincaid"
-   ],
-   "headline": "Dalton Kincaid records TD in Week 13 vs. Patriots",
-   "summary": "Buffalo Bills tight end Dalton Kincaid posted four receptions for 41 yards and a touchdown in Week 13",
-   "published": "2026-12-07T04:37:34Z",
-   "published_at": "2026-12-07T04:37:34Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "title": "Dalton Kincaid records TD in Week 13 vs. Patriots",
-     "url": "https://sports.yahoo.com/nfl/articles/dalton-kincaid-records-td-week-043734674.html"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "BUF",
-   "players": [
-    "James Cook"
-   ],
-   "headline": "James Cook III extends scoring streak to 11 games",
-   "summary": "Buffalo Bills running back James Cook III rushed 15 times for 53 yards and a touchdown in Week 13, extending scoring streak to 11 games.",
-   "published": "2026-12-07T04:23:02Z",
-   "published_at": "2026-12-07T04:23:02Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "title": "James Cook III extends scoring streak to 11 games",
-     "url": "https://sports.yahoo.com/nfl/articles/james-cook-iii-extends-scoring-042302589.html"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "BUF",
-   "players": [
-    "Josh Allen"
-   ],
-   "headline": "Josh Allen tosses two TDs in Week 13 vs. Patriots",
-   "summary": "Buffalo Bills quarterback Josh Allen completed 18 of 31 passes for 217 yards, two touchdowns and one interception in Week 13",
-   "published": "2026-12-07T04:17:26Z",
-   "published_at": "2026-12-07T04:17:26Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "title": "Josh Allen tosses two TDs in Week 13 vs. Patriots",
-     "url": "https://sports.yahoo.com/nfl/articles/josh-allen-tosses-two-tds-041726939.html"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "BUF",
-   "players": [
-    "Keon Coleman"
-   ],
-   "headline": "Bills WR Keon Coleman says there's 'no trust lost' after healthy scratch, Joe Brady says 'disciplinary' benching came after 'accidental' misstep",
-   "summary": "Coleman, who has dealt with disciplinary lapses in the past, told reporters that a 'different issue' led to him being inactive in the loss to the Patriots.",
-   "published": "2026-12-07T03:33:40Z",
-   "published_at": "2026-12-07T03:33:40Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "title": "Bills WR Keon Coleman says there's 'no trust lost' after healthy scratch, Joe Brady says 'disciplinary' benching came after 'accidental' misstep",
-     "url": "https://sports.yahoo.com/nfl/article/bills-wr-keon-coleman-says-theres-no-trust-lost-after-healthy-scratch-joe-brady-says-disciplinary-benching-came-after-accidental-misstep-033340668.html"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "BUF",
-   "players": [
-    "Josh Allen"
-   ],
-   "headline": "‘What Happened to the Game We Love?’ ‘Horrible’ — Terrell Owens, Ex-NFL Players Rip Controversial Call Benefiting Josh Allen in Bills-Patriots",
-   "summary": "",
-   "published": "2026-12-07T03:29:06Z",
-   "published_at": "2026-12-07T03:29:06Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "profootballnetwork.com",
-     "title": "‘What Happened to the Game We Love?’ ‘Horrible’ — Terrell Owens, Ex-NFL Players Rip Controversial Call Benefiting Josh Allen in Bills-Patriots",
-     "url": "https://www.profootballnetwork.com/terrell-owens-ex-nfl-players-rip-controversial-bills-patriots-call-josh-allen"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "MIN",
-   "players": [
-    "Justin Jefferson"
-   ],
-   "headline": "Justin Jefferson 'Gets His Juice' Back Against Panthers, Helps Vikings Rack Up 499 Yards",
-   "summary": "",
-   "published": "2026-12-07T03:26:47Z",
-   "published_at": "2026-12-07T03:26:47Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "MIN official",
-     "title": "Justin Jefferson 'Gets His Juice' Back Against Panthers, Helps Vikings Rack Up 499 Yards",
-     "url": "https://www.vikings.com/news/justin-jefferson-gets-juice-back-rack-up-499-yards-panthers"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": null,
-   "players": [
-    "Josh Allen",
-    "Tommy DeVito"
-   ],
-   "headline": "'Gutty' Tommy DeVito keeps Patriots' playoff hopes alive by outdueling Josh Allen",
-   "summary": "Tommy DeVito displayed grit and poise during the Patriots' 26-24 win over the AFC-leading Bills to keep New England's playoff hopes alive.",
-   "published": "2026-12-07T03:25:33Z",
-   "published_at": "2026-12-07T03:25:33Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "title": "'Gutty' Tommy DeVito keeps Patriots' playoff hopes alive by outdueling Josh Allen",
-     "url": "https://sports.yahoo.com/nfl/articles/gutty-tommy-devito-keeps-patriots-032533159.html"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "MIN",
-   "players": [
-    "Justin Jefferson"
-   ],
-   "headline": "Justin Jefferson answers critics with 219-yard masterpiece in Vikings' win: 'I feel like myself again'",
-   "summary": "Justin Jefferson erupted for 13 catches, 219 yards and a touchdown, leading the Vikings past the Panthers and reminding the NFL why he's one of the league's most feared receivers",
-   "published": "2026-12-07T03:03:22Z",
-   "published_at": "2026-12-07T03:03:22Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "cbssports.com",
-     "title": "Justin Jefferson answers critics with 219-yard masterpiece in Vikings' win: 'I feel like myself again'",
-     "url": "https://www.cbssports.com/nfl/news/justin-jefferson-stats-vikings-panthers-2026"
+     "title": "‘Get This Man a Defense, Please’ — Cowboys Fans Take Notice As Dak Prescott Weighs Whether the Clock Is Ticking on His Career",
+     "url": "https://www.profootballnetwork.com/cowboys-fans-notice-dak-prescott-career-clock-ticking"
     }
    ]
   },
@@ -385,42 +96,129 @@
    "players": [
     "Malik Nabers"
    ],
-   "headline": "‘An Immature Child,’ ‘Gotta Grow Up’ — NFL Fans Call Out Malik Nabers for Defending His Sideline Outburst During Giants’ Loss to 49ers",
+   "headline": "Hall of Fame WR: Malik Nabers’ sideline tirade ‘totally out of line’",
+   "summary": "Michaal Irvin is taking New York Giants’ wide receiver Malik Nabers to task for his sideline tirade aimed at quarterback J.J. McCarthy during Sunday’s game against the San Francisco 49ers. “I don’t like what Malik Nabers is doing, because this is about, seems like to me, social media, and I can’t keep seeing, ‘Well, I’m […]",
+   "published": "2026-12-08T17:55:14Z",
+   "published_at": "2026-12-08T17:55:14Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "bigblueview.com",
+     "title": "Hall of Fame WR: Malik Nabers’ sideline tirade ‘totally out of line’",
+     "url": "https://www.bigblueview.com/new-york-giants-discussion/183246/hall-of-fame-wr-malik-nabers-sideline-tirade-totally-out-of-line"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "Dak Prescott"
+   ],
+   "headline": "Pic 6: Cowboys' run defense, blitz pickup woes continue vs. Seahawks",
+   "summary": "News and notes from the Cowboys' 36-10 loss to the Seahawks on Monday night, including Seattle's ability to run the football efficiently and bring the heat on Dak Prescott and Dallas' offense to throw them off course.",
+   "published": "2026-12-08T17:51:09Z",
+   "published_at": "2026-12-08T17:51:09Z",
+   "first_seen_at": "2026-12-08T18:59:07+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "DAL official",
+     "title": "Pic 6: Cowboys' run defense, blitz pickup woes continue vs. Seahawks",
+     "url": "https://www.dallascowboys.com/news/pic-6-cowboys-run-defense-blitz-pickup-woes-continue-vs-seahawks"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Jahmyr Gibbs"
+   ],
+   "headline": "NFL Week 14 power rankings: Detroit Lions remain in top 8 after positive injury reports",
+   "summary": "The Detroit Lions (9-3) got back to their winning ways in Atlanta, but injuries continue to mount, as two more superstars were injured against the Falcons. Fortunately, the news was relatively positive for the Lions: Penei Sewell is expected to miss about six weeks and could be ready for the playoffs, while Jahmyr Gibbs is […]",
+   "published": "2026-12-08T17:48:38Z",
+   "published_at": "2026-12-08T17:48:38Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "prideofdetroit.com",
+     "title": "NFL Week 14 power rankings: Detroit Lions remain in top 8 after positive injury reports",
+     "url": "https://www.prideofdetroit.com/detroit-lions-news/184170/nfl-week-14-power-rankings-detroit-lions-remain-in-top-8-after-positive-injury-reports"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders"
+   ],
+   "headline": "‘ESPN Should Be Embarrassed,’ ‘Nobody Has Worse Predictions’ — NFL Fans Roast Dan Orlovsky Over Shedeur Sanders-Browns Take",
    "summary": "",
-   "published": "2026-12-07T02:57:18Z",
-   "published_at": "2026-12-07T02:57:18Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
+   "published": "2026-12-08T17:18:58Z",
+   "published_at": "2026-12-08T17:18:58Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "profootballnetwork.com",
-     "title": "‘An Immature Child,’ ‘Gotta Grow Up’ — NFL Fans Call Out Malik Nabers for Defending His Sideline Outburst During Giants’ Loss to 49ers",
-     "url": "https://www.profootballnetwork.com/nfl-fans-call-out-malik-nabers-sideline-outburst-giants-loss-49ers"
+     "title": "‘ESPN Should Be Embarrassed,’ ‘Nobody Has Worse Predictions’ — NFL Fans Roast Dan Orlovsky Over Shedeur Sanders-Browns Take",
+     "url": "https://www.profootballnetwork.com/espn-should-be-embarrassed-nobody-has-worse-predictions-nfl-fans-roast-dan-orlovsky-over-shedeur-sanders-browns-take"
     }
    ]
   },
   {
    "beat": "Feeds",
-   "team": "NO",
+   "team": "CHI",
    "players": [
-    "Travis Etienne",
-    "Spencer Rattler"
+    "Caleb Williams"
    ],
-   "headline": "Postgame Quotes: Green Bay Packers vs. New Orleans Saints | 2026 NFL Week 13",
-   "summary": "Quotes from Kellen Moore, QB Spencer Rattler, RB Travis Etienne Jr., EDGE Anfernee Jennings, LB Pete Werner",
-   "published": "2026-12-07T02:32:10Z",
-   "published_at": "2026-12-07T02:32:10Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
+   "headline": "‘Will Not Have Them as the Best Team’ — NFL Analyst Picks NFC West Champs Over Bears, Calls Caleb Williams and Co. the ‘Scariest’ Team",
+   "summary": "",
+   "published": "2026-12-08T17:06:59Z",
+   "published_at": "2026-12-08T17:06:59Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
-     "outlet": "NO official",
-     "title": "Postgame Quotes: Green Bay Packers vs. New Orleans Saints | 2026 NFL Week 13",
-     "url": "https://www.neworleanssaints.com/news/green-bay-packers-vs-new-orleans-saints-2026-week-13-postgame-quotes"
+     "outlet": "profootballnetwork.com",
+     "title": "‘Will Not Have Them as the Best Team’ — NFL Analyst Picks NFC West Champs Over Bears, Calls Caleb Williams and Co. the ‘Scariest’ Team",
+     "url": "https://www.profootballnetwork.com/analyst-picks-nfc-west-champs-bears"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "IND",
+   "players": [
+    "Keenan Allen"
+   ],
+   "headline": "How the 49ers trade deadline plan has gone perfectly through 1 month",
+   "summary": "A month ago, the San Francisco 49ers made a pair of trades at the deadline, landing both Keenan Allen and DeForest Buckner from the Indianapolis Colts, sending sixth and fourth-round picks in their respective deals. Seeking help at receiver and defensive line amid their injuries, the 49ers found familiarity with Buckner and a consistent route-runner […]",
+   "published": "2026-12-08T17:05:27Z",
+   "published_at": "2026-12-08T17:05:27Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "How the 49ers trade deadline plan has gone perfectly through 1 month",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-news/166955/san-francisco-49ers-news-how-trade-deadline-plan-has-gone-perfectly-through-1-month-kyle-shanahan"
     }
    ]
   },
@@ -428,110 +226,43 @@
    "beat": "Feeds",
    "team": "ARI",
    "players": [
-    "Kedon Slovis"
+    "Trey McBride"
    ],
-   "headline": "Kedon Slovis, Cardinals Feeling The Brotherly Love After Dramatic Win Over Eagles",
-   "summary": "Furious fourth-quarter comeback provides 39-38 win",
-   "published": "2026-12-07T02:20:00Z",
-   "published_at": "2026-12-07T02:20:00Z",
-   "first_seen_at": "2026-12-07T08:52:26+00:00",
+   "headline": "Trey McBride NFL Top 10 Overall In Early Pro Bowl Voting",
+   "summary": "Baker, Gillikin also are in top 10 at position",
+   "published": "2026-12-08T16:34:17Z",
+   "published_at": "2026-12-08T16:34:17Z",
+   "first_seen_at": "2026-12-08T18:59:06+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "ARI official",
-     "title": "Kedon Slovis, Cardinals Feeling The Brotherly Love After Dramatic Win Over Eagles",
-     "url": "https://www.azcardinals.com/news/cardinals-feeling-the-brotherly-love-after-dramatic-win-over-eagles"
+     "title": "Trey McBride NFL Top 10 Overall In Early Pro Bowl Voting",
+     "url": "https://www.azcardinals.com/news/trey-mcbride-nfl-top-10-overall-in-early-pro-bowl-voting"
     }
    ]
   },
   {
    "beat": "Feeds",
-   "team": "NO",
+   "team": "DAL",
    "players": [
-    "Travis Etienne",
-    "Audric Estime"
+    "Dak Prescott"
    ],
-   "headline": "Postgame Notes: Green Bay Packers vs. New Orleans Saints | 2026 NFL Week 13",
-   "summary": "Travis Etienne Jr. and Audric Estimé each topped 100 rushing yards as the Saints ran for 246 yards against Green Bay",
-   "published": "2026-12-07T01:56:43Z",
-   "published_at": "2026-12-07T01:56:43Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "NO official",
-     "title": "Postgame Notes: Green Bay Packers vs. New Orleans Saints | 2026 NFL Week 13",
-     "url": "https://www.neworleanssaints.com/news/green-bay-packers-vs-new-orleans-saints-2026-week-13-postgame-notes"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "CLE",
-   "players": [
-    "Shedeur Sanders"
-   ],
-   "headline": "Week 13 overreactions: Shedeur Sanders the Browns' answer at QB? Packers playoff-bound?",
-   "summary": "Plus, the temperature rises on one hot-seat coach",
-   "published": "2026-12-07T01:48:03Z",
-   "published_at": "2026-12-07T01:48:03Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
+   "headline": "What could have been: How Cowboys' defense has cost Dak Prescott a Hall of Fame career",
+   "summary": "It was another embarrassing performance by Dallas' defense on Monday as we approach another lost year for Prescott",
+   "published": "2026-12-08T16:23:17Z",
+   "published_at": "2026-12-08T16:23:17Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "cbssports.com",
-     "title": "Week 13 overreactions: Shedeur Sanders the Browns' answer at QB? Packers playoff-bound?",
-     "url": "https://www.cbssports.com/nfl/news/nfl-week-13-overreactions-shedeur-sanders-browns-packers"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "BUF",
-   "players": [
-    "Josh Allen"
-   ],
-   "headline": "‘Josh Allen Just Got Bailed Out,’ ‘Weakest Call Ever’ — Outrage Erupts After Questionable Call Goes in Favor of Bills vs. Patriots",
-   "summary": "",
-   "published": "2026-12-07T01:44:30Z",
-   "published_at": "2026-12-07T01:44:30Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "profootballnetwork.com",
-     "title": "‘Josh Allen Just Got Bailed Out,’ ‘Weakest Call Ever’ — Outrage Erupts After Questionable Call Goes in Favor of Bills vs. Patriots",
-     "url": "https://www.profootballnetwork.com/josh-allen-roughing-call-fans-react"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "WAS",
-   "players": [
-    "Stefon Diggs"
-   ],
-   "headline": "‘Never Been a Part of Anything Like This’ — Stefon Diggs Doesn’t Mince Words on Commanders’ ‘Most Bothersome’ Issue",
-   "summary": "",
-   "published": "2026-12-07T01:33:53Z",
-   "published_at": "2026-12-07T01:33:53Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "profootballnetwork.com",
-     "title": "‘Never Been a Part of Anything Like This’ — Stefon Diggs Doesn’t Mince Words on Commanders’ ‘Most Bothersome’ Issue",
-     "url": "https://www.profootballnetwork.com/stefon-diggs-commanders-issue"
+     "title": "What could have been: How Cowboys' defense has cost Dak Prescott a Hall of Fame career",
+     "url": "https://www.cbssports.com/nfl/news/how-dallas-cowboys-defense-has-cost-dak-prescott-hall-of-fame-career"
     }
    ]
   },
@@ -539,21 +270,43 @@
    "beat": "Feeds",
    "team": "CLE",
    "players": [
-    "Shedeur Sanders"
+    "KC Concepcion"
    ],
-   "headline": "Shedeur Sanders commands the Browns' offense in Week 13 win | 3 Big Takeaways",
-   "summary": "Defense creates play to fuel fast start and limit success of Bengals’ offense",
-   "published": "2026-12-07T01:09:56Z",
-   "published_at": "2026-12-07T01:09:56Z",
-   "first_seen_at": "2026-12-07T08:52:27+00:00",
+   "headline": "KC Concepcion Jr. nominated for NFL Rookie of the Week for Week 13",
+   "summary": "Concepcion recorded three receptions for 84 yards, including a career-long 66-yard touchdown",
+   "published": "2026-12-08T15:58:29Z",
+   "published_at": "2026-12-08T15:58:29Z",
+   "first_seen_at": "2026-12-08T18:59:07+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "CLE official",
-     "title": "Shedeur Sanders commands the Browns' offense in Week 13 win | 3 Big Takeaways",
-     "url": "https://www.clevelandbrowns.com/news/shedeur-sanders-commands-the-browns-offense-in-week-13-win-3-big-takeaways"
+     "title": "KC Concepcion Jr. nominated for NFL Rookie of the Week for Week 13",
+     "url": "https://www.clevelandbrowns.com/news/kc-concepcion-jr-nominated-for-nfl-rookie-of-the-week-for-week-13"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "Dak Prescott"
+   ],
+   "headline": "‘The We Are Officially Cooked Mindset’ — Cowboys Insider Captures Dallas’ Despair As QB Dak Prescott Says Jobs Are on the Line",
+   "summary": "",
+   "published": "2026-12-08T15:52:03Z",
+   "published_at": "2026-12-08T15:52:03Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘The We Are Officially Cooked Mindset’ — Cowboys Insider Captures Dallas’ Despair As QB Dak Prescott Says Jobs Are on the Line",
+     "url": "https://www.profootballnetwork.com/cowboys-insider-despair-qb-dak-prescott-jobs-on-line"
     }
    ]
   },
@@ -561,221 +314,23 @@
    "beat": "Feeds",
    "team": "TB",
    "players": [
-    "Baker Mayfield"
+    "Bucky Irving",
+    "Kenny Gainwell",
+    "Josh Williams"
    ],
-   "headline": "Baker Mayfield: Bucs Finding Consistency in Passing Attack",
-   "summary": "Buccaneers QB Baker Mayfield had one of his strongest outings of 2026 in Sunday's win over the Chargers, and he credited his pass-catchers for consistently being in the right place at the right time",
-   "published": "2026-12-07T00:55:00Z",
-   "published_at": "2026-12-07T00:55:00Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
+   "headline": "Bucs' Release Week 14 Depth Chart: Bucky Irving Shoulders Full Load",
+   "summary": "With Kenny Gainwell on injured reserve, RB Bucky Irving played 80% of the Buccaneers' offensive snaps on Sunday against the Chargers, with Josh Williams offering the only relief on some third downs",
+   "published": "2026-12-08T15:45:00Z",
+   "published_at": "2026-12-08T15:45:00Z",
+   "first_seen_at": "2026-12-08T18:59:11+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "TB official",
-     "title": "Baker Mayfield: Bucs Finding Consistency in Passing Attack",
-     "url": "https://www.buccaneers.com/news/baker-mayfield-bucs-finding-consistency-in-passing-attack"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "MIN",
-   "players": [
-    "Justin Jefferson"
-   ],
-   "headline": "Justin Jefferson Passes Randy Moss for 2nd on Vikings Receiving Yardage List",
-   "summary": "",
-   "published": "2026-12-07T00:38:33Z",
-   "published_at": "2026-12-07T00:38:33Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "MIN official",
-     "title": "Justin Jefferson Passes Randy Moss for 2nd on Vikings Receiving Yardage List",
-     "url": "https://www.vikings.com/news/justin-jefferson-passes-randy-moss-2nd-receiving-yardage"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "MIA",
-   "players": [
-    "Chris Bell"
-   ],
-   "headline": "Game Recap: Dolphins Drop Mile High Matchup to Broncos",
-   "summary": "Rookie Chris Bell scores his first career touchdown as Miami falls to Denver.",
-   "published": "2026-12-07T00:36:47Z",
-   "published_at": "2026-12-07T00:36:47Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "MIA official",
-     "title": "Game Recap: Dolphins Drop Mile High Matchup to Broncos",
-     "url": "https://www.miamidolphins.com/news/game-recap-dolphins-drop-mile-high-matchup-to-broncos"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "ATL",
-   "players": [
-    "Michael Penix Jr."
-   ],
-   "headline": "Michael Penix Jr. injury update: Falcons QB will undergo MRI to see if he’ll miss more time",
-   "summary": "POSTGAME UPDATE: Kevin Stefanski told the media in his postgame press conference (available on the Falcons’ YouTube page) that it “wouldn’t be fair” to speculate on the severity of Penix’s shoulder injury or whether he’ll miss time until he’s able to undergo an MRI. If Penix does miss time, Stefanski said Andy Dalton would be […]",
-   "published": "2026-12-07T00:27:40Z",
-   "published_at": "2026-12-07T00:27:40Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "thefalcoholic.com",
-     "title": "Michael Penix Jr. injury update: Falcons QB will undergo MRI to see if he’ll miss more time",
-     "url": "https://www.thefalcoholic.com/atlanta-falcons-injuries/99123/michael-penix-jr-injury-update-shoulder-back-backup-andy-dalton-lions-week-13"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "CLE",
-   "players": [
-    "Shedeur Sanders"
-   ],
-   "headline": "‘Shedeur Sanders Has Been Incredibly Impressive’ — Super Bowl Champion Raves About Browns QB ‘Outplaying’ Joe Burrow in Massive Week 13 Win",
-   "summary": "",
-   "published": "2026-12-07T00:25:56Z",
-   "published_at": "2026-12-07T00:25:56Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "profootballnetwork.com",
-     "title": "‘Shedeur Sanders Has Been Incredibly Impressive’ — Super Bowl Champion Raves About Browns QB ‘Outplaying’ Joe Burrow in Massive Week 13 Win",
-     "url": "https://www.profootballnetwork.com/sheldeur-sanders-impresses-super-bowl-champion-outplays-joe-burrow-week-13"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "WAS",
-   "players": [
-    "Marcus Mariota"
-   ],
-   "headline": "Dan Quinn: On Marcus Mariota, slow starts and brutal loss to Titans",
-   "summary": "Near the end of his Sunday postgame press conference, Commanders head coach Dan Quinn was asked if his team had taken a step back the past two weeks. A rough-watch win over Arizona and Sunday’s unimaginable 27-20 loss to the Tennessee Titans were the results included in that span. “It felt that way in some […]",
-   "published": "2026-12-07T00:22:35Z",
-   "published_at": "2026-12-07T00:22:35Z",
-   "first_seen_at": "2026-12-07T08:52:30+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "hogshaven.com",
-     "title": "Dan Quinn: On Marcus Mariota, slow starts and brutal loss to Titans",
-     "url": "https://www.hogshaven.com/pressers/457633/commanders-titans-reaction-dan-quinn-marcus-mariota-stefon-diggs-sam-cosmi"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "NYG",
-   "players": [
-    "Isaiah Likely"
-   ],
-   "headline": "Giants-49ers winners, losers: Tennessee Titans get the day’s biggest ‘Kudos’",
-   "summary": "EAST RUTHERFORD, N.J. — The New York Giants slugged it out with the one-loss San Francisco 49ers on Sunday, but didn’t have quite enough to pull off the upset. Let’s get to the ‘Kudos & Wet Willies’ from Sunday’s 33-23 loss. Kudos to … Isaiah Likely — Likely led the Giants with seven catches for […]",
-   "published": "2026-12-07T00:11:47Z",
-   "published_at": "2026-12-07T00:11:47Z",
-   "first_seen_at": "2026-12-07T08:52:30+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "bigblueview.com",
-     "title": "Giants-49ers winners, losers: Tennessee Titans get the day’s biggest ‘Kudos’",
-     "url": "https://www.bigblueview.com/new-york-giants-analysis/182714/giants-49ers-winners-losers-tennessee-titans-jj-mccarthy-isaiah-likely-malik-nabers"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "CIN",
-   "players": [
-    "Ja'Marr Chase"
-   ],
-   "headline": "Postgame Quick Hits | Browns Beat Bengals Despite Hall of a Game By Ja'Marr Chase",
-   "summary": "Thoughts off the Bengals' 27-10 loss to the Cleveland Browns, featuring a banner day from wide receiver Ja'Marr Chase.",
-   "published": "2026-12-07T00:05:31Z",
-   "published_at": "2026-12-07T00:05:31Z",
-   "first_seen_at": "2026-12-07T08:52:27+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "CIN official",
-     "title": "Postgame Quick Hits | Browns Beat Bengals Despite Hall of a Game By Ja'Marr Chase",
-     "url": "https://www.bengals.com/news/postgame-quick-hits-browns-beat-bengals-ja-marr-chase-week-13-2026"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "NYG",
-   "players": [
-    "Malik Nabers"
-   ],
-   "headline": "Malik Nabers not apologizing for sideline outburst: ‘Get me the ball’",
-   "summary": "If you expected New York Giants wide receiver Malik Nabers to be apologetic after Sunday’s second-half sideline outburst aimed at quarterback J.J. McCarthy and quarterbacks coach Brian Callahan, you’ll be disappointed. The third-year wide receiver was not backing off after a game in which he caught just two passes for 27 yards while being targeted […]",
-   "published": "2026-12-06T23:47:57Z",
-   "published_at": "2026-12-06T23:47:57Z",
-   "first_seen_at": "2026-12-07T08:52:30+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "bigblueview.com",
-     "title": "Malik Nabers not apologizing for sideline outburst: ‘Get me the ball’",
-     "url": "https://www.bigblueview.com/new-york-giants-news/183011/malik-nabers-not-apologizing-for-sideline-outburst-get-me-the-ball"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": null,
-   "players": [
-    "Nico Collins",
-    "Dalton Schultz",
-    "Germie Bernard"
-   ],
-   "headline": "Steelers vs Texans picks, predictions, player props: Brinson's NFL Week 13 best bets for Sunday Night Football",
-   "summary": "Houston is laying under a field goal on the road in what could be a low-scoring AFC wild-card clash, with high-value targets on Dalton Schultz, Germie Bernard and Nico Collins",
-   "published": "2026-12-06T23:40:40Z",
-   "published_at": "2026-12-06T23:40:40Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "cbssports.com",
-     "title": "Steelers vs Texans picks, predictions, player props: Brinson's NFL Week 13 best bets for Sunday Night Football",
-     "url": "https://www.cbssports.com/betting/news/steelers-vs-texans-picks-predictions-player-props-brinsons-nfl-week-13-best-bets-for-sunday-night-football"
+     "title": "Bucs' Release Week 14 Depth Chart: Bucky Irving Shoulders Full Load",
+     "url": "https://www.buccaneers.com/news/bucs-release-week-14-depth-chart-bucky-irving-shoulders-full-load"
     }
    ]
   },
@@ -785,196 +340,41 @@
    "players": [
     "Brock Purdy"
    ],
-   "headline": "Brock Purdy's Four-Touchdown Return Powers 49ers Past Giants; Takeaways from #SFvsNYG",
-   "summary": "The San Francisco 49ers secured a 33-23 win over the New York Giants at MetLife Stadium. Here are the top six takeaways.",
-   "published": "2026-12-06T23:16:20Z",
-   "published_at": "2026-12-06T23:16:20Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "SF official",
-     "title": "Brock Purdy's Four-Touchdown Return Powers 49ers Past Giants; Takeaways from #SFvsNYG",
-     "url": "https://www.49ers.com/news/brock-purdy-s-4-touchdown-return-powers-49ers-past-giants-takeaways-from-sfvsnyg"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "SF",
-   "players": [
-    "Brock Purdy"
-   ],
-   "headline": "49ers Playoff Picture: Brock Purdy is in the driver’s seat for the MVP and No. 1 seed",
-   "summary": "The San Francisco 49ers took care of business and defeated the New York Giants 33-23. The win puts them in a chance to wrap up the NFC West next week against the Los Angeles Chargers, but they have their sights set on bigger things than a divisional win, and that’s the No. 1 seed in […]",
-   "published": "2026-12-06T23:03:18Z",
-   "published_at": "2026-12-06T23:03:18Z",
-   "first_seen_at": "2026-12-07T08:52:30+00:00",
+   "headline": "NFC West Recap: 49ers can clinch vs. Rams; Cards finally win at home",
+   "summary": "The San Francisco 49ers went to MetLife Stadium, handled the early body-clock kickoff, and beat the New York Giants 33-23 for their fifth straight win. Brock Purdy was back under center, and after delivering babies the day before, he was delivering touchdowns. Four of them, over 308 yards passing and a 140.3 passer rating. In […]",
+   "published": "2026-12-08T15:32:00Z",
+   "published_at": "2026-12-08T15:32:00Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "ninersnation.com",
-     "title": "49ers Playoff Picture: Brock Purdy is in the driver’s seat for the MVP and No. 1 seed",
-     "url": "https://www.ninersnation.com/san-francisco-49ers-nfl-playoffs/166719/49ers-playoff-picture-one-seed-nfc-standings-division-leaders"
+     "title": "NFC West Recap: 49ers can clinch vs. Rams; Cards finally win at home",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-news/166931/nfc-west-recap-49ers-can-clinch-vs-rams-cards-finally-win-at-home"
     }
    ]
   },
   {
    "beat": "Feeds",
-   "team": "ATL",
+   "team": "BAL",
    "players": [
-    "Michael Penix Jr."
+    "Derrick Henry"
    ],
-   "headline": "As Falcons await answers on Michael Penix Jr., Andy Dalton prepares for what's next",
-   "summary": "Dalton's experience and Friday's first-team reps helped prepare him for Sunday's opportunity. Now, he could be called upon to lead Atlanta through the final stretch.",
-   "published": "2026-12-06T22:53:12Z",
-   "published_at": "2026-12-06T22:53:12Z",
-   "first_seen_at": "2026-12-07T08:52:26+00:00",
+   "headline": "Late for Work: Roquan Smith Named Ravens' X Factor Down the Stretch",
+   "summary": "Pundit looks at how Ravens could deploy Derrick Henry and Justice Hill going forward. Matt Stover shares memories of Haloti Ngata.",
+   "published": "2026-12-08T14:36:32Z",
+   "published_at": "2026-12-08T14:36:32Z",
+   "first_seen_at": "2026-12-08T18:59:06+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
-     "outlet": "ATL official",
-     "title": "As Falcons await answers on Michael Penix Jr., Andy Dalton prepares for what's next",
-     "url": "https://www.atlantafalcons.com/news/as-falcons-await-answers-on-michael-penix-jr-andy-dalton-prepares"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "WAS",
-   "players": [
-    "Jayden Daniels"
-   ],
-   "headline": "Jayden Daniels injury: Commanders QB ruled out after exiting game twice vs. Titans, X-rays on ankle negative",
-   "summary": "Daniels got hurt on the Commanders' second play from scrimmage",
-   "published": "2026-12-06T22:53:11Z",
-   "published_at": "2026-12-06T22:53:11Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "cbssports.com",
-     "title": "Jayden Daniels injury: Commanders QB ruled out after exiting game twice vs. Titans, X-rays on ankle negative",
-     "url": "https://www.cbssports.com/nfl/news/jayden-daniels-injury-update-commanders-titans"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "NYG",
-   "players": [
-    "Malik Nabers"
-   ],
-   "headline": "Malik Nabers explains sideline outburst directed at Giants QB J.J. McCarthy",
-   "summary": "The Giants' star receiver was captured demanding the ball during Sunday's loss, but McCarthy defended Nabers as an \"ultimate competitor\" whose intentions were pure",
-   "published": "2026-12-06T22:52:03Z",
-   "published_at": "2026-12-06T22:52:03Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "cbssports.com",
-     "title": "Malik Nabers explains sideline outburst directed at Giants QB J.J. McCarthy",
-     "url": "https://www.cbssports.com/nfl/news/malik-nabers-j-j-mccarthy-sideline-outburst-giants-qb"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "WAS",
-   "players": [
-    "Jayden Daniels"
-   ],
-   "headline": "Commanders injury update: Jayden Daniels to get imaging on ankle",
-   "summary": "Commanders quarterback Jayden Daniels left yet another game with injury on Sunday, a game Washington eventually lost 27-20 to the Tennessee Titans. Daniels got hurt on the game’s second play, when left tackle Brandon Coleman stepped on his quarterback after getting blown up by a bull rush. The third-year pro was in obvious […]",
-   "published": "2026-12-06T22:49:47Z",
-   "published_at": "2026-12-06T22:49:47Z",
-   "first_seen_at": "2026-12-07T08:52:30+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "hogshaven.com",
-     "title": "Commanders injury update: Jayden Daniels to get imaging on ankle",
-     "url": "https://www.hogshaven.com/washington-commanders-injuries/460212/commanders-injury-update-jayden-daniels-mri-ankle-titans-dan-quinn"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "NYG",
-   "players": [
-    "Darnell Mooney"
-   ],
-   "headline": "‘One of the Worst Calls I’ve Ever Seen,’ ‘Horrible Officiating’ — NFL Fans React As John Harbaugh Questions Controversial Darnell Mooney Penalty in Giants-49ers",
-   "summary": "",
-   "published": "2026-12-06T22:41:59Z",
-   "published_at": "2026-12-06T22:41:59Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "profootballnetwork.com",
-     "title": "‘One of the Worst Calls I’ve Ever Seen,’ ‘Horrible Officiating’ — NFL Fans React As John Harbaugh Questions Controversial Darnell Mooney Penalty in Giants-49ers",
-     "url": "https://www.profootballnetwork.com/john-harbaugh-nfl-fans-erupt-refs"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "CLE",
-   "players": [
-    "Deshaun Watson",
-    "Shedeur Sanders"
-   ],
-   "headline": "Shedeur Sanders high-steps into Browns history in upset of Bengals",
-   "summary": "Sanders kept Cleveland inside the AFC playoff picture in his first start since Deshaun Watson's season-ending leg injury",
-   "published": "2026-12-06T22:41:50Z",
-   "published_at": "2026-12-06T22:41:50Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "cbssports.com",
-     "title": "Shedeur Sanders high-steps into Browns history in upset of Bengals",
-     "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-browns-history-bengals-upset-nfl-playoffs"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "CLE",
-   "players": [
-    "Shedeur Sanders"
-   ],
-   "headline": "‘Capable of Being a Starting NFL QB,’ ‘I’d Hardly Put This Victory on His Shoulders’ — NFL Analysts React As Shedeur Sanders Leads Browns Past Bengals",
-   "summary": "",
-   "published": "2026-12-06T22:34:50Z",
-   "published_at": "2026-12-06T22:34:50Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "profootballnetwork.com",
-     "title": "‘Capable of Being a Starting NFL QB,’ ‘I’d Hardly Put This Victory on His Shoulders’ — NFL Analysts React As Shedeur Sanders Leads Browns Past Bengals",
-     "url": "https://www.profootballnetwork.com/nfl-analysts-shedeur-sanders-browns-bengals"
+     "outlet": "BAL official",
+     "title": "Late for Work: Roquan Smith Named Ravens' X Factor Down the Stretch",
+     "url": "https://www.baltimoreravens.com/news/roquan-smith-ravens-x-factor-justice-hill-derrick-henry-matt-stover-haloti-ngata-tribute"
     }
    ]
   },
@@ -984,41 +384,64 @@
    "players": [
     "Christian Watson"
    ],
-   "headline": "Game notes: Christian Watson, Matthew Golden lift Packers on their 1K day",
-   "summary": "Green Bay’s defense survives with sacks, takeaways",
-   "published": "2026-12-06T22:34:00Z",
-   "published_at": "2026-12-06T22:34:00Z",
-   "first_seen_at": "2026-12-07T08:52:27+00:00",
+   "headline": "Inbox: That moment says it all",
+   "summary": "Christian Watson and Matthew Golden are putting together a season for the ages",
+   "published": "2026-12-08T14:30:43Z",
+   "published_at": "2026-12-08T14:30:43Z",
+   "first_seen_at": "2026-12-08T18:59:08+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "GB official",
-     "title": "Game notes: Christian Watson, Matthew Golden lift Packers on their 1K day",
-     "url": "https://www.packers.com/news/game-notes-christian-watson-matthew-golden-lift-packers-on-their-1k-day-dec-6-2026"
+     "title": "Inbox: That moment says it all",
+     "url": "https://www.packers.com/news/inbox-that-moment-says-it-all-dec-8-2026"
     }
    ]
   },
   {
    "beat": "Feeds",
-   "team": "TB",
+   "team": "SEA",
    "players": [
-    "Baker Mayfield"
+    "AJ Barner"
    ],
-   "headline": "Buccaneers Recharge Playoff Hopes with \"Team\" Win over L.A.",
-   "summary": "Baker Mayfield threw for 234 yards and a touchdown and scored the decisive touchdown on fourth down to lead the Bucs to a 20-12 win over the visiting Chargers that keeps their modest postseason hopes alive",
-   "published": "2026-12-06T22:15:00Z",
-   "published_at": "2026-12-06T22:15:00Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
+   "headline": "Seahawks News: Seahawks score 29 unanswered, embarrass ‘Boys on TV",
+   "summary": "AJ Barner is a human barometer. When he does well, the whole of the Seattle Seahawks are most likely doing well. AJ ate ate and proved the theorem true. After falling behind by a little bit early, the defense locked in for the first half and absolutely took it to the Dallas Cowboys supported by […]",
+   "published": "2026-12-08T14:00:00Z",
+   "published_at": "2026-12-08T14:00:00Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
-     "outlet": "TB official",
-     "title": "Buccaneers Recharge Playoff Hopes with \"Team\" Win over L.A.",
-     "url": "https://www.buccaneers.com/news/chargers-bucs-week-13-recap-postgame-report-2026"
+     "outlet": "fieldgulls.com",
+     "title": "Seahawks News: Seahawks score 29 unanswered, embarrass ‘Boys on TV",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-news/181725/seahawks-news-seahawks-score-29-unanswered-embarrass-boys-on-tv"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Blake Corum",
+    "Kyren Williams"
+   ],
+   "headline": "Kyren Williams still working hard for Rams despite injury",
+   "summary": "Kyren Williams has been dealing with turf toe for several weeks, but he’s continued to play through it for the Los Angeles Rams. What’s more interesting is that Williams hasn’t been the lead back for the Rams the last several games as Blake Corum has been the traditional lead back in terms of carries. But […]",
+   "published": "2026-12-08T13:42:17Z",
+   "published_at": "2026-12-08T13:42:17Z",
+   "first_seen_at": "2026-12-08T18:59:15+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Kyren Williams still working hard for Rams despite injury",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-news/156917/rams-kyren-williams-49ers-seahawks-corum"
     }
    ]
   },
@@ -1028,107 +451,87 @@
    "players": [
     "Jahmyr Gibbs"
    ],
-   "headline": "Jahmyr Gibbs ankle injury update: Detroit Lions RB was cleared to return",
-   "summary": "The Detroit Lions’ Sunday went from bad to worse against the Atlanta Falcons. After losing left tackle Penei Sewell to a knee injury, running back Jahmyr Gibbs was carted off three quarters later after being bent awkwardly backwards on a third-down run. Gibbs was having a monster game as a receiver, catching five passes for […]",
-   "published": "2026-12-06T22:00:35Z",
-   "published_at": "2026-12-06T22:00:35Z",
-   "first_seen_at": "2026-12-07T08:52:30+00:00",
+   "headline": "Dan Campbell talks plans for Isiah Pacheco, Jahmyr Gibbs vs. Titans",
+   "summary": "The Detroit Lions will have to navigate through a few injuries this week, after losing Penei Sewell and Jahmyr Gibbs in Sunday’s game against the Atlanta Falcons. Sewell will miss around six weeks with a sprained MCL, but Gibbs’ status remains up in this air this week as he fights through a low ankle sprain. […]",
+   "published": "2026-12-08T13:37:37Z",
+   "published_at": "2026-12-08T13:37:37Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "prideofdetroit.com",
-     "title": "Jahmyr Gibbs ankle injury update: Detroit Lions RB was cleared to return",
-     "url": "https://www.prideofdetroit.com/detroit-lions-news/183999/jahmyr-gibbs-injury-update-detroit-lions-star-rb-carted-off"
+     "title": "Dan Campbell talks plans for Isiah Pacheco, Jahmyr Gibbs vs. Titans",
+     "url": "https://www.prideofdetroit.com/detroit-lions-news/184299/dan-campbell-plans-isiah-pacheco-jahmyr-gibbs-vs-titans"
     }
    ]
   },
   {
    "beat": "Feeds",
-   "team": "DET",
+   "team": "DAL",
    "players": [
-    "Jahmyr Gibbs"
+    "Dak Prescott"
    ],
-   "headline": "Lions' Jahmyr Gibbs addresses ankle injury suffered vs. Falcons after being carted off",
-   "summary": "The NFL's scrimmage yards leader got his leg trapped awkwardly in the fourth quarter",
-   "published": "2026-12-06T21:43:11Z",
-   "published_at": "2026-12-06T21:43:11Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
+   "headline": "‘There’s No Way Around That’ — Troy Aikman Pulls No Punches in Scathing Assessment of How Cowboys Are ‘Failing’ Dak Prescott",
+   "summary": "",
+   "published": "2026-12-08T11:30:32Z",
+   "published_at": "2026-12-08T11:30:32Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
-     "outlet": "cbssports.com",
-     "title": "Lions' Jahmyr Gibbs addresses ankle injury suffered vs. Falcons after being carted off",
-     "url": "https://www.cbssports.com/nfl/news/lions-jahmyr-gibbs-carted-off-ankle-injury-week-13-vs-falcons"
+     "outlet": "profootballnetwork.com",
+     "title": "‘There’s No Way Around That’ — Troy Aikman Pulls No Punches in Scathing Assessment of How Cowboys Are ‘Failing’ Dak Prescott",
+     "url": "https://www.profootballnetwork.com/troy-aikman-dallas-cowboys-dak-prescott-playoffs"
     }
    ]
   },
   {
    "beat": "Feeds",
-   "team": "SF",
+   "team": "ATL",
    "players": [
-    "Brock Purdy"
+    "Bijan Robinson",
+    "Kyle Pitts",
+    "Drake London"
    ],
-   "headline": "Malik Mustapha has a broken forearm; Kyle Shanahan shares when he knew Brock Purdy would start",
-   "summary": "San Francisco 49ers head coach Kyle Shanahan shared the timeline and thought process about Brock and Jenna Purdy welcoming their child: I was more nervous during the week because I knew she was due on Sunday. So, I was worried that we were going to get here on Friday and have to go back. But […]",
-   "published": "2026-12-06T21:41:53Z",
-   "published_at": "2026-12-06T21:41:53Z",
-   "first_seen_at": "2026-12-07T08:52:30+00:00",
+   "headline": "Falcons snap counts from a tough loss at the hands of the Lions",
+   "summary": "Here are the snap counts. I know you couldn’t sleep last night waiting for them, so my apologies. Offense LG Matthew Bergeron: 65 C Corey Levin: 65 RG Chris Lindstrom: 65 RT Jawaan Taylor: 65 LT Jake Matthews: 63 QB Andy Dalton: 62 WR Drake London: 58 RB Bijan Robinson: 56 TE Kyle Pitts: 48 […]",
+   "published": "2026-12-08T11:00:00Z",
+   "published_at": "2026-12-08T11:00:00Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
-     "outlet": "ninersnation.com",
-     "title": "Malik Mustapha has a broken forearm; Kyle Shanahan shares when he knew Brock Purdy would start",
-     "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/166811/malik-mustapha-has-a-broken-forearm-kyle-shanahan-shares-when-he-knew-brock-purdy-would-start"
+     "outlet": "thefalcoholic.com",
+     "title": "Falcons snap counts from a tough loss at the hands of the Lions",
+     "url": "https://www.thefalcoholic.com/atlanta-falcons-game-information/99163/falcons-snap-counts-from-a-tough-loss-at-the-hands-of-the-lions-andy-dalton-josh-woods"
     }
    ]
   },
   {
    "beat": "Feeds",
-   "team": "TB",
+   "team": "CIN",
    "players": [
-    "Derrick Henry"
+    "Tee Higgins"
    ],
-   "headline": "Buccaneers' Next Game: Off to Baltimore in Week 14",
-   "summary": "The Bucs will try to build a stretch-run winning streak after their Week 13 win over the Chargers, this time going up against Derrick Henry, Roquan Smith and a well-rested Ravens squad in Maryland",
-   "published": "2026-12-06T21:35:00Z",
-   "published_at": "2026-12-06T21:35:00Z",
-   "first_seen_at": "2026-12-07T08:52:28+00:00",
+   "headline": "Bengals News: Will Tee Higgins play vs. Chiefs?",
+   "summary": "Sunday’s contest between the Cincinnati Bengals and Kansas City Chiefs is set up to be a massive game if the Bengals want a chance to regain control of the AFC North. Following a 1-2 stretch of games, the Pittsburgh Steelers have taken the driver’s seat back in the division, and the Bengals desperately need to […]",
+   "published": "2026-12-08T11:00:00Z",
+   "published_at": "2026-12-08T11:00:00Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
-     "outlet": "TB official",
-     "title": "Buccaneers' Next Game: Off to Baltimore in Week 14",
-     "url": "https://www.buccaneers.com/news/next-game-tampa-bay-buccaneers-vs-baltimore-ravens-nfl-season-week-14-2026"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "CLE",
-   "players": [
-    "Shedeur Sanders"
-   ],
-   "headline": "Browns 27, Bengals 10 | Final Score, Stats & Game Recap",
-   "summary": "QB Shedeur Sanders threw two touchdown passes in the win",
-   "published": "2026-12-06T21:31:03Z",
-   "published_at": "2026-12-06T21:31:03Z",
-   "first_seen_at": "2026-12-07T08:52:27+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "CLE official",
-     "title": "Browns 27, Bengals 10 | Final Score, Stats & Game Recap",
-     "url": "https://www.clevelandbrowns.com/news/browns-27-bengals-10-final-score-stats-game-recap"
+     "outlet": "cincyjungle.com",
+     "title": "Bengals News: Will Tee Higgins play vs. Chiefs?",
+     "url": "https://www.cincyjungle.com/cincinnati-bengals-news/207963/will-tee-higgins-play-vs-chiefs"
     }
    ]
   },
@@ -1138,174 +541,173 @@
    "players": [
     "Carnell Tate"
    ],
-   "headline": "NFL Week 13 Recap: Immediate fantasy football takeaways from Sunday’s games",
-   "summary": "The Saints' backfield enjoying a big day against the Packers and Titans rookie Carnell Tate dominating the Commanders stole the show during Sunday's Week 13 NFL action.",
-   "published": "2026-12-06T21:29:04Z",
-   "published_at": "2026-12-06T21:29:04Z",
-   "first_seen_at": "2026-12-07T08:52:26+00:00",
+   "headline": "Grading all 32 NFL first-round rookies after Week 13",
+   "summary": "Titans receiver Carnell Tate continuing to dominate and Bears safety Dillon Thieneman playing the run were two of the standout rookie performances from first-round picks in Week 13.",
+   "published": "2026-12-08T10:30:00Z",
+   "published_at": "2026-12-08T10:30:00Z",
+   "first_seen_at": "2026-12-08T18:59:05+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "PFF",
-     "title": "NFL Week 13 Recap: Immediate fantasy football takeaways from Sunday’s games",
-     "url": "https://www.pff.com/news/nfl-week-13-recap-immediate-fantasy-football-takeaways-from-sundays-games"
+     "title": "Grading all 32 NFL first-round rookies after Week 13",
+     "url": "https://www.pff.com/news/grading-all-32-nfl-first-round-rookies-after-week-13"
     }
    ]
   },
   {
    "beat": "Feeds",
-   "team": "ATL",
+   "team": "SF",
    "players": [
-    "Michael Penix Jr."
+    "Christian McCaffrey"
    ],
-   "headline": "Falcons vs Lions Week 13 postgame show: Offensive ineptitude reigns in Atlanta",
-   "summary": "The Falcons once again played a close game punctuated by tremendous effort from the defense, but couldn’t put enough points on the scoreboard to remain competitive. Kevin Knight and Allen Strk discuss the loss, the Michael Penix Jr. injury and it’s implications, and whether or not it’s time for Atlanta to embrace the tank. Fellow […]",
-   "published": "2026-12-06T21:15:53Z",
-   "published_at": "2026-12-06T21:15:53Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "thefalcoholic.com",
-     "title": "Falcons vs Lions Week 13 postgame show: Offensive ineptitude reigns in Atlanta",
-     "url": "https://www.thefalcoholic.com/atlanta-falcons-analysis/99154/falcons-vs-lions-week-13-postgame-show-offensive-ineptitude-reigns-in-atlanta"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": "ATL",
-   "players": [
-    "Michael Penix Jr."
-   ],
-   "headline": "Falcons – Lions Week 13 instant recap: Not enough",
-   "summary": "Early on in this one, Michael Penix Jr. exited and Andy Dalton entered. The Falcons figured to be dead coming into this one and figured to be even more dead once Penix exited, so I will give them credit for making this a genuine game until very late in the third quarter. It just wasn’t […]",
-   "published": "2026-12-06T21:13:10Z",
-   "published_at": "2026-12-06T21:13:10Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
-   "source_type": "RSS",
-   "method": "DETERMINISTIC_FEEDS",
-   "schema_version": 2,
-   "sources": [
-    {
-     "outlet": "thefalcoholic.com",
-     "title": "Falcons – Lions Week 13 instant recap: Not enough",
-     "url": "https://www.thefalcoholic.com/atlanta-falcons-scores-results/99070/falcons-lions-week-13-instant-recap-not-enough-andy-dalton-chris-blair"
-    }
-   ]
-  },
-  {
-   "beat": "Feeds",
-   "team": null,
-   "players": [
-    "Brock Purdy",
-    "Darnell Mooney"
-   ],
-   "headline": "Brock Purdy and the 49ers come alive in the second half to beat the Giants by double digits",
-   "summary": "The San Francisco 49ers defense didn’t start the game the way they wanted to after Renardo Green allowed a big play over the top to Darnell Mooney. But a tackle was made, and you live to fight another down. The New York Giants couldn’t convert in the red zone, and that led to a field […]",
-   "published": "2026-12-06T21:09:23Z",
-   "published_at": "2026-12-06T21:09:23Z",
-   "first_seen_at": "2026-12-07T08:52:30+00:00",
+   "headline": "49ers News: Baby come back",
+   "summary": "49ers’ Keenan Allen, Christian McCaffrey help turn Big Apple into Unc City (paywall)“I get pissed when the shoe comes off,” he said. “Because you take pride in not being the guy that doesn’t tie his shoe tight. I don’t know. I always get pissed when (I see that). Like, ‘How does his shoe come off?’ […]",
+   "published": "2026-12-08T10:00:00Z",
+   "published_at": "2026-12-08T10:00:00Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "ninersnation.com",
-     "title": "Brock Purdy and the 49ers come alive in the second half to beat the Giants by double digits",
-     "url": "https://www.ninersnation.com/san-francisco-49ers-scores-results/166798/brock-purdy-and-the-49ers-come-alive-in-the-second-half-to-beat-the-giants-by-double-digits"
+     "title": "49ers News: Baby come back",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-news/166917/49ers-news-new-york-giants-los-angeles-rams-san-francisco-mcdaniel"
     }
    ]
   },
   {
    "beat": "Feeds",
-   "team": "HOU",
+   "team": "NYG",
    "players": [
-    "C.J. Stroud"
+    "Malik Nabers"
    ],
-   "headline": "Texans vs. Steelers By the Numbers: Can Houston Win in Pittsburgh Again on Sunday Night?",
-   "summary": "Will Anderson Jr. shares the NFL sack lead, C.J. Stroud just set a new career high and the Texans head back to Pittsburgh for a Sunday night rematch of last season's Wild Card win.",
-   "published": "2026-12-06T21:00:23Z",
-   "published_at": "2026-12-06T21:00:23Z",
-   "first_seen_at": "2026-12-07T08:52:27+00:00",
+   "headline": "‘He’s Got a Lot of Pressure,’ ‘That’s What He’s Communicating’ — Cris Carter Defends Malik Nabers’ ‘Yelling’ at J.J. McCarthy in Giants’ Loss to 49ers",
+   "summary": "",
+   "published": "2026-12-08T08:55:52Z",
+   "published_at": "2026-12-08T08:55:52Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
-     "outlet": "HOU official",
-     "title": "Texans vs. Steelers By the Numbers: Can Houston Win in Pittsburgh Again on Sunday Night?",
-     "url": "https://www.houstontexans.com/news/texans-vs-steelers-by-the-numbers-week-13-2026"
+     "outlet": "profootballnetwork.com",
+     "title": "‘He’s Got a Lot of Pressure,’ ‘That’s What He’s Communicating’ — Cris Carter Defends Malik Nabers’ ‘Yelling’ at J.J. McCarthy in Giants’ Loss to 49ers",
+     "url": "https://www.profootballnetwork.com/cris-carter-defends-malik-nabers-yelling-at-jj-mccarthy-giants-49ers"
     }
    ]
   },
   {
    "beat": "Feeds",
-   "team": "BUF",
+   "team": "SEA",
    "players": [
-    "Keon Coleman"
+    "Zach Charbonnet"
    ],
-   "headline": "Bills make WR Keon Coleman inactive vs. Patriots due to coaching decision",
-   "summary": "The coach's decision comes amid a steep production slide for the former second-round pick, who has failed to record more than 17 receiving yards in five consecutive games",
-   "published": "2026-12-06T20:32:30Z",
-   "published_at": "2026-12-06T20:32:30Z",
-   "first_seen_at": "2026-12-07T08:52:29+00:00",
+   "headline": "Seahawks need just one half vs. Cowboys to do something they’d never done before",
+   "summary": "The Seattle Seahawks wanted to establish a running game against the Dallas Cowboys, and I’d say it was mission accomplished. Seattle had over 200 yards rushing, 153 of which came before halftime, and all four touchdowns in the team’s 36-10 romp over the Cowboys came via the run. Zach Charbonnet had a pair of scores, […]",
+   "published": "2026-12-08T07:41:04Z",
+   "published_at": "2026-12-08T07:41:04Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
-     "outlet": "cbssports.com",
-     "title": "Bills make WR Keon Coleman inactive vs. Patriots due to coaching decision",
-     "url": "https://www.cbssports.com/nfl/news/bills-keon-coleman-inactive-vs-patriots-coaching-decision"
+     "outlet": "fieldgulls.com",
+     "title": "Seahawks need just one half vs. Cowboys to do something they’d never done before",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/181706/seahawks-need-just-one-half-vs-cowboys-franchise-record-rushing-touchdowns"
     }
    ]
   },
   {
    "beat": "Feeds",
-   "team": "CAR",
+   "team": "SEA",
    "players": [
-    "Jonathon Brooks"
+    "AJ Barner"
    ],
-   "headline": "Week 13 Inactives at Minnesota: All the running backs up today",
-   "summary": "The Panthers will have Jonathon Brooks active today, along with Trevor Etienne and Tre Tyus as they face the Vikings. A look at the five inactives.",
-   "published": "2026-12-06T19:58:09Z",
-   "published_at": "2026-12-06T19:58:09Z",
-   "first_seen_at": "2026-12-07T08:52:27+00:00",
+   "headline": "AJ Barner's Two Rushing Touchdowns Help Seattle Secure High-Scoring Win",
+   "summary": "Seahawks TE AJ Barner’s Two Rushing Touchdowns Help Secure Season-High Score Total",
+   "published": "2026-12-08T07:34:40Z",
+   "published_at": "2026-12-08T07:34:40Z",
+   "first_seen_at": "2026-12-08T18:59:10+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
-     "outlet": "CAR official",
-     "title": "Week 13 Inactives at Minnesota: All the running backs up today",
-     "url": "https://www.panthers.com/news/week-13-inactives-at-minnesota-all-the-running-backs-up-today"
+     "outlet": "SEA official",
+     "title": "AJ Barner's Two Rushing Touchdowns Help Seattle Secure High-Scoring Win",
+     "url": "https://www.seahawks.com/news/seahawks-te-aj-barner-s-two-rushing-touchdowns-help-secure-season-high-score-total"
     }
    ]
   },
   {
    "beat": "Feeds",
-   "team": "BUF",
+   "team": "CLE",
    "players": [
-    "Keon Coleman"
+    "Shedeur Sanders"
    ],
-   "headline": "Buffalo Bills inactives vs. Patriots | Week 13",
-   "summary": "Keon Coleman among Bills inactives. Christian Benford is active.",
-   "published": "2026-12-06T19:54:29Z",
-   "published_at": "2026-12-06T19:54:29Z",
-   "first_seen_at": "2026-12-07T08:52:27+00:00",
+   "headline": "‘Gonna Be Ugly,’ ‘I Hope Shedeur (Sanders) and the Browns Fry the Falcons’ — NFL Fans Unearth Motive for Revenge in Week 14 Showdown",
+   "summary": "",
+   "published": "2026-12-08T07:32:53Z",
+   "published_at": "2026-12-08T07:32:53Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
-     "outlet": "BUF official",
-     "title": "Buffalo Bills inactives vs. Patriots | Week 13",
-     "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-patriots-week-13"
+     "outlet": "profootballnetwork.com",
+     "title": "‘Gonna Be Ugly,’ ‘I Hope Shedeur (Sanders) and the Browns Fry the Falcons’ — NFL Fans Unearth Motive for Revenge in Week 14 Showdown",
+     "url": "https://www.profootballnetwork.com/shedeur-sanders-cleveland-browns-atlanta-falcons-week-14"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Rashid Shaheed"
+   ],
+   "headline": "Rashid Shaheed's Kick Return 'Really Shifted The Game' In Seahawks' Triumph Over Cowboys",
+   "summary": "Rashid Shaheed gave the Seahawks an early spark with a big kick return to help swing momentum in Monday night’s win over the Cowboys.",
+   "published": "2026-12-08T07:31:27Z",
+   "published_at": "2026-12-08T07:31:27Z",
+   "first_seen_at": "2026-12-08T18:59:10+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Rashid Shaheed's Kick Return 'Really Shifted The Game' In Seahawks' Triumph Over Cowboys",
+     "url": "https://www.seahawks.com/news/rashid-shaheed-s-kick-return-really-shifted-the-game-in-seahawks-triumph-over-cowboys"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "Dak Prescott"
+   ],
+   "headline": "Dak Prescott 'very frustrated' with how the 2026 season has unfolded",
+   "summary": "The latest loss by the Cowboys, this time to the Seattle Seahawks, w Dak Prescott 'disappointed' in how far the team has fallen from offseason expectations.",
+   "published": "2026-12-08T05:42:20Z",
+   "published_at": "2026-12-08T05:42:20Z",
+   "first_seen_at": "2026-12-08T18:59:07+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "DAL official",
+     "title": "Dak Prescott 'very frustrated' with how the 2026 season has unfolded",
+     "url": "https://www.dallascowboys.com/news/dak-prescott-very-frustrated-with-how-the-2026-season-has-unfolded"
     }
    ]
   },
@@ -1315,19 +717,620 @@
    "players": [
     "Jayden Daniels"
    ],
-   "headline": "Commanders QB Jayden Daniels ruled out vs. Titans with ankle injury",
-   "summary": "UPDATE (2:38 p.m. ET): The Commanders have formally ruled quarterback Jayden Daniels out of Sunday’s game versus Tennessee. This came after an ankle injury suffered on the game’s second play. He tried to return to the game but didn’t last long. The comeback attempt ended quickly, and Daniels was formally ruled out of this game […]",
-   "published": "2026-12-06T19:43:52Z",
-   "published_at": "2026-12-06T19:43:52Z",
-   "first_seen_at": "2026-12-07T08:52:30+00:00",
+   "headline": "NFC East playoff picture: Commanders stay in second after Cowboys loss",
+   "summary": "The Commanders had a great chance to make up ground in the NFC East, but failed to do so. They lost to the Tennessee Titans on Sunday afternoon, a shocking development that few expected even after Jayden Daniels left the game with an ankle injury. Washington fell 27-20 just the same. To make matters worse, […]",
+   "published": "2026-12-08T04:12:31Z",
+   "published_at": "2026-12-08T04:12:31Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
    "source_type": "RSS",
    "method": "DETERMINISTIC_FEEDS",
    "schema_version": 2,
    "sources": [
     {
      "outlet": "hogshaven.com",
-     "title": "Commanders QB Jayden Daniels ruled out vs. Titans with ankle injury",
-     "url": "https://www.hogshaven.com/washington-commanders-injuries/460135/commanders-qb-jayden-daniels-injury-ankle-titans"
+     "title": "NFC East playoff picture: Commanders stay in second after Cowboys loss",
+     "url": "https://www.hogshaven.com/nfl-playoff-picture/460589/nfc-east-playoff-picture-commanders-cowboys-giants-nfl-week-13"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Zach Charbonnet",
+    "Cooper Kupp"
+   ],
+   "headline": "NFL Week 13 Recap: Immediate fantasy football takeaways from Cowboys-Seahawks",
+   "summary": "Seahawks running back Zach Charbonnet commanding snaps and Seattle decreasing Cooper Kupp's 12 personnel reps were storylines to know from Week 13's \"Monday Night Football\" clash.",
+   "published": "2026-12-08T04:06:00Z",
+   "published_at": "2026-12-08T04:06:00Z",
+   "first_seen_at": "2026-12-08T18:59:05+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "NFL Week 13 Recap: Immediate fantasy football takeaways from Cowboys-Seahawks",
+     "url": "https://www.pff.com/news/nfl-week-13-recap-immediate-fantasy-football-takeaways-from-cowboys-seahawks"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Seahawks-Cowboys score: Seahawks steamroll hilariously inept Cowboys defense",
+   "summary": "The Seattle Seahawks (7-5) offense needed a “get right” game and what a way to get right against the Dallas Cowboys (5-8). You know you’ve had a good night on offense when Jaxon Smith-Njigba is held to a season low in catches (2) and yards (32) but you still come away with a 36-10 win. […]",
+   "published": "2026-12-08T04:05:28Z",
+   "published_at": "2026-12-08T04:05:28Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Seahawks-Cowboys score: Seahawks steamroll hilariously inept Cowboys defense",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-scores-results/181654/seahawks-vs-cowboys-nfl-week-13-score-recap-results-highlights"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Patrick Mahomes"
+   ],
+   "headline": "What if the Rams moved away from heavy tight end usage?",
+   "summary": "One thing is clear about the current version of the Los Angeles Rams offense: change is needed. The Rams defense just held Patrick Mahomes and the Kansas City Chiefs to 17 points with two turnovers. It still wasn’t enough because their offense had minimal production—especially in the second half. LA can be good enough if […]",
+   "published": "2026-12-08T03:44:30Z",
+   "published_at": "2026-12-08T03:44:30Z",
+   "first_seen_at": "2026-12-08T18:59:15+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "What if the Rams moved away from heavy tight end usage?",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-discussion/156924/rams-pony-13-personnel-konata-mumpfield"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Joe Burrow"
+   ],
+   "headline": "Thoughts on Bengals defense after loss to Browns",
+   "summary": "This was not the same old Cleveland Browns on Sunday. They ran the ball relentlessly, kept Joe Burrow off the field, and forced the Cincinnati Bengals to play a different game than they want to play. So why did the Bengals defense struggle so much? The Good The defense was obviously atrocious, but oddly enough, […]",
+   "published": "2026-12-08T03:27:03Z",
+   "published_at": "2026-12-08T03:27:03Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cincyjungle.com",
+     "title": "Thoughts on Bengals defense after loss to Browns",
+     "url": "https://www.cincyjungle.com/cincinnati-bengals-analysis/207428/thoughts-on-bengals-defense-after-loss-to-browns"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Dak Prescott",
+    "Sam Darnold"
+   ],
+   "headline": "Cowboys vs. Seahawks live discussion: Seattle is fighting for its playoff life",
+   "summary": "If the NFL season is a boxing match, the Seattle Seahawks are on the ropes and on the brink of their playoff hopes ending before Christmas. Heading into Monday night’s game, the Sam Darnold-led Seahawks have a 45% chance of making the postseason. If Dak Prescott and the Dallas Cowboys pull off the upset, that […]",
+   "published": "2026-12-08T01:03:56Z",
+   "published_at": "2026-12-08T01:03:56Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "Cowboys vs. Seahawks live discussion: Seattle is fighting for its playoff life",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-discussion/166906/cowboys-vs-seahawks-live-discussion-seattle-is-fighting-for-its-playoff-life"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Sam Darnold"
+   ],
+   "headline": "Seahawks vs. Cowboys, Week 13 ‘Monday Night Football’ discussion and game thread",
+   "summary": "The Seattle Seahawks have their backs against the wall. At 6-5, their playoff positioning is perilous if they dare drop another game before their two huge meetings with the Los Angeles Rams in Weeks 16 and 18. Sam Darnold has a chance to “get right” against one of the NFL’s worst defenses: the Dallas Cowboys. […]",
+   "published": "2026-12-08T00:30:00Z",
+   "published_at": "2026-12-08T00:30:00Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Seahawks vs. Cowboys, Week 13 ‘Monday Night Football’ discussion and game thread",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-discussion/181601/seahawks-vs-cowboys-nfl-week-13-monday-night-football-discussion-game-thread"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Brock Purdy",
+    "Christian McCaffrey"
+   ],
+   "headline": "What the 49ers and Giants Had to Say After Week 13",
+   "summary": "See what Kyle Shanahan, Brock Purdy, Keenan Allen, Fred Warner, Christian McCaffrey and John Harbaugh had to say following the Week 13 matchup.",
+   "published": "2026-12-08T00:23:12Z",
+   "published_at": "2026-12-08T00:23:12Z",
+   "first_seen_at": "2026-12-08T18:59:10+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SF official",
+     "title": "What the 49ers and Giants Had to Say After Week 13",
+     "url": "https://www.49ers.com/news/what-the-49ers-and-giants-had-to-say-after-week-13"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jadarian Price"
+   ],
+   "headline": "Abe Lucas, Jarran Reed among Seahawks inactives vs. Cowboys",
+   "summary": "The Seattle Seahawks’ inactives have been announced for their pivotal Monday Night Football showdown with the Dallas Cowboys. By not placing Jadarian Price or Anthony Bradford on injured reserve yet—it will happen, just not Monday—those two take up inactive spots. With Seattle only elevating long snapper Jacob Bobenmoyer from the practice squad, only six inactive […]",
+   "published": "2026-12-07T23:46:29Z",
+   "published_at": "2026-12-07T23:46:29Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Abe Lucas, Jarran Reed among Seahawks inactives vs. Cowboys",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/181659/abe-lucas-jarran-reed-among-seahawks-inactives-vs-cowboys"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Mike Evans"
+   ],
+   "headline": "The 49ers broke an NFL record against the Giants",
+   "summary": "According to Next Gen Stats, Christian McCaffrey’s second-quarter touchdown put the San Francisco 49ers in the history books. The Niners broke the NFL record for the most touchdowns scored by players 30 years or older in a season. The previous record of 36 was held by the 2022 Raiders and…the 1994 Niners. Mike Evans and […]",
+   "published": "2026-12-07T23:02:00Z",
+   "published_at": "2026-12-07T23:02:00Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "The 49ers broke an NFL record against the Giants",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-news/166885/the-49ers-broke-an-nfl-record-against-the-giants"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Cowboys' Joey Porter Jr. to shadow Seahawks' Jaxon Smith-Njigba on 'MNF?'",
+   "summary": "Porter Jr. hasn't chased down an individual wide receiver this season in Dallas, but the NFL's best wide receiver might demand it",
+   "published": "2026-12-07T22:39:27Z",
+   "published_at": "2026-12-07T22:39:27Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Cowboys' Joey Porter Jr. to shadow Seahawks' Jaxon Smith-Njigba on 'MNF?'",
+     "url": "https://www.cbssports.com/nfl/news/will-joey-porter-jr-break-tendency-shadow-jaxon-smith-njigba-cowboys-playoff-hopes"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "GB",
+   "players": [
+    "Josh Jacobs"
+   ],
+   "headline": "'It's a copycat league': Packers' run defense will keep getting tested",
+   "summary": "Plus notes on the final offensive play, Josh Jacobs’ return to action and Bo Melton’s TD",
+   "published": "2026-12-07T22:33:23Z",
+   "published_at": "2026-12-07T22:33:23Z",
+   "first_seen_at": "2026-12-08T18:59:08+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "GB official",
+     "title": "'It's a copycat league': Packers' run defense will keep getting tested",
+     "url": "https://www.packers.com/news/it-s-a-copycat-league-packers-run-defense-will-keep-getting-tested-dec-7-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "PHI",
+   "players": [
+    "Jalen Hurts"
+   ],
+   "headline": "Jalen Hurts health update: Eagles QB sees decrease in blood clots as independent review of events is underway",
+   "summary": "Hurts last played for Philadelphia in Week 5 against the Jaguars",
+   "published": "2026-12-07T22:28:42Z",
+   "published_at": "2026-12-07T22:28:42Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Jalen Hurts health update: Eagles QB sees decrease in blood clots as independent review of events is underway",
+     "url": "https://www.cbssports.com/nfl/news/jalen-hurts-health-update-eagles-decrease-blood-clots-independent-review-underway"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NE",
+   "players": [
+    "Tommy DeVito"
+   ],
+   "headline": "After Further Review: Tommy DeVito film breakdown, Patriots run defense steps up, and quick-hit film notes from win over the Bills",
+   "summary": "Breaking down the film and stats from Tommy DeVito's great performance vs. the Bills on Sunday.",
+   "published": "2026-12-07T22:00:58Z",
+   "published_at": "2026-12-07T22:00:58Z",
+   "first_seen_at": "2026-12-08T18:59:09+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NE official",
+     "title": "After Further Review: Tommy DeVito film breakdown, Patriots run defense steps up, and quick-hit film notes from win over the Bills",
+     "url": "https://www.patriots.com/news/after-further-review-tommy-devito-film-breakdown-patriots-run-defense-steps-up-and-quick-hit-film-notes-from-win-over-the-bills"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Bryce Young"
+   ],
+   "headline": "Monday Brew: On Bryce Young handling the Vikings pressure and an update on Jaycee Horn, and more",
+   "summary": "Bryce Young handled the Vikings pressure and noise, punter Sam Martin had a big big day, and Dave Canales discussed their slow start in the loss to the Vikings.",
+   "published": "2026-12-07T21:05:09Z",
+   "published_at": "2026-12-07T21:05:09Z",
+   "first_seen_at": "2026-12-08T18:59:07+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "Monday Brew: On Bryce Young handling the Vikings pressure and an update on Jaycee Horn, and more",
+     "url": "https://www.panthers.com/news/monday-brew-on-bryce-young-handling-the-vikings-pressure-and-an-update-on-jaycee-horn-and-more"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TB",
+   "players": [
+    "Baker Mayfield",
+    "Cade Otton"
+   ],
+   "headline": "Cade Otton Helps Ignite Aerial Game Against Chargers",
+   "summary": "In Week 13, tight end Cade Otton became a go-to target for Baker Mayfield early in the clash over the middle of the field",
+   "published": "2026-12-07T20:47:27Z",
+   "published_at": "2026-12-07T20:47:27Z",
+   "first_seen_at": "2026-12-08T18:59:11+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "TB official",
+     "title": "Cade Otton Helps Ignite Aerial Game Against Chargers",
+     "url": "https://www.buccaneers.com/news/cade-otton-helps-ignite-aerial-game-against-chargers"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Jayden Daniels"
+   ],
+   "headline": "Commanders injury update: Jayden Daniels receives great news after MRI",
+   "summary": "The Commanders got some good, borderline great news on Jayden Daniels. The franchise quarter suffered an ankle injury that took him out of Sunday’s game against the Tennessee Titans, but a Monday MRI came back clean and didn’t show significant damage to the ailing joint. Commanders head coach Dan Quinn made that announcement […]",
+   "published": "2026-12-07T20:32:45Z",
+   "published_at": "2026-12-07T20:32:45Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "hogshaven.com",
+     "title": "Commanders injury update: Jayden Daniels receives great news after MRI",
+     "url": "https://www.hogshaven.com/washington-commanders-injuries/460513/commanders-injury-update-jayden-daniels-mri-ankle-texans-dan-quinn"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Jayden Daniels"
+   ],
+   "headline": "Jayden Daniels injury: Commanders QB aims to play in Week 14 after tests reveal no ankle damage",
+   "summary": "Daniels got hurt on the Commanders' second play from scrimmage on Sunday",
+   "published": "2026-12-07T20:25:49Z",
+   "published_at": "2026-12-07T20:25:49Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Jayden Daniels injury: Commanders QB aims to play in Week 14 after tests reveal no ankle damage",
+     "url": "https://www.cbssports.com/nfl/news/jayden-daniels-injury-update-commanders-titans"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Jayden Daniels"
+   ],
+   "headline": "Dan Quinn gives updates on Jayden Daniels, OL/blocking issues",
+   "summary": "The Washington Commanders were on a three-game winning streak and chasing the Giants for the NFC East crown. Then they visited the 1-10 Titans and the season went back to the way it started, looking ugly. Jayden Daniels waa injured on the first series and the Titans scored on their first play. Disaster in Tennessee […]",
+   "published": "2026-12-07T20:24:34Z",
+   "published_at": "2026-12-07T20:24:34Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "hogshaven.com",
+     "title": "Dan Quinn gives updates on Jayden Daniels, OL/blocking issues",
+     "url": "https://www.hogshaven.com/pressers/460471/dan-quinn-gives-updates-on-jayden-daniels-ol-blocking-issues"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Jahmyr Gibbs"
+   ],
+   "headline": "Detroit Lions offer updates on Jahmyr Gibbs, Bobby Wagner, D.J. Reed",
+   "summary": "On Monday, Detroit Lions coach Dan Campbell offered the much-anticipated Penei Sewell injury update. The news: relatively good. Sewell has a chance to return to action in six weeks—just around when the playoffs start. But Campbell also offered plenty of other updates on players, including the latest on Jahmyr Gibbs’ injury, Bobby Wagner’s potential debut, […]",
+   "published": "2026-12-07T20:14:43Z",
+   "published_at": "2026-12-07T20:14:43Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "prideofdetroit.com",
+     "title": "Detroit Lions offer updates on Jahmyr Gibbs, Bobby Wagner, D.J. Reed",
+     "url": "https://www.prideofdetroit.com/detroit-lions-news/184216/detroit-lions-offers-updates-on-jahmyr-gibbs-bobby-wagner-d-j-reed"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ARI",
+   "players": [
+    "Tyler Allgeier"
+   ],
+   "headline": "Tyler Allgeier's Game Was Super With So Many Snaps",
+   "summary": "Running back played the most in his career",
+   "published": "2026-12-07T20:11:35Z",
+   "published_at": "2026-12-07T20:11:35Z",
+   "first_seen_at": "2026-12-08T18:59:06+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ARI official",
+     "title": "Tyler Allgeier's Game Was Super With So Many Snaps",
+     "url": "https://www.azcardinals.com/news/tyler-allgeier-s-game-was-super-with-so-many-snaps"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Brock Purdy",
+    "Christian McCaffrey"
+   ],
+   "headline": "Brock Purdy and Christian McCaffrey make history in win over Giants",
+   "summary": "In terms of excelling after atypical preparation for a game, Brock Purdy’s performance against the New York Giants ranks as one of the finest of his career. The 49ers quarterback was outstanding as, after flying in via private jet to link up with the team following the birth of his second child, he led a […]",
+   "published": "2026-12-07T19:56:55Z",
+   "published_at": "2026-12-07T19:56:55Z",
+   "first_seen_at": "2026-12-08T18:59:14+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "Brock Purdy and Christian McCaffrey make history in win over Giants",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-news/166872/brock-purdy-christian-mccaffrey-make-history-in-win-over-giants"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Davante Adams"
+   ],
+   "headline": "Injury Updates: Sean McVay expects Myles Garrett to play vs. 49ers; Coleman Shelton will return to practice in Week 14; latest on Davante Adams, Ethan Evans and Omar Speights",
+   "summary": "Rams head coach Sean McVay discusses the statuses of outside linebacker Myles Garrett, offensive lineman Coleman Shelton, wide receiver Davante Adams, punter Ethan Evans and inside linebacker Omar Speights heading into Week 14 against the 49ers.",
+   "published": "2026-12-07T19:21:17Z",
+   "published_at": "2026-12-07T19:21:17Z",
+   "first_seen_at": "2026-12-08T18:59:09+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "LAR official",
+     "title": "Injury Updates: Sean McVay expects Myles Garrett to play vs. 49ers; Coleman Shelton will return to practice in Week 14; latest on Davante Adams, Ethan Evans and Omar Speights",
+     "url": "https://www.therams.com/news/rams-injury-updates-sean-mcvay-expects-myles-garrett-to-play-vs-49ers-and-coleman-shelton-to-return-to-practice-in-week-14-latest-on-davante-adams-ethan-evans-and-omar-speights"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Zach Charbonnet",
+    "Jaxon Smith-Njigba",
+    "Dak Prescott"
+   ],
+   "headline": "Monday Night Football Same-Game Parlay: Cowboys vs. Seahawks best bets",
+   "summary": "Monday Night Football features a matchup between the Dallas Cowboys and Seattle Seahawks, with Jaxon Smith-Njigba and Zach Charbonnet headlining a +700 same-game parlay. Dallas ranks near the bottom of the NFL in both passing and rushing efficiency allowed, presenting favorable opportunities for Seattle's offensive playmakers. We use PFF data to break down the selections and assess Dak Prescott as an optional additional leg.",
+   "published": "2026-12-07T18:28:22Z",
+   "published_at": "2026-12-07T18:28:22Z",
+   "first_seen_at": "2026-12-08T18:59:05+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "Monday Night Football Same-Game Parlay: Cowboys vs. Seahawks best bets",
+     "url": "https://www.pff.com/news/monday-night-football-same-game-parlay-cowboys-vs-seahawks-best-bets"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Davante Adams"
+   ],
+   "headline": "Davante Adams won’t return to Rams this week",
+   "summary": "The Los Angeles Rams will have to wait at least another week to get veteran wide receiver Davante Adams back on the field. Adams will not be activated from injured reserve ahead of the Rams’ Week 14 matchup against the San Francisco 49ers, meaning Los Angeles will remain without one of its most important offensive […]",
+   "published": "2026-12-07T18:15:00Z",
+   "published_at": "2026-12-07T18:15:00Z",
+   "first_seen_at": "2026-12-08T18:59:15+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Davante Adams won’t return to Rams this week",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-injuries/156860/rams-davante-adams-injured-reserve-hamstring"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Michael Penix Jr."
+   ],
+   "headline": "Kevin Stefanski provides updates on Michael Penix Jr.",
+   "summary": "The third-year quarterback left Sunday's game against Detroit with a left shoulder injury.",
+   "published": "2026-12-07T18:02:33Z",
+   "published_at": "2026-12-07T18:02:33Z",
+   "first_seen_at": "2026-12-08T18:59:06+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ATL official",
+     "title": "Kevin Stefanski provides updates on Michael Penix Jr.",
+     "url": "https://www.atlantafalcons.com/news/kevin-stefanski-provides-updates-on-michael-penix-jr"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TEN",
+   "players": [
+    "Carnell Tate"
+   ],
+   "headline": "NFL Week 13: Team of the Week, Player Awards",
+   "summary": "The NFL Week 13 PFF Team of the Week features standout performances from Baker Mayfield, Justin Jefferson and Jaylon Johnson. Tennessee Titans wide receiver Carnell Tate earns Rookie of the Week honors, while the Denver Broncos take home Offensive Line of the Week recognition. Using PFF grades and advanced statistics, we recognize the week's top performers on offense, defense and special teams.",
+   "published": "2026-12-07T17:50:30Z",
+   "published_at": "2026-12-07T17:50:30Z",
+   "first_seen_at": "2026-12-08T18:59:05+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "NFL Week 13: Team of the Week, Player Awards",
+     "url": "https://www.pff.com/news/nfl-week-13-team-of-the-week-player-awards-2"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Michael Penix Jr."
+   ],
+   "headline": "Michael Penix Jr. injury update: Falcons QB ruled out for Week 14 vs. Browns",
+   "summary": "MONDAY UPDATE: During his Monday press conference, head coach Kevin Stefanski told the media that Michael Penix Jr. will NOT start this week against the Cleveland Browns. That was the only detail Stefanski shared. There was no update on the severity of the injury, whether he’ll be out longer than this week, or what the […]",
+   "published": "2026-12-07T17:47:23Z",
+   "published_at": "2026-12-07T17:47:23Z",
+   "first_seen_at": "2026-12-08T18:59:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "thefalcoholic.com",
+     "title": "Michael Penix Jr. injury update: Falcons QB ruled out for Week 14 vs. Browns",
+     "url": "https://www.thefalcoholic.com/atlanta-falcons-injuries/99123/michael-penix-jr-injury-update-shoulder-back-backup-andy-dalton-lions-week-13"
     }
    ]
   }
@@ -1338,6 +1341,6 @@
   "Feeds"
  ],
  "sources_unique": 48,
- "outlets_unique": 22,
- "feeds_generated_at": "2026-12-07T08:52:26+00:00"
+ "outlets_unique": 24,
+ "feeds_generated_at": "2026-12-08T18:59:05+00:00"
 }
