@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:31:15Z",
+  "generated_at": "2026-12-08T20:47:49Z",
   "season": 2026,
   "week": 14,
   "schedule": {
@@ -16,10 +16,10 @@
     ]
   },
   "clocks": {
-    "research_as_of": "2026-12-08T08:31:15Z",
+    "research_as_of": "2026-12-08T20:47:49Z",
     "injuries_as_of": "NOT_PUBLISHED_YET",
     "roster_as_of": "2026-12-08T07:02:45Z",
-    "schedule_as_of": "2026-12-08T07:35:19Z"
+    "schedule_as_of": "2026-12-08T20:45:20Z"
   },
   "injury_report": {
     "status": "NOT_PUBLISHED_YET",
@@ -488,6 +488,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Tyler Booker",
+        "team": "DAL",
+        "position": "G",
+        "snap_pct": 0.86,
+        "snap_pct_prev": 0.4,
+        "delta": 0.46,
+        "sample_games": 11,
+        "as_of_week": 13
+      },
+      {
         "player": "Xavier Restrepo",
         "team": "TEN",
         "position": "WR",
@@ -608,12 +618,32 @@
         "as_of_week": 13
       },
       {
+        "player": "Tory Horton",
+        "team": "SEA",
+        "position": "WR",
+        "snap_pct": 0.41,
+        "snap_pct_prev": 0.07,
+        "delta": 0.34,
+        "sample_games": 11,
+        "as_of_week": 13
+      },
+      {
         "player": "Tyler Higbee",
         "team": "LAR",
         "position": "TE",
         "snap_pct": 0.85,
         "snap_pct_prev": 0.51,
         "delta": 0.34,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Eric Saubert",
+        "team": "SEA",
+        "position": "TE",
+        "snap_pct": 0.52,
+        "snap_pct_prev": 0.19,
+        "delta": 0.33,
         "sample_games": 12,
         "as_of_week": 13
       },
@@ -633,6 +663,16 @@
         "position": "RB",
         "snap_pct": 0.78,
         "snap_pct_prev": 0.46,
+        "delta": 0.32,
+        "sample_games": 9,
+        "as_of_week": 13
+      },
+      {
+        "player": "Emanuel Wilson",
+        "team": "SEA",
+        "position": "RB",
+        "snap_pct": 0.32,
+        "snap_pct_prev": 0.0,
         "delta": 0.32,
         "sample_games": 9,
         "as_of_week": 13
@@ -798,6 +838,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Camden Brown",
+        "team": "DAL",
+        "position": "WR",
+        "snap_pct": 0.27,
+        "snap_pct_prev": 0.05,
+        "delta": 0.22,
+        "sample_games": 7,
+        "as_of_week": 13
+      },
+      {
         "player": "Treylon Burks",
         "team": "WAS",
         "position": "WR",
@@ -825,6 +875,26 @@
         "snap_pct_prev": 0.74,
         "delta": 0.21,
         "sample_games": 11,
+        "as_of_week": 13
+      },
+      {
+        "player": "Kendre Miller",
+        "team": "DAL",
+        "position": "RB",
+        "snap_pct": 0.21,
+        "snap_pct_prev": null,
+        "delta": null,
+        "sample_games": 1,
+        "as_of_week": 13
+      },
+      {
+        "player": "Marquez Valdes-Scantling",
+        "team": "DAL",
+        "position": "WR",
+        "snap_pct": 0.21,
+        "snap_pct_prev": null,
+        "delta": null,
+        "sample_games": 1,
         "as_of_week": 13
       },
       {
@@ -875,6 +945,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.18,
         "sample_games": 3,
+        "as_of_week": 13
+      },
+      {
+        "player": "Nick Kallerup",
+        "team": "SEA",
+        "position": "TE",
+        "snap_pct": 0.46,
+        "snap_pct_prev": 0.28,
+        "delta": 0.18,
+        "sample_games": 9,
         "as_of_week": 13
       },
       {
@@ -988,6 +1068,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Drew Shelton",
+        "team": "DAL",
+        "position": "T",
+        "snap_pct": 0.14,
+        "snap_pct_prev": 0.0,
+        "delta": 0.14,
+        "sample_games": 9,
+        "as_of_week": 13
+      },
+      {
         "player": "Jacory Croskey-Merritt",
         "team": "WAS",
         "position": "RB",
@@ -995,6 +1085,16 @@
         "snap_pct_prev": 0.43,
         "delta": 0.14,
         "sample_games": 8,
+        "as_of_week": 13
+      },
+      {
+        "player": "Sam Howell",
+        "team": "DAL",
+        "position": "QB",
+        "snap_pct": 0.14,
+        "snap_pct_prev": null,
+        "delta": null,
+        "sample_games": 1,
         "as_of_week": 13
       },
       {
@@ -1428,6 +1528,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Irvin Charles",
+        "team": "SEA",
+        "position": "WR",
+        "snap_pct": 0.08,
+        "snap_pct_prev": 0.0,
+        "delta": 0.08,
+        "sample_games": 7,
+        "as_of_week": 13
+      },
+      {
         "player": "Josh Kelly",
         "team": "HOU",
         "position": "WR",
@@ -1478,6 +1588,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Ryan Flournoy",
+        "team": "DAL",
+        "position": "WR",
+        "snap_pct": 0.79,
+        "snap_pct_prev": 0.71,
+        "delta": 0.08,
+        "sample_games": 13,
+        "as_of_week": 13
+      },
+      {
         "player": "T.J. Hockenson",
         "team": "MIN",
         "position": "TE",
@@ -1525,6 +1645,16 @@
         "snap_pct_prev": 0.93,
         "delta": 0.07,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Hunter Luepke",
+        "team": "DAL",
+        "position": "FB",
+        "snap_pct": 0.29,
+        "snap_pct_prev": 0.22,
+        "delta": 0.07,
+        "sample_games": 13,
         "as_of_week": 13
       },
       {
@@ -1728,6 +1858,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Velus Jones Jr.",
+        "team": "SEA",
+        "position": "RB",
+        "snap_pct": 0.05,
+        "snap_pct_prev": 0.0,
+        "delta": 0.05,
+        "sample_games": 8,
+        "as_of_week": 13
+      },
+      {
         "player": "Warren McClendon",
         "team": "LAR",
         "position": "OL",
@@ -1868,6 +2008,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Olusegun Oluwatimi",
+        "team": "SEA",
+        "position": "C",
+        "snap_pct": 0.08,
+        "snap_pct_prev": 0.04,
+        "delta": 0.04,
+        "sample_games": 6,
+        "as_of_week": 13
+      },
+      {
         "player": "Tai Felton",
         "team": "MIN",
         "position": "WR",
@@ -1885,6 +2035,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.04,
         "sample_games": 8,
+        "as_of_week": 13
+      },
+      {
+        "player": "Brevyn Spann-Ford",
+        "team": "DAL",
+        "position": "TE",
+        "snap_pct": 0.77,
+        "snap_pct_prev": 0.74,
+        "delta": 0.03,
+        "sample_games": 13,
         "as_of_week": 13
       },
       {
@@ -2258,6 +2418,16 @@
         "as_of_week": 13
       },
       {
+        "player": "James Mitchell",
+        "team": "DAL",
+        "position": "TE",
+        "snap_pct": 0.14,
+        "snap_pct_prev": 0.13,
+        "delta": 0.01,
+        "sample_games": 6,
+        "as_of_week": 13
+      },
+      {
         "player": "Ko Kieft",
         "team": "TB",
         "position": "TE",
@@ -2438,6 +2608,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Alijah Clark",
+        "team": "DAL",
+        "position": "S",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
         "player": "Alijah Huzzie",
         "team": "JAX",
         "position": "CB",
@@ -2485,6 +2665,16 @@
         "snap_pct_prev": 1.0,
         "delta": 0.0,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Ameer Speed",
+        "team": "DAL",
+        "position": "CB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 13,
         "as_of_week": 13
       },
       {
@@ -3018,6 +3208,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Brandon Aubrey",
+        "team": "DAL",
+        "position": "K",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 13,
+        "as_of_week": 13
+      },
+      {
         "player": "Brandon Cisse",
         "team": "GB",
         "position": "CB",
@@ -3075,6 +3275,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 6,
+        "as_of_week": 13
+      },
+      {
+        "player": "Brandon Pili",
+        "team": "SEA",
+        "position": "NT",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 7,
         "as_of_week": 13
       },
       {
@@ -3158,6 +3368,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Bryan Anger",
+        "team": "DAL",
+        "position": "P",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 13,
+        "as_of_week": 13
+      },
+      {
         "player": "Bryan Cook",
         "team": "CIN",
         "position": "S",
@@ -3225,6 +3445,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Byron Murphy",
+        "team": "SEA",
+        "position": "NT",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 6,
         "as_of_week": 13
       },
       {
@@ -3305,6 +3535,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 11,
+        "as_of_week": 13
+      },
+      {
+        "player": "Caleb Downs",
+        "team": "DAL",
+        "position": "DB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 13,
         "as_of_week": 13
       },
       {
@@ -3608,6 +3848,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Charles Cross",
+        "team": "SEA",
+        "position": "T",
+        "snap_pct": 1.0,
+        "snap_pct_prev": 1.0,
+        "delta": 0.0,
+        "sample_games": 9,
+        "as_of_week": 13
+      },
+      {
         "player": "Charles Demmings",
         "team": "MIN",
         "position": "CB",
@@ -3695,6 +3945,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Chazz Surratt",
+        "team": "SEA",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 8,
         "as_of_week": 13
       },
       {
@@ -3878,6 +4138,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Cobie Durant",
+        "team": "DAL",
+        "position": "CB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 9,
+        "as_of_week": 13
+      },
+      {
         "player": "Cody Barton",
         "team": "TEN",
         "position": "LB",
@@ -3975,6 +4245,26 @@
         "snap_pct_prev": 1.0,
         "delta": 0.0,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Connor O'Toole",
+        "team": "SEA",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 9,
+        "as_of_week": 13
+      },
+      {
+        "player": "Cooper Beebe",
+        "team": "DAL",
+        "position": "C",
+        "snap_pct": 1.0,
+        "snap_pct_prev": 1.0,
+        "delta": 0.0,
+        "sample_games": 13,
         "as_of_week": 13
       },
       {
@@ -4278,6 +4568,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Dante Fowler",
+        "team": "SEA",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
         "player": "Dante Stills",
         "team": "ARI",
         "position": "DL",
@@ -4438,6 +4738,16 @@
         "as_of_week": 13
       },
       {
+        "player": "DeMarcus Lawrence",
+        "team": "SEA",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
         "player": "DeMario Douglas",
         "team": "NE",
         "position": "WR",
@@ -4445,6 +4755,16 @@
         "snap_pct_prev": 0.56,
         "delta": 0.0,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "DeMarvion Overshown",
+        "team": "DAL",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 7,
         "as_of_week": 13
       },
       {
@@ -4485,6 +4805,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 8,
+        "as_of_week": 13
+      },
+      {
+        "player": "Dee Winters",
+        "team": "DAL",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 11,
         "as_of_week": 13
       },
       {
@@ -4578,6 +4908,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Derick Hall",
+        "team": "SEA",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
         "player": "Derrick Barnes",
         "team": "DET",
         "position": "LB",
@@ -4631,6 +4971,16 @@
         "player": "Devon Key",
         "team": "DEN",
         "position": "DB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Devon Witherspoon",
+        "team": "SEA",
+        "position": "CB",
         "snap_pct": 0.0,
         "snap_pct_prev": 0.0,
         "delta": 0.0,
@@ -4738,6 +5088,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Donovan Ezeiruaku",
+        "team": "DAL",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
         "player": "Donovan McMillon",
         "team": "CLE",
         "position": "S",
@@ -4795,6 +5155,16 @@
         "snap_pct_prev": 0.89,
         "delta": 0.0,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Drake Thomas",
+        "team": "SEA",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 10,
         "as_of_week": 13
       },
       {
@@ -4925,6 +5295,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 11,
+        "as_of_week": 13
+      },
+      {
+        "player": "Elijah Garcia",
+        "team": "DAL",
+        "position": "DT",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 10,
         "as_of_week": 13
       },
       {
@@ -5075,6 +5455,16 @@
         "snap_pct_prev": 1.0,
         "delta": 0.0,
         "sample_games": 10,
+        "as_of_week": 13
+      },
+      {
+        "player": "Ernest Jones",
+        "team": "SEA",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
         "as_of_week": 13
       },
       {
@@ -5353,6 +5743,16 @@
         "position": "LB",
         "snap_pct": 0.0,
         "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Grey Zabel",
+        "team": "SEA",
+        "position": "G",
+        "snap_pct": 1.0,
+        "snap_pct_prev": 1.0,
         "delta": 0.0,
         "sample_games": 12,
         "as_of_week": 13
@@ -5678,6 +6078,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Jacob Bobenmoyer",
+        "team": "SEA",
+        "position": "LS",
+        "snap_pct": 0.0,
+        "snap_pct_prev": null,
+        "delta": null,
+        "sample_games": 1,
+        "as_of_week": 13
+      },
+      {
         "player": "Jacob Martin",
         "team": "TEN",
         "position": "DE",
@@ -5928,6 +6338,26 @@
         "as_of_week": 13
       },
       {
+        "player": "Jalen Sundell",
+        "team": "SEA",
+        "position": "C",
+        "snap_pct": 1.0,
+        "snap_pct_prev": 1.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Jalen Thompson",
+        "team": "DAL",
+        "position": "S",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 5,
+        "as_of_week": 13
+      },
+      {
         "player": "Jalyx Hunt",
         "team": "PHI",
         "position": "LB",
@@ -5965,6 +6395,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 11,
+        "as_of_week": 13
+      },
+      {
+        "player": "James Houston",
+        "team": "DAL",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 9,
         "as_of_week": 13
       },
       {
@@ -6091,6 +6531,16 @@
         "player": "Jason Marshall",
         "team": "MIA",
         "position": "CB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Jason Myers",
+        "team": "SEA",
+        "position": "K",
         "snap_pct": 0.0,
         "snap_pct_prev": 0.0,
         "delta": 0.0,
@@ -6428,6 +6878,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Joey Porter Jr.",
+        "team": "DAL",
+        "position": "CB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 8,
+        "as_of_week": 13
+      },
+      {
         "player": "Joey Slye",
         "team": "TEN",
         "position": "K",
@@ -6525,6 +6985,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Jonathan Bullard",
+        "team": "DAL",
+        "position": "DT",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 5,
         "as_of_week": 13
       },
       {
@@ -6768,6 +7238,26 @@
         "as_of_week": 13
       },
       {
+        "player": "Josh Jobe",
+        "team": "SEA",
+        "position": "CB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Josh Jones",
+        "team": "SEA",
+        "position": "G",
+        "snap_pct": 1.0,
+        "snap_pct_prev": 1.0,
+        "delta": 0.0,
+        "sample_games": 11,
+        "as_of_week": 13
+      },
+      {
         "player": "Josh Metellus",
         "team": "MIN",
         "position": "S",
@@ -6918,9 +7408,29 @@
         "as_of_week": 13
       },
       {
+        "player": "Julian Love",
+        "team": "SEA",
+        "position": "S",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 11,
+        "as_of_week": 13
+      },
+      {
         "player": "Julius Wood",
         "team": "MIA",
         "position": "S",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Justin Barron",
+        "team": "DAL",
+        "position": "LB",
         "snap_pct": 0.0,
         "snap_pct_prev": 0.0,
         "delta": 0.0,
@@ -7348,6 +7858,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Kenny Clark",
+        "team": "DAL",
+        "position": "DT",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 13,
+        "as_of_week": 13
+      },
+      {
         "player": "Kenny Moore",
         "team": "PHI",
         "position": "DB",
@@ -7698,6 +8218,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Leonard Williams",
+        "team": "SEA",
+        "position": "DT",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 10,
+        "as_of_week": 13
+      },
+      {
         "player": "Levi Drake Rodriguez",
         "team": "MIN",
         "position": "DL",
@@ -7868,6 +8398,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Malachi Lawrence",
+        "team": "DAL",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 9,
+        "as_of_week": 13
+      },
+      {
         "player": "Malcolm DeWalt",
         "team": "CAR",
         "position": "CB",
@@ -7915,6 +8455,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Malik Hooker",
+        "team": "DAL",
+        "position": "S",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 11,
         "as_of_week": 13
       },
       {
@@ -8008,6 +8558,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Marist Liufau",
+        "team": "DAL",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 5,
+        "as_of_week": 13
+      },
+      {
         "player": "Markel Bell",
         "team": "PHI",
         "position": "T",
@@ -8015,6 +8575,16 @@
         "snap_pct_prev": 1.0,
         "delta": 0.0,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Markquese Bell",
+        "team": "DAL",
+        "position": "S",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 13,
         "as_of_week": 13
       },
       {
@@ -8258,6 +8828,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Michael Dickson",
+        "team": "SEA",
+        "position": "P",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
         "player": "Michael Hall",
         "team": "CLE",
         "position": "DT",
@@ -8345,6 +8925,16 @@
         "snap_pct_prev": 1.0,
         "delta": 0.0,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Mike Morris",
+        "team": "SEA",
+        "position": "DE",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 10,
         "as_of_week": 13
       },
       {
@@ -8548,6 +9138,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Nehemiah Pritchett",
+        "team": "SEA",
+        "position": "CB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
         "player": "Neville Gallimore",
         "team": "CHI",
         "position": "DL",
@@ -8605,6 +9205,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 9,
+        "as_of_week": 13
+      },
+      {
+        "player": "Nick Emmanwori",
+        "team": "SEA",
+        "position": "S",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 11,
         "as_of_week": 13
       },
       {
@@ -8738,6 +9348,26 @@
         "as_of_week": 13
       },
       {
+        "player": "Otito Ogbonnia",
+        "team": "DAL",
+        "position": "DT",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 13,
+        "as_of_week": 13
+      },
+      {
+        "player": "P.J. Locke",
+        "team": "DAL",
+        "position": "S",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 5,
+        "as_of_week": 13
+      },
+      {
         "player": "PJ Jules",
         "team": "CIN",
         "position": "S",
@@ -8783,6 +9413,16 @@
         "position": "QB",
         "snap_pct": 1.0,
         "snap_pct_prev": 1.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Patrick O'Connell",
+        "team": "SEA",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 12,
         "as_of_week": 13
@@ -8898,6 +9538,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Quenton Nelson",
+        "team": "SEA",
+        "position": "G",
+        "snap_pct": 1.0,
+        "snap_pct_prev": 1.0,
+        "delta": 0.0,
+        "sample_games": 2,
+        "as_of_week": 13
+      },
+      {
         "player": "Quincy Williams",
         "team": "CLE",
         "position": "LB",
@@ -8905,6 +9555,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Quinnen Williams",
+        "team": "DAL",
+        "position": "DT",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 13,
         "as_of_week": 13
       },
       {
@@ -8945,6 +9605,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 11,
+        "as_of_week": 13
+      },
+      {
+        "player": "Rashan Gary",
+        "team": "DAL",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 13,
         "as_of_week": 13
       },
       {
@@ -9118,6 +9788,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Rodney Thomas II",
+        "team": "SEA",
+        "position": "S",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
         "player": "Roger McCreary",
         "team": "DET",
         "position": "CB",
@@ -9248,6 +9928,26 @@
         "as_of_week": 13
       },
       {
+        "player": "Rylie Mills",
+        "team": "SEA",
+        "position": "DT",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 11,
+        "as_of_week": 13
+      },
+      {
+        "player": "Sam Darnold",
+        "team": "SEA",
+        "position": "QB",
+        "snap_pct": 1.0,
+        "snap_pct_prev": 1.0,
+        "delta": 0.0,
+        "sample_games": 9,
+        "as_of_week": 13
+      },
+      {
         "player": "Sam Franklin",
         "team": "BUF",
         "position": "DB",
@@ -9328,6 +10028,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Shavon Revel",
+        "team": "DAL",
+        "position": "CB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
         "player": "Shelby Harris",
         "team": "NYG",
         "position": "DL",
@@ -9345,6 +10055,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Shemar James",
+        "team": "DAL",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 13,
         "as_of_week": 13
       },
       {
@@ -9608,6 +10328,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Terence Steele",
+        "team": "DAL",
+        "position": "T",
+        "snap_pct": 1.0,
+        "snap_pct_prev": 1.0,
+        "delta": 0.0,
+        "sample_games": 13,
+        "as_of_week": 13
+      },
+      {
         "player": "Terrel Bernard",
         "team": "BUF",
         "position": "LB",
@@ -9798,6 +10528,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Trent Sieg",
+        "team": "DAL",
+        "position": "LS",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 13,
+        "as_of_week": 13
+      },
+      {
         "player": "Trent Williams",
         "team": "SF",
         "position": "T",
@@ -9825,6 +10565,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Trevon Diggs",
+        "team": "SEA",
+        "position": "CB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 7,
         "as_of_week": 13
       },
       {
@@ -9938,6 +10688,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Ty Okada",
+        "team": "SEA",
+        "position": "S",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 8,
+        "as_of_week": 13
+      },
+      {
         "player": "Ty Robinson",
         "team": "PHI",
         "position": "DT",
@@ -10008,6 +10768,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Tyler Guyton",
+        "team": "DAL",
+        "position": "T",
+        "snap_pct": 1.0,
+        "snap_pct_prev": 1.0,
+        "delta": 0.0,
+        "sample_games": 13,
+        "as_of_week": 13
+      },
+      {
         "player": "Tyler Lacy",
         "team": "DET",
         "position": "DL",
@@ -10058,6 +10828,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Tyler Smith",
+        "team": "DAL",
+        "position": "G",
+        "snap_pct": 1.0,
+        "snap_pct_prev": 1.0,
+        "delta": 0.0,
+        "sample_games": 9,
+        "as_of_week": 13
+      },
+      {
         "player": "Tyler Steen",
         "team": "PHI",
         "position": "G",
@@ -10085,6 +10865,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 10,
+        "as_of_week": 13
+      },
+      {
+        "player": "Tyrice Knight",
+        "team": "SEA",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 12,
         "as_of_week": 13
       },
       {
@@ -10125,6 +10915,16 @@
         "snap_pct_prev": 0.0,
         "delta": 0.0,
         "sample_games": 11,
+        "as_of_week": 13
+      },
+      {
+        "player": "Uchenna Nwosu",
+        "team": "SEA",
+        "position": "LB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.0,
+        "delta": 0.0,
+        "sample_games": 10,
         "as_of_week": 13
       },
       {
@@ -10508,6 +11308,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Brady Russell",
+        "team": "SEA",
+        "position": "FB",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.01,
+        "delta": -0.01,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
         "player": "John Ojukwu",
         "team": "PHI",
         "position": "T",
@@ -10858,6 +11668,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Luke Schoonmaker",
+        "team": "DAL",
+        "position": "TE",
+        "snap_pct": 0.18,
+        "snap_pct_prev": 0.21,
+        "delta": -0.03,
+        "sample_games": 11,
+        "as_of_week": 13
+      },
+      {
         "player": "Roman Wilson",
         "team": "PIT",
         "position": "WR",
@@ -10973,6 +11793,16 @@
         "position": "TE",
         "snap_pct": 0.88,
         "snap_pct_prev": 0.92,
+        "delta": -0.04,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "George Pickens",
+        "team": "DAL",
+        "position": "WR",
+        "snap_pct": 0.73,
+        "snap_pct_prev": 0.77,
         "delta": -0.04,
         "sample_games": 12,
         "as_of_week": 13
@@ -11238,6 +12068,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Zach Charbonnet",
+        "team": "SEA",
+        "position": "RB",
+        "snap_pct": 0.57,
+        "snap_pct_prev": 0.63,
+        "delta": -0.06,
+        "sample_games": 5,
+        "as_of_week": 13
+      },
+      {
         "player": "Chris Olave",
         "team": "NO",
         "position": "WR",
@@ -11448,6 +12288,16 @@
         "as_of_week": 13
       },
       {
+        "player": "AJ Barner",
+        "team": "SEA",
+        "position": "TE",
+        "snap_pct": 0.9,
+        "snap_pct_prev": 1.0,
+        "delta": -0.1,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
         "player": "Gavin Bartholomew",
         "team": "MIN",
         "position": "TE",
@@ -11525,6 +12375,16 @@
         "snap_pct_prev": 0.18,
         "delta": -0.11,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "CeeDee Lamb",
+        "team": "DAL",
+        "position": "WR",
+        "snap_pct": 0.77,
+        "snap_pct_prev": 0.88,
+        "delta": -0.11,
+        "sample_games": 13,
         "as_of_week": 13
       },
       {
@@ -11728,6 +12588,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Dak Prescott",
+        "team": "DAL",
+        "position": "QB",
+        "snap_pct": 0.86,
+        "snap_pct_prev": 1.0,
+        "delta": -0.14,
+        "sample_games": 13,
+        "as_of_week": 13
+      },
+      {
         "player": "Evan Engram",
         "team": "DEN",
         "position": "TE",
@@ -11868,6 +12738,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Broderick Jones",
+        "team": "DAL",
+        "position": "T",
+        "snap_pct": 0.04,
+        "snap_pct_prev": 0.21,
+        "delta": -0.17,
+        "sample_games": 13,
+        "as_of_week": 13
+      },
+      {
         "player": "Chris Rodriguez",
         "team": "JAX",
         "position": "RB",
@@ -11885,6 +12765,16 @@
         "snap_pct_prev": 0.26,
         "delta": -0.17,
         "sample_games": 11,
+        "as_of_week": 13
+      },
+      {
+        "player": "Rashid Shaheed",
+        "team": "SEA",
+        "position": "WR",
+        "snap_pct": 0.52,
+        "snap_pct_prev": 0.69,
+        "delta": -0.17,
+        "sample_games": 10,
         "as_of_week": 13
       },
       {
@@ -11995,6 +12885,16 @@
         "snap_pct_prev": 1.0,
         "delta": -0.23,
         "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
+        "player": "Javonte Williams",
+        "team": "DAL",
+        "position": "RB",
+        "snap_pct": 0.61,
+        "snap_pct_prev": 0.84,
+        "delta": -0.23,
+        "sample_games": 13,
         "as_of_week": 13
       },
       {
@@ -12118,6 +13018,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Beau Stephens",
+        "team": "SEA",
+        "position": "G",
+        "snap_pct": 0.0,
+        "snap_pct_prev": 0.3,
+        "delta": -0.3,
+        "sample_games": 9,
+        "as_of_week": 13
+      },
+      {
         "player": "Zach Ertz",
         "team": "PHI",
         "position": "TE",
@@ -12178,6 +13088,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Jaxon Smith-Njigba",
+        "team": "SEA",
+        "position": "WR",
+        "snap_pct": 0.62,
+        "snap_pct_prev": 0.99,
+        "delta": -0.37,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
         "player": "Denzel Boston",
         "team": "CLE",
         "position": "WR",
@@ -12228,6 +13148,16 @@
         "as_of_week": 13
       },
       {
+        "player": "Cooper Kupp",
+        "team": "SEA",
+        "position": "WR",
+        "snap_pct": 0.37,
+        "snap_pct_prev": 0.81,
+        "delta": -0.44,
+        "sample_games": 12,
+        "as_of_week": 13
+      },
+      {
         "player": "Ollie Gordon",
         "team": "MIA",
         "position": "RB",
@@ -12275,6 +13205,16 @@
         "snap_pct_prev": 0.96,
         "delta": -0.55,
         "sample_games": 8,
+        "as_of_week": 13
+      },
+      {
+        "player": "Bobby Hart",
+        "team": "SEA",
+        "position": "T",
+        "snap_pct": 0.1,
+        "snap_pct_prev": 0.77,
+        "delta": -0.67,
+        "sample_games": 3,
         "as_of_week": 13
       },
       {
@@ -12411,9 +13351,9 @@
     {
       "source": "snap_counts_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-07T12:01:21Z",
+      "retrieved_at": "2026-12-08T12:01:54Z",
       "status": "OK",
-      "rows": 17924
+      "rows": 18018
     },
     {
       "source": "press_feeds",
