@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:04:21Z",
+  "generated_at": "2026-12-09T21:36:33Z",
   "season": 2026,
   "week": 14,
   "schedule": {
@@ -16,21 +16,237 @@
     ]
   },
   "clocks": {
-    "research_as_of": "2026-12-09T06:04:21Z",
-    "injuries_as_of": "NOT_PUBLISHED_YET",
-    "roster_as_of": "2026-12-08T07:02:45Z",
-    "schedule_as_of": "2026-12-09T05:45:20Z"
+    "research_as_of": "2026-12-09T21:36:33Z",
+    "injuries_as_of": "week 14 PARTIAL · 2 of 30 clubs filed",
+    "roster_as_of": "2026-12-09T07:03:01Z",
+    "schedule_as_of": "2026-12-09T21:35:20Z"
   },
   "injury_report": {
-    "status": "NOT_PUBLISHED_YET",
+    "status": "PARTIALLY_FILED",
     "week": 14,
-    "rows": [],
-    "last_published_week": 13,
-    "note": "clubs file the week's report from Wednesday on; the previous week's designation is NOT carried forward as if it were this week's"
+    "rows": [
+      {
+        "team": "MIN",
+        "gsis_id": "00-0031360",
+        "full_name": "Kyle Van Noy",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "MIN",
+        "gsis_id": "00-0035272",
+        "full_name": "Andrew Van Ginkel",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "MIN",
+        "gsis_id": "00-0035276",
+        "full_name": "Blake Cashman",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "MIN",
+        "gsis_id": "00-0036222",
+        "full_name": "Isaiah Rodgers",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "MIN",
+        "gsis_id": "00-0036616",
+        "full_name": "Christian Darrisaw",
+        "position": "T",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "MIN",
+        "gsis_id": "00-0038994",
+        "full_name": "Jordan Addison",
+        "position": "WR",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "MIN",
+        "gsis_id": "00-0040500",
+        "full_name": "Joe Huber",
+        "position": "G",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "MIN",
+        "gsis_id": "00-0040506",
+        "full_name": "Myles Price",
+        "position": "WR",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "MIN",
+        "gsis_id": "00-0041083",
+        "full_name": "Charles Demmings",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "NE",
+        "gsis_id": "00-0031330",
+        "full_name": "Morgan Moses",
+        "position": "T",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "NE",
+        "gsis_id": "00-0034778",
+        "full_name": "Carlton Davis III",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "NE",
+        "gsis_id": "00-0036187",
+        "full_name": "Reggie Gilliam",
+        "position": "FB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "NE",
+        "gsis_id": "00-0036813",
+        "full_name": "Christian Elliss",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "NE",
+        "gsis_id": "00-0036875",
+        "full_name": "Rhamondre Stevenson",
+        "position": "RB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "NE",
+        "gsis_id": "00-0036981",
+        "full_name": "Christian Barmore",
+        "position": "DT",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "NE",
+        "gsis_id": "00-0037253",
+        "full_name": "Marcus Jones",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "NE",
+        "gsis_id": "00-0038476",
+        "full_name": "Tommy DeVito",
+        "position": "QB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "NE",
+        "gsis_id": "00-0038621",
+        "full_name": "DeMario Douglas",
+        "position": "WR",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "NE",
+        "gsis_id": "00-0039770",
+        "full_name": "Charles Woods",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "NE",
+        "gsis_id": "00-0039851",
+        "full_name": "Drake Maye",
+        "position": "QB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      }
+    ],
+    "teams": 2,
+    "teams_filed": [
+      "MIN",
+      "NE"
+    ],
+    "teams_expected": 30,
+    "teams_pending": [
+      "ATL",
+      "BAL",
+      "BUF",
+      "CAR",
+      "CHI",
+      "CIN",
+      "CLE",
+      "DEN",
+      "DET",
+      "GB",
+      "HOU",
+      "IND",
+      "JAX",
+      "KC",
+      "LAC",
+      "LAR",
+      "LV",
+      "MIA",
+      "NO",
+      "NYG",
+      "NYJ",
+      "PHI",
+      "PIT",
+      "SEA",
+      "SF",
+      "TB",
+      "TEN",
+      "WAS"
+    ],
+    "with_designation": 0
   },
   "jobs": {
     "status": "PUBLISHED",
-    "effective_at": "2026-12-08T07:00:58Z",
+    "effective_at": "2026-12-09T07:01:05Z",
     "teams": 32,
     "kickers": {
       "ARI": {
@@ -13337,16 +13553,16 @@
     {
       "source": "injuries_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-08T07:01:07Z",
+      "retrieved_at": "2026-12-09T07:01:11Z",
       "status": "OK",
-      "rows": 4182
+      "rows": 4202
     },
     {
       "source": "depth_charts_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-08T07:01:09Z",
+      "retrieved_at": "2026-12-09T07:01:13Z",
       "status": "OK",
-      "rows": 881788
+      "rows": 884186
     },
     {
       "source": "snap_counts_2026.parquet",
@@ -13365,13 +13581,94 @@
     }
   ],
   "unknowns": [
-    "official injury report for week 14: NOT_PUBLISHED_YET",
+    "official injury report for week 14: 28 of 30 clubs have not filed yet (ATL, BAL, BUF, CAR, CHI, CIN, CLE, DEN, DET, GB, HOU, IND, JAX, KC, LAC, LAR, LV, MIA, NO, NYG, NYJ, PHI, PIT, SEA, SF, TB, TEN, WAS) — no designation for their players means NOT REPORTED, not healthy",
     "route participation: nflverse does not publish per-player routes in this dataset, so role is measured by snap share and targets, not routes",
     "press, unofficial depth charts and transactions: SOURCE UNAVAILABLE from this environment"
   ],
   "diff": {
     "against": "2026-12-08.json",
-    "new": [],
+    "new": [
+      {
+        "key": "MIN:Kyle Van Noy",
+        "now": "None"
+      },
+      {
+        "key": "MIN:Andrew Van Ginkel",
+        "now": "None"
+      },
+      {
+        "key": "MIN:Blake Cashman",
+        "now": "None"
+      },
+      {
+        "key": "MIN:Isaiah Rodgers",
+        "now": "None"
+      },
+      {
+        "key": "MIN:Christian Darrisaw",
+        "now": "None"
+      },
+      {
+        "key": "MIN:Jordan Addison",
+        "now": "None"
+      },
+      {
+        "key": "MIN:Joe Huber",
+        "now": "None"
+      },
+      {
+        "key": "MIN:Myles Price",
+        "now": "None"
+      },
+      {
+        "key": "MIN:Charles Demmings",
+        "now": "None"
+      },
+      {
+        "key": "NE:Morgan Moses",
+        "now": "None"
+      },
+      {
+        "key": "NE:Carlton Davis III",
+        "now": "None"
+      },
+      {
+        "key": "NE:Reggie Gilliam",
+        "now": "None"
+      },
+      {
+        "key": "NE:Christian Elliss",
+        "now": "None"
+      },
+      {
+        "key": "NE:Rhamondre Stevenson",
+        "now": "None"
+      },
+      {
+        "key": "NE:Christian Barmore",
+        "now": "None"
+      },
+      {
+        "key": "NE:Marcus Jones",
+        "now": "None"
+      },
+      {
+        "key": "NE:Tommy DeVito",
+        "now": "None"
+      },
+      {
+        "key": "NE:DeMario Douglas",
+        "now": "None"
+      },
+      {
+        "key": "NE:Charles Woods",
+        "now": "None"
+      },
+      {
+        "key": "NE:Drake Maye",
+        "now": "None"
+      }
+    ],
     "changed": [],
     "removed": [],
     "unchanged": 32
