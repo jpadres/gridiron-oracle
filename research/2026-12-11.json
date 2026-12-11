@@ -1,0 +1,1343 @@
+{
+ "date": "2026-12-11",
+ "schema_version": 2,
+ "items": [
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Patrick Mahomes"
+   ],
+   "headline": "‘They’re Really Dangerous,’ ‘So Many Different Ways They Can Beat You’ — Tom Brady Gives Honest Review of Patrick Mahomes-Led Chiefs",
+   "summary": "",
+   "published": "2026-12-10T23:23:08Z",
+   "published_at": "2026-12-10T23:23:08Z",
+   "first_seen_at": "2026-12-10T23:26:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘They’re Really Dangerous,’ ‘So Many Different Ways They Can Beat You’ — Tom Brady Gives Honest Review of Patrick Mahomes-Led Chiefs",
+     "url": "https://www.profootballnetwork.com/tom-brady-patrick-mahomes-chiefs-dangerous"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NE",
+   "players": [
+    "Tommy DeVito"
+   ],
+   "headline": "Patriots vs. Vikings prediction: Can Tommy DeVito work his magic against Vikings' defense?",
+   "summary": "Tommy DeVito and the Patriots pursue their third consecutive victory as Kirk Cousins and the Vikings visit Foxborough for a pivotal Thursday night matchup with major playoff implications",
+   "published": "2026-12-10T23:17:58Z",
+   "published_at": "2026-12-10T23:17:58Z",
+   "first_seen_at": "2026-12-10T23:26:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Patriots vs. Vikings prediction: Can Tommy DeVito work his magic against Vikings' defense?",
+     "url": "https://www.cbssports.com/nfl/news/patriots-vs-vikings-prediction-odds-spread-line-thursday-night-football-picks"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Joe Burrow"
+   ],
+   "headline": "‘Stop Patting the Baby to Sleep,’ ‘I Have No Trust at All in Cincinnati’ — Super Bowl Champion Criticizes Bengals QB Joe Burrow After Loss to Browns",
+   "summary": "",
+   "published": "2026-12-10T23:13:16Z",
+   "published_at": "2026-12-10T23:13:16Z",
+   "first_seen_at": "2026-12-10T23:26:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Stop Patting the Baby to Sleep,’ ‘I Have No Trust at All in Cincinnati’ — Super Bowl Champion Criticizes Bengals QB Joe Burrow After Loss to Browns",
+     "url": "https://www.profootballnetwork.com/sb-champ-joe-burrow-bengals-loss-browns"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Mike Evans"
+   ],
+   "headline": "There was one notable difference in the 49ers’ injury report",
+   "summary": "Mike Evans and Dominick Puni missed practice for the second straight day",
+   "published": "2026-12-10T22:57:10Z",
+   "published_at": "2026-12-10T22:57:10Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "There was one notable difference in the 49ers’ injury report",
+     "url": "https://sports.yahoo.com/nfl/articles/one-notable-difference-49ers-injury-225710672.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Mike Evans"
+   ],
+   "headline": "WR Deebo Samuel returns to practice, but WR Mike Evans remains out",
+   "summary": "49ers wide receiver Mike Evans remained out of practice Thursday.",
+   "published": "2026-12-10T22:52:41Z",
+   "published_at": "2026-12-10T22:52:41Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "WR Deebo Samuel returns to practice, but WR Mike Evans remains out",
+     "url": "https://sports.yahoo.com/nfl/articles/wr-deebo-samuel-returns-practice-225241315.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAC",
+   "players": [
+    "Justin Herbert"
+   ],
+   "headline": "Can a midseason change save Justin Herbert? Why Mike McDaniel's firing might fuel a QB rebound",
+   "summary": "The Chargers shook up their coaching staff, and Herbert might benefit down the stretch of the season",
+   "published": "2026-12-10T22:50:58Z",
+   "published_at": "2026-12-10T22:50:58Z",
+   "first_seen_at": "2026-12-10T23:26:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Can a midseason change save Justin Herbert? Why Mike McDaniel's firing might fuel a QB rebound",
+     "url": "https://www.cbssports.com/nfl/news/can-offensive-coordinator-save-justin-herbert-mike-mcdaniel-firing-qb-rebound"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LV",
+   "players": [
+    "Ashton Jeanty"
+   ],
+   "headline": "Quicker starts, scoring early a must-do for Raiders in Week 14 and beyond",
+   "summary": "Getting running back Ashton Jeanty in open space as both a runner and receiver key for Las Vegas Raiders offense",
+   "published": "2026-12-10T22:42:00Z",
+   "published_at": "2026-12-10T22:42:00Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Quicker starts, scoring early a must-do for Raiders in Week 14 and beyond",
+     "url": "https://sports.yahoo.com/nfl/articles/quicker-starts-scoring-early-must-224200557.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "HOU",
+   "players": [
+    "Tank Dell"
+   ],
+   "headline": "Texans see return of DE Danielle Hunter, WR Tank Dell to practice",
+   "summary": "The Texans saw the return of wide receiver Tank Dell (shoulder) and defensive end Danielle Hunter (hamstring) to practice Thursday.",
+   "published": "2026-12-10T22:37:31Z",
+   "published_at": "2026-12-10T22:37:31Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Texans see return of DE Danielle Hunter, WR Tank Dell to practice",
+     "url": "https://sports.yahoo.com/nfl/articles/texans-see-return-danielle-hunter-223731718.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "JAX",
+   "players": [
+    "Parker Washington",
+    "Bhayshul Tuten"
+   ],
+   "headline": "Jaguars list Bhayshul Tuten, Parker Washington as limited practice participants",
+   "summary": "Reporters at the open portion of Thursday's Jaguars practice noted that wide receiver Parker Washington had returned to the field and the Jaguars say that running back Bhayshul Tuten was able to participate as well.",
+   "published": "2026-12-10T22:34:21Z",
+   "published_at": "2026-12-10T22:34:21Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Jaguars list Bhayshul Tuten, Parker Washington as limited practice participants",
+     "url": "https://sports.yahoo.com/nfl/articles/jaguars-list-bhayshul-tuten-parker-223421508.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Jayden Daniels"
+   ],
+   "headline": "Jayden Daniels: No limitations with ankle, must raise Commanders standard during playoff push",
+   "summary": "Jayden Daniels knows he must set a proper tone, raise the standard for Commanders to finish season strong",
+   "published": "2026-12-10T22:32:03Z",
+   "published_at": "2026-12-10T22:32:03Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Jayden Daniels: No limitations with ankle, must raise Commanders standard during playoff push",
+     "url": "https://sports.yahoo.com/nfl/articles/jayden-daniels-no-limitations-ankle-223203507.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Jayden Daniels"
+   ],
+   "headline": "Jayden Daniels has no limitations with ankle, must elevate Commanders",
+   "summary": "Jayden Daniels’ health was a major concern coming out of that Week 13 loss to the Tennessee Titans. The third-year Commanders quarterback left that game with an ankle injury, returned for a bit but couldn’t stay. Daniels went back into the locker room two series late for a different tape technique, pleading with the trainers […]",
+   "published": "2026-12-10T22:32:03Z",
+   "published_at": "2026-12-10T22:32:03Z",
+   "first_seen_at": "2026-12-10T23:26:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "hogshaven.com",
+     "title": "Jayden Daniels has no limitations with ankle, must elevate Commanders",
+     "url": "https://www.hogshaven.com/washington-commanders-news/461357/jayden-daniels-has-no-limitations-with-ankle-must-elevate-commanders"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Jaxon Smith-Njigba",
+    "Brock Bowers",
+    "George Kittle"
+   ],
+   "headline": "Brock Bowers’ next contract will force Raiders into $80 million WR dilemma",
+   "summary": "Las Vegas Raiders tight end Brock Bowers, Seattle Seahawks wide receiver Jaxon Smith-Njigba and San Francisco 49ers tight end George Kittle gathered.As a rival NFL executive put it, the Raiders...",
+   "published": "2026-12-10T22:18:30Z",
+   "published_at": "2026-12-10T22:18:30Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Brock Bowers’ next contract will force Raiders into $80 million WR dilemma",
+     "url": "https://sports.yahoo.com/nfl/articles/brock-bowers-next-contract-force-221830248.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Cam Skattebo"
+   ],
+   "headline": "Cam Skattebo returns to practice as a limited participant",
+   "summary": "The Giants had every player on the 53-man roster on the field for Thursday's practice, including running back Cam Skattebo.",
+   "published": "2026-12-10T22:12:55Z",
+   "published_at": "2026-12-10T22:12:55Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Cam Skattebo returns to practice as a limited participant",
+     "url": "https://sports.yahoo.com/nfl/articles/cam-skattebo-returns-practice-limited-221255414.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYJ",
+   "players": [
+    "Garrett Wilson"
+   ],
+   "headline": "Jets WR Garrett Wilson Ready for Another Battle with Broncos CB Patrick Surtain II",
+   "summary": "‘It’s Always About Playing Against Some of the Best in the World’",
+   "published": "2026-12-10T22:05:00Z",
+   "published_at": "2026-12-10T22:05:00Z",
+   "first_seen_at": "2026-12-10T23:26:47+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NYJ official",
+     "title": "Jets WR Garrett Wilson Ready for Another Battle with Broncos CB Patrick Surtain II",
+     "url": "https://www.newyorkjets.com/news/garrett-wilson-patrick-surtain-matchup-jets-broncos-12-10-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Malik Nabers"
+   ],
+   "headline": "Giants, Malik Nabers say his sideline demeanor is ‘emotional’ but not ‘malicious’",
+   "summary": "In the wake of Malik Nabers’ sideline rant during Sunday’s loss to the San Francisco 49ers, offensive coordinator Matt Nagy said on Thursday there have been conversations between himself, Nabers, and quarterback J.J. McCarthy. “All three,” Nagy said. “So myself and Leek, we got together and talked and it was a very healthy conversation. He […]",
+   "published": "2026-12-10T22:03:55Z",
+   "published_at": "2026-12-10T22:03:55Z",
+   "first_seen_at": "2026-12-10T23:26:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "bigblueview.com",
+     "title": "Giants, Malik Nabers say his sideline demeanor is ‘emotional’ but not ‘malicious’",
+     "url": "https://www.bigblueview.com/new-york-giants-news/183433/giants-malik-nabers-say-his-sideline-demeanor-is-emotional-but-not-malicious"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Bijan Robinson"
+   ],
+   "headline": "Browns' defense plans to limit Bijan Robinson and Falcons' rushing attack",
+   "summary": "The Falcons average the seventh most rushing yards per game in the NFL",
+   "published": "2026-12-10T21:54:13Z",
+   "published_at": "2026-12-10T21:54:13Z",
+   "first_seen_at": "2026-12-10T23:26:46+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CLE official",
+     "title": "Browns' defense plans to limit Bijan Robinson and Falcons' rushing attack",
+     "url": "https://www.clevelandbrowns.com/news/browns-defense-plans-to-limit-bijan-robinson-and-falcons-rushing-attack"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TB",
+   "players": [
+    "Derrick Henry"
+   ],
+   "headline": "2026 Game Preview: Buccaneers-Ravens, Week 14",
+   "summary": "As they try to keep their focus narrowly on the immediate task ahead, the Bucs will head to Baltimore, where the challenges include monster RB Derrick Henry and emerging-star pass-rusher Mike Green",
+   "published": "2026-12-10T21:44:00Z",
+   "published_at": "2026-12-10T21:44:00Z",
+   "first_seen_at": "2026-12-10T23:26:47+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "TB official",
+     "title": "2026 Game Preview: Buccaneers-Ravens, Week 14",
+     "url": "https://www.buccaneers.com/news/2026-game-preview-buccaneers-ravens-week-14"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Jayden Daniels"
+   ],
+   "headline": "Injury reports full participation for Jayden Daniels on Thursday",
+   "summary": "Commanders quarterback Jayden Daniels said Thursday that he will play in Sunday's game against the Texans with no limitations.",
+   "published": "2026-12-10T21:43:59Z",
+   "published_at": "2026-12-10T21:43:59Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Injury reports full participation for Jayden Daniels on Thursday",
+     "url": "https://sports.yahoo.com/nfl/articles/injury-reports-full-participation-jayden-214359884.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Jayden Daniels"
+   ],
+   "headline": "Washington CB Amik Robertson returns to practice, Jayden Daniels involvement upgraded",
+   "summary": "Commanders CB Amik Robertson practiced for the first time since injuring his ankle preparing for the Bengals in Week 11",
+   "published": "2026-12-10T21:23:38Z",
+   "published_at": "2026-12-10T21:23:38Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Washington CB Amik Robertson returns to practice, Jayden Daniels involvement upgraded",
+     "url": "https://sports.yahoo.com/nfl/articles/washington-cb-amik-robertson-returns-212338196.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAC",
+   "players": [
+    "Justin Herbert"
+   ],
+   "headline": "'Go be Justin Herbert.' Chargers interim OC wants quarterback to be 'comfortable'",
+   "summary": "Shane Day wants to set up Justin Herbert for success over the final five games of the season by letting the quarterback do whatever makes him comfortable.",
+   "published": "2026-12-10T21:16:31Z",
+   "published_at": "2026-12-10T21:16:31Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "'Go be Justin Herbert.' Chargers interim OC wants quarterback to be 'comfortable'",
+     "url": "https://sports.yahoo.com/nfl/articles/justin-herbert-chargers-interim-oc-211631474.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Cam Skattebo"
+   ],
+   "headline": "Cam Skattebo returns to practice for Giants",
+   "summary": "Some good news for New York on the injury front.",
+   "published": "2026-12-10T21:12:37Z",
+   "published_at": "2026-12-10T21:12:37Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Cam Skattebo returns to practice for Giants",
+     "url": "https://sports.yahoo.com/nfl/articles/cam-skattebo-returns-practice-giants-211237691.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Cam Skattebo"
+   ],
+   "headline": "Cam Skattebo returns to practice for NY Giants",
+   "summary": "There was no mistaking that running back Cam Skattebo returned to practice on Thursday for the New York Giants. All you had to do was listen to the sounds coming from the Giants’ practice field as Skattebo practiced for the first time since his Week 12 calf injury against the Indianapolis Colts. The Giants are […]",
+   "published": "2026-12-10T21:12:37Z",
+   "published_at": "2026-12-10T21:12:37Z",
+   "first_seen_at": "2026-12-10T23:26:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "bigblueview.com",
+     "title": "Cam Skattebo returns to practice for NY Giants",
+     "url": "https://www.bigblueview.com/new-york-giants-injuries/183421/injury-report-cam-skattebo-returns-to-practice-for-ny-giants"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Jahmyr Gibbs"
+   ],
+   "headline": "Lions, Titans Week 14 injury report: Jahmyr Gibbs misses 2nd practice",
+   "summary": "Taking a closer look at the Detroit Lions and Tennessee Titans Thursday injury report for Week 14.",
+   "published": "2026-12-10T21:10:22Z",
+   "published_at": "2026-12-10T21:10:22Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Lions, Titans Week 14 injury report: Jahmyr Gibbs misses 2nd practice",
+     "url": "https://sports.yahoo.com/nfl/articles/lions-titans-week-14-injury-211022141.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "MIN",
+   "players": [
+    "Justin Jefferson"
+   ],
+   "headline": "3 things the Patriots have to do to beat the Vikings",
+   "summary": "Containing Justin Jefferson is one of the keys to the Patriots’ Week 14 game.",
+   "published": "2026-12-10T21:09:03Z",
+   "published_at": "2026-12-10T21:09:03Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "3 things the Patriots have to do to beat the Vikings",
+     "url": "https://sports.yahoo.com/nfl/articles/3-things-patriots-beat-vikings-210903598.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "IND",
+   "players": [
+    "Seth McGowan"
+   ],
+   "headline": "Seth McGowan did not practice on Thursday",
+   "summary": "Seth McGowan took a step back on Thursday for the Colts.",
+   "published": "2026-12-10T21:00:23Z",
+   "published_at": "2026-12-10T21:00:23Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Seth McGowan did not practice on Thursday",
+     "url": "https://sports.yahoo.com/nfl/articles/seth-mcgowan-did-not-practice-210023111.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYJ",
+   "players": [
+    "Omar Cooper Jr."
+   ],
+   "headline": "Jets Injury Report | Week 14 vs. Broncos - Thursday",
+   "summary": "WR Omar Cooper Jr. (Ankle/Groin) a Full Participant Second Practice in a Row",
+   "published": "2026-12-10T21:00:00Z",
+   "published_at": "2026-12-10T21:00:00Z",
+   "first_seen_at": "2026-12-10T23:26:47+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NYJ official",
+     "title": "Jets Injury Report | Week 14 vs. Broncos - Thursday",
+     "url": "https://www.newyorkjets.com/news/jets-injury-report-week-14-vs-broncos-thursday-12-10-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Tee Higgins"
+   ],
+   "headline": "Bengals WR Tee Higgins expects to play Week 14 vs. Chiefs after missing 2 games with hamstring injury: 'I feel great'",
+   "summary": "Higgins has missed Cincinnati's past two games with a hamstring injury.",
+   "published": "2026-12-10T20:50:50Z",
+   "published_at": "2026-12-10T20:50:50Z",
+   "first_seen_at": "2026-12-10T23:26:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Bengals WR Tee Higgins expects to play Week 14 vs. Chiefs after missing 2 games with hamstring injury: 'I feel great'",
+     "url": "https://sports.yahoo.com/nfl/article/bengals-wr-tee-higgins-expects-to-play-week-14-vs-chiefs-after-missing-2-games-with-hamstring-injury-i-feel-great-205050794.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "IND",
+   "players": [
+    "Seth McGowan"
+   ],
+   "headline": "RB Seth McGowan a nonparticipant in Thursday's practice",
+   "summary": "McGowan sustained a hamstring injury in Week 11.",
+   "published": "2026-12-10T20:40:38Z",
+   "published_at": "2026-12-10T20:40:38Z",
+   "first_seen_at": "2026-12-10T23:26:46+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "IND official",
+     "title": "RB Seth McGowan a nonparticipant in Thursday's practice",
+     "url": "https://www.colts.com/news/rb-seth-mcgowan-a-nonparticipant-in-thursday-s-practice"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Puka Nacua",
+    "Davante Adams"
+   ],
+   "headline": "Davante Adams sounds like he wants to keep playing with Puka Nacua",
+   "summary": "The Los Angeles Rams have many tall tasks ahead of them between trying to beat the San Francisco 49ers on Sunday without Puka Nacua and Davante Adams, to then deciding what to do when both of those receivers become free agents after the season. Will the Rams retain either or both of Nacua and Adams? […]",
+   "published": "2026-12-10T20:31:25Z",
+   "published_at": "2026-12-10T20:31:25Z",
+   "first_seen_at": "2026-12-10T23:26:51+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Davante Adams sounds like he wants to keep playing with Puka Nacua",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-news/157143/davante-adams-rams-puka-nacua"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "PHI",
+   "players": [
+    "Jalen Hurts"
+   ],
+   "headline": "‘That’s BS,’ ‘How Come He Can’t Talk?’ — Stephen A. Smith Demands Answers From Eagles GM Howie Roseman Over Handling of Jalen Hurts’ Health Issue",
+   "summary": "",
+   "published": "2026-12-10T20:28:28Z",
+   "published_at": "2026-12-10T20:28:28Z",
+   "first_seen_at": "2026-12-10T23:26:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘That’s BS,’ ‘How Come He Can’t Talk?’ — Stephen A. Smith Demands Answers From Eagles GM Howie Roseman Over Handling of Jalen Hurts’ Health Issue",
+     "url": "https://www.profootballnetwork.com/stephen-smith-howie-roseman-jalen-hurts"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Kyle Pitts"
+   ],
+   "headline": "Falcons injury report: TE Kyle Pitts a non-participant in Week 14's Thursday practice",
+   "summary": "Pitts is working through a foot injury.",
+   "published": "2026-12-10T20:21:54Z",
+   "published_at": "2026-12-10T20:21:54Z",
+   "first_seen_at": "2026-12-10T23:26:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ATL official",
+     "title": "Falcons injury report: TE Kyle Pitts a non-participant in Week 14's Thursday practice",
+     "url": "https://www.atlantafalcons.com/news/falcons-injury-report-kyle-pitts-non-participant-week-14-thursday"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Joe Burrow",
+    "Tee Higgins"
+   ],
+   "headline": "‘It’s Too Much on Joe (Burrow)’ — Former Bengals WR Calls Out Team’s Overreliance on Ja’Marr Chase and Star QB Amid Tee Higgins’ Absence",
+   "summary": "",
+   "published": "2026-12-10T20:14:57Z",
+   "published_at": "2026-12-10T20:14:57Z",
+   "first_seen_at": "2026-12-10T23:26:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘It’s Too Much on Joe (Burrow)’ — Former Bengals WR Calls Out Team’s Overreliance on Ja’Marr Chase and Star QB Amid Tee Higgins’ Absence",
+     "url": "https://www.profootballnetwork.com/former-bengals-wr-overreliance-jamarr-chase-joe-burrow"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BAL",
+   "players": [
+    "Rashod Bateman"
+   ],
+   "headline": "Trey Hendrickson, Rashod Bateman Still Not Practicing",
+   "summary": "The Ravens could be without a veteran pass rusher against the Buccaneers.",
+   "published": "2026-12-10T19:25:54Z",
+   "published_at": "2026-12-10T19:25:54Z",
+   "first_seen_at": "2026-12-10T23:26:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "BAL official",
+     "title": "Trey Hendrickson, Rashod Bateman Still Not Practicing",
+     "url": "https://www.baltimoreravens.com/news/injury-report-ravens-trey-hendrickson-rashod-bateman-buccaneers-elbow-week-14-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Joe Burrow"
+   ],
+   "headline": "‘Kryptonite of That Cincinnati Bengals Offense’ — Ex-NFL LB Has Major Warning for Joe Burrow and Co. Ahead of Matchup vs. Chiefs",
+   "summary": "",
+   "published": "2026-12-10T19:07:56Z",
+   "published_at": "2026-12-10T19:07:56Z",
+   "first_seen_at": "2026-12-10T23:26:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Kryptonite of That Cincinnati Bengals Offense’ — Ex-NFL LB Has Major Warning for Joe Burrow and Co. Ahead of Matchup vs. Chiefs",
+     "url": "https://www.profootballnetwork.com/ex-nfl-lb-warning-joe-burrow-bengals-chiefs-matchup"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders"
+   ],
+   "headline": "‘Browns Might Possibly Have a Franchise QB on Their Hands’ — NFL Insider Weighs In on Shedeur Sanders’ Outlook in Cleveland",
+   "summary": "",
+   "published": "2026-12-10T19:03:26Z",
+   "published_at": "2026-12-10T19:03:26Z",
+   "first_seen_at": "2026-12-10T23:26:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Browns Might Possibly Have a Franchise QB on Their Hands’ — NFL Insider Weighs In on Shedeur Sanders’ Outlook in Cleveland",
+     "url": "https://www.profootballnetwork.com/shedeur-sanders-browns-franchise-quarterback-cabot"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Jonathon Brooks"
+   ],
+   "headline": "Three takeaways from Panthers' coordinators, including working in more Jonathon Brooks action",
+   "summary": "From what can come next for running back Jonathon Brooks, to monitoring the weather, and accountability on defense, here are three takeaways from the Panthers' coordinators on Thursday ahead of Week 14.",
+   "published": "2026-12-10T18:30:50Z",
+   "published_at": "2026-12-10T18:30:50Z",
+   "first_seen_at": "2026-12-10T23:26:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "Three takeaways from Panthers' coordinators, including working in more Jonathon Brooks action",
+     "url": "https://www.panthers.com/news/three-takeaways-from-panthers-coordinators-including-working-in-more-jonathon-brooks-action"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Derrick Henry",
+    "Jordan Love"
+   ],
+   "headline": "2026 Walter Payton Man of the Year Award: Ravens' Derrick Henry, Packers' Jordan Love among NFL's nominees",
+   "summary": "Quarterbacks Love, Caleb Williams and Bryce Young are among the winners representing their teams",
+   "published": "2026-12-10T17:56:38Z",
+   "published_at": "2026-12-10T17:56:38Z",
+   "first_seen_at": "2026-12-10T23:26:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "2026 Walter Payton Man of the Year Award: Ravens' Derrick Henry, Packers' Jordan Love among NFL's nominees",
+     "url": "https://www.cbssports.com/nfl/news/nfl-team-winners-2026-walter-payton-nfl-man-of-the-year-award"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BAL",
+   "players": [
+    "Zay Flowers"
+   ],
+   "headline": "Zay Flowers wants to 'wreck everyone else's season' down the stretch: Here's how the Ravens can do it",
+   "summary": "The Ravens have a chance to significantly influence the playoff picture due to their schedule to end the season",
+   "published": "2026-12-10T17:54:21Z",
+   "published_at": "2026-12-10T17:54:21Z",
+   "first_seen_at": "2026-12-10T23:26:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Zay Flowers wants to 'wreck everyone else's season' down the stretch: Here's how the Ravens can do it",
+     "url": "https://www.cbssports.com/nfl/news/zay-flowers-wreck-everyone-elses-season-heres-how-ravens-can-do-it"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "Dak Prescott"
+   ],
+   "headline": "Mailbag: Does offense get too conservative with the lead?",
+   "summary": "Am I the only one screaming at my television to keep the pedal to the metal? Or am I imagining that the Cowboys seem to get very timid with the lead? They have been unable to put teams away, and yet the offense seems to get very conservative. I’d love to see Dak Prescott have more freedom to run his two-minute drill style of offense, which always seems to be pretty successful. Thoughts?",
+   "published": "2026-12-10T17:03:27Z",
+   "published_at": "2026-12-10T17:03:27Z",
+   "first_seen_at": "2026-12-10T23:26:46+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "DAL official",
+     "title": "Mailbag: Does offense get too conservative with the lead?",
+     "url": "https://www.dallascowboys.com/news/mailbag-does-offense-get-too-conservative-with-the-lead"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Joe Burrow"
+   ],
+   "headline": "Bengals News: Joe Burrow talks Chiefs rivalry",
+   "summary": "The Cincinnati Bengals and Kansas City Chiefs have had a quasi rivalry similar to when the Indianapolis Colts and New England Patriots had one. They are in different divisions, but because they both have a top quarterback in the league it becomes much watch football. It didn’t hurt that the Bengals were a team that […]",
+   "published": "2026-12-10T17:00:00Z",
+   "published_at": "2026-12-10T17:00:00Z",
+   "first_seen_at": "2026-12-10T23:26:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cincyjungle.com",
+     "title": "Bengals News: Joe Burrow talks Chiefs rivalry",
+     "url": "https://www.cincyjungle.com/cincinnati-bengals-news/208107/bengals-news-joe-burrow-talks-chiefs-rivalry"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Malik Nabers"
+   ],
+   "headline": "NY Giants’ QB J.J. McCarthy on Malik Nabers: ‘You want to get your playmakers the ball’",
+   "summary": "When J.J. McCarthy spoke to the media on Wednesday, it was just the second time he’s done so after a loss as the starting quarterback of the New York Giants. It wasn’t a bad loss, as such things go. The Giants traded blows all game long with the best the NFL has to offer and […]",
+   "published": "2026-12-10T15:50:32Z",
+   "published_at": "2026-12-10T15:50:32Z",
+   "first_seen_at": "2026-12-10T23:26:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "bigblueview.com",
+     "title": "NY Giants’ QB J.J. McCarthy on Malik Nabers: ‘You want to get your playmakers the ball’",
+     "url": "https://www.bigblueview.com/new-york-giants-news/183387/ny-giants-qb-j-j-mccarthy-on-malik-nabers-you-want-to-get-your-playmakers-the-ball"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Bryce Young"
+   ],
+   "headline": "Bryce Young named NFL Walter Payton Man of the Year club winner",
+   "summary": "The Panthers quarterback was named the team's nominee for the league's most prestigious award, which honors on and off-the-field excellence.",
+   "published": "2026-12-10T15:00:32Z",
+   "published_at": "2026-12-10T15:00:32Z",
+   "first_seen_at": "2026-12-10T23:26:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "Bryce Young named NFL Walter Payton Man of the Year club winner",
+     "url": "https://www.panthers.com/news/bryce-young-named-nfl-walter-payton-man-of-the-year-club-winner"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BAL",
+   "players": [
+    "Derrick Henry"
+   ],
+   "headline": "Derrick Henry Nominated for 2026 Walter Payton NFL Man of the Year Award",
+   "summary": "Henry would become the second Raven to win the prestigious award.",
+   "published": "2026-12-10T15:00:10Z",
+   "published_at": "2026-12-10T15:00:10Z",
+   "first_seen_at": "2026-12-10T23:26:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "BAL official",
+     "title": "Derrick Henry Nominated for 2026 Walter Payton NFL Man of the Year Award",
+     "url": "https://www.baltimoreravens.com/news/derrick-henry-walter-payton-man-of-the-year-award-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CHI",
+   "players": [
+    "Caleb Williams"
+   ],
+   "headline": "Caleb Williams named Bears' 2026 Walter Payton Man of the Year club winner",
+   "summary": "The Bears on Thursday announced quarterback Caleb Williams as their club winner of the 2026 Walter Payton NFL Man of the Year Award presented by Nationwide. The league’s most prestigious award, which honors Bears Hall of Fame running back Walter Payton, recognizes players who demonstrate excellence on the field and a steadfast commitment to making a positive impact in their communities, just as Sweetness himself did.",
+   "published": "2026-12-10T15:00:00Z",
+   "published_at": "2026-12-10T15:00:00Z",
+   "first_seen_at": "2026-12-10T23:26:46+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CHI official",
+     "title": "Caleb Williams named Bears' 2026 Walter Payton Man of the Year club winner",
+     "url": "https://www.chicagobears.com/news/caleb-williams-named-bears-2026-walter-payton-man-of-the-year-club-winner"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Amon-Ra St. Brown"
+   ],
+   "headline": "Detroit Lions Announce WR Amon-Ra St. Brown as 2026 Walter Payton NFL Man of the Year Club Winner Presented by Nationwide",
+   "summary": "The Detroit Lions today announced WR Amon-Ra St. Brown as the team’s 2026 Walter Payton NFL Man of the Year Award presented by Nationwide club winner.",
+   "published": "2026-12-10T15:00:00Z",
+   "published_at": "2026-12-10T15:00:00Z",
+   "first_seen_at": "2026-12-10T23:26:46+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "DET official",
+     "title": "Detroit Lions Announce WR Amon-Ra St. Brown as 2026 Walter Payton NFL Man of the Year Club Winner Presented by Nationwide",
+     "url": "https://www.detroitlions.com/news/detroit-lions-announce-wr-amon-ra-st-brown-as-2026-walter-payton-nfl-man-of-the-year-club-winner-presented-by-nationwide"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "GB",
+   "players": [
+    "Jordan Love"
+   ],
+   "headline": "Packers QB Jordan Love is driven to make a lasting impact",
+   "summary": "Love again honored as team’s Walter Payton NFL Man of the Year",
+   "published": "2026-12-10T15:00:00Z",
+   "published_at": "2026-12-10T15:00:00Z",
+   "first_seen_at": "2026-12-10T23:26:46+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "GB official",
+     "title": "Packers QB Jordan Love is driven to make a lasting impact",
+     "url": "https://www.packers.com/news/packers-qb-jordan-love-is-driven-to-make-a-lasting-impact-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "MIN",
+   "players": [
+    "Aaron Jones"
+   ],
+   "headline": "A Servant's Heart: Aaron Jones Sr. Named Vikings 2026 Walter Payton NFL Man of the Year Club Winner",
+   "summary": "",
+   "published": "2026-12-10T15:00:00Z",
+   "published_at": "2026-12-10T15:00:00Z",
+   "first_seen_at": "2026-12-10T23:26:47+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "MIN official",
+     "title": "A Servant's Heart: Aaron Jones Sr. Named Vikings 2026 Walter Payton NFL Man of the Year Club Winner",
+     "url": "https://www.vikings.com/news/longform/aaron-jones-sr-2026-walter-payton-nfl-man-of-the-year"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Seahawks Announce Jaxon Smith-Njigba as 2026 Walter Payton NFL Man of the Year Club Winner Presented by Nationwide",
+   "summary": "Smith-Njigba Recognized for Excellence on the Field, Exceptional Commitment to the Community. National Award Winner to Be Announced at NFL Honors Ahead of Super Bowl LXI",
+   "published": "2026-12-10T15:00:00Z",
+   "published_at": "2026-12-10T15:00:00Z",
+   "first_seen_at": "2026-12-10T23:26:47+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Seahawks Announce Jaxon Smith-Njigba as 2026 Walter Payton NFL Man of the Year Club Winner Presented by Nationwide",
+     "url": "https://www.seahawks.com/news/seahawks-announce-jaxon-smith-njigba-as-2026-walter-payton-nfl-man-of-the-year-club-winner-presented-by-nationwide"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Jaxon Smith-Njigba Honored To Be Seahawks Nominee For 2026 Walter Payton NFL Man of the Year Award",
+   "summary": "Seattle Seahawks receiver Jaxon Smith-Njigba is his team’s nominee for the 2026 Walter Payton NFL Man of the Year Award.",
+   "published": "2026-12-10T14:59:00Z",
+   "published_at": "2026-12-10T14:59:00Z",
+   "first_seen_at": "2026-12-10T23:26:47+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Jaxon Smith-Njigba Honored To Be Seahawks Nominee For 2026 Walter Payton NFL Man of the Year Award",
+     "url": "https://www.seahawks.com/news/jaxon-smith-njigba-honored-to-be-seahawks-nominee-for-2026-walter-payton-nfl-man-of-the-year-award"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TB",
+   "players": [
+    "Chris Godwin Jr."
+   ],
+   "headline": "Chris Godwin Jr. Nominated For Walter Payton NFL Man of the Year Award",
+   "summary": "Winner to be announced at NFL Honors during the week of Super Bowl LXI; Fans encouraged to participate in Charity Challenge to support the Team Godwin Foundation",
+   "published": "2026-12-10T14:59:00Z",
+   "published_at": "2026-12-10T14:59:00Z",
+   "first_seen_at": "2026-12-10T23:26:47+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "TB official",
+     "title": "Chris Godwin Jr. Nominated For Walter Payton NFL Man of the Year Award",
+     "url": "https://www.buccaneers.com/news/chris-godwin-nominated-walter-payton-nfl-man-of-the-year-award"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BAL",
+   "players": [
+    "Derrick Henry",
+    "Zay Flowers"
+   ],
+   "headline": "Late for Work: Zay Flowers Is on Pace for One of the Best Receiving Seasons in Ravens History",
+   "summary": "Derrick Henry is on the verge of making NFL history. ESPN pundits look at the Ravens’ biggest offseason needs. J.J. Watt makes the case for Marshal Yanda’s Hall of Fame induction.",
+   "published": "2026-12-10T14:38:18Z",
+   "published_at": "2026-12-10T14:38:18Z",
+   "first_seen_at": "2026-12-10T23:26:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "BAL official",
+     "title": "Late for Work: Zay Flowers Is on Pace for One of the Best Receiving Seasons in Ravens History",
+     "url": "https://www.baltimoreravens.com/news/zay-flowers-best-receiving-seasons-ravens-history-derrick-henry-nfl-biggest-needs-jj-watt-marshal-yanda"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "PHI",
+   "players": [
+    "Jalen Hurts"
+   ],
+   "headline": "‘Them Boys Played With Your Life,’ ‘Do What You Gotta Do’ — Packers’ Super Bowl Champion Supports Jalen Hurts ‘Suing (Eagles) for Medical Malpractice’",
+   "summary": "",
+   "published": "2026-12-10T14:33:13Z",
+   "published_at": "2026-12-10T14:33:13Z",
+   "first_seen_at": "2026-12-10T23:26:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Them Boys Played With Your Life,’ ‘Do What You Gotta Do’ — Packers’ Super Bowl Champion Supports Jalen Hurts ‘Suing (Eagles) for Medical Malpractice’",
+     "url": "https://www.profootballnetwork.com/jalen-hurts-suing-eagles-medical"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "Josh Allen and the Bills staying focused: 'My want to keep getting better is not stopping'",
+   "summary": "Buffalo remains confident in its quarterback and looks forward to playing at Lambeau Field for the first time in eight years",
+   "published": "2026-12-10T14:29:00Z",
+   "published_at": "2026-12-10T14:29:00Z",
+   "first_seen_at": "2026-12-10T23:26:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "BUF official",
+     "title": "Josh Allen and the Bills staying focused: 'My want to keep getting better is not stopping'",
+     "url": "https://www.buffalobills.com/news/josh-allen-and-the-bills-staying-focused-my-want-to-keep-getting-better-is-not-stopping"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders"
+   ],
+   "headline": "‘You’re Not Your Father,’ ‘Play It Nice’ — Super Bowl Champ Takes Issue With Browns QB Shedeur Sanders Copying Deion Sanders’ Celebration",
+   "summary": "",
+   "published": "2026-12-10T14:17:54Z",
+   "published_at": "2026-12-10T14:17:54Z",
+   "first_seen_at": "2026-12-10T23:26:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘You’re Not Your Father,’ ‘Play It Nice’ — Super Bowl Champ Takes Issue With Browns QB Shedeur Sanders Copying Deion Sanders’ Celebration",
+     "url": "https://www.profootballnetwork.com/shedeur-sanders-copying-deion-sanders"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "AJ Barner"
+   ],
+   "headline": "Seahawks News: Tory Horton needs more targets",
+   "summary": "In Today’s Links: sustainable positives from the MNF win against the Dallas Cowboys that the ‘Hawks can build on, words from Coach Macdonald, several previews of Sunday’s game versus the New York Football Giants, thoughts on the Joe Mixon signing, Quenton Nelson and his new life as a Seattle Seahawk, an AJ Barner deep dive, […]",
+   "published": "2026-12-10T14:00:00Z",
+   "published_at": "2026-12-10T14:00:00Z",
+   "first_seen_at": "2026-12-10T23:26:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Seahawks News: Tory Horton needs more targets",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-news/181907/seahawks-news-tory-horton-needs-more-targets"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Giants at Seahawks: Seattle offense runs through Jaxon Smith-Njigba",
+   "summary": "The New York Giants will travel across the country in Week 14 to take on the Seattle Seahawks in Seattle. The Giants as a whole have their work cut out for themselves on the road against the Seahawks. Seattle is coming off of a 36-10 rout of the Dallas Cowboys at home on Monday Night […]",
+   "published": "2026-12-10T13:00:00Z",
+   "published_at": "2026-12-10T13:00:00Z",
+   "first_seen_at": "2026-12-10T23:26:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "bigblueview.com",
+     "title": "Giants at Seahawks: Seattle offense runs through Jaxon Smith-Njigba",
+     "url": "https://www.bigblueview.com/new-york-giants-analysis/183230/giants-at-seahawks-seattle-offense-runs-through-jaxon-smith-njigba"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Tyler Shough",
+    "C.J. Stroud"
+   ],
+   "headline": "Identifying the NFL’s best quarterbacks between and outside the numbers in 2026",
+   "summary": "The Saints' Tyler Shough owns the highest PFF passing grade on throws between the hashes, while the Texans' C.J. Stroud carves up the outside portion of the field. Data suggests that the vast majority of quarterbacks are better between than outside the numbers, with Trevor Lawrence the perfect example.",
+   "published": "2026-12-10T12:45:00Z",
+   "published_at": "2026-12-10T12:45:00Z",
+   "first_seen_at": "2026-12-10T23:26:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "Identifying the NFL’s best quarterbacks between and outside the numbers in 2026",
+     "url": "https://www.pff.com/news/identifying-the-nfls-best-quarterbacks-between-and-outside-the-numbers-in-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Jared Goff"
+   ],
+   "headline": "Will Jared Goff step up for the Detroit Lions when they need him the most?",
+   "summary": "Injuries are once again threatening to define another season for the Detroit Lions. Prior to the team’s trip to Atlanta, it was the defense that had taken the brunt of it. The way this team lost Jack Campbell lingers in the worst way with the lack of substantive updates about his recovery. Two weeks later, […]",
+   "published": "2026-12-10T12:32:39Z",
+   "published_at": "2026-12-10T12:32:39Z",
+   "first_seen_at": "2026-12-10T23:26:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "prideofdetroit.com",
+     "title": "Will Jared Goff step up for the Detroit Lions when they need him the most?",
+     "url": "https://www.prideofdetroit.com/detroit-lions-analysis/184422/jared-goff-step-up-detroit-lions-need-him-most-injuries"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "GB",
+   "players": [
+    "Jordan Love"
+   ],
+   "headline": "Jordan Love named Packers Club Winner for Walter Payton NFL Man of the Year Award",
+   "summary": "Winner to be Announced at NFL Honors on Saturday, Feb. 13",
+   "published": "2026-12-10T11:15:00Z",
+   "published_at": "2026-12-10T11:15:00Z",
+   "first_seen_at": "2026-12-10T23:26:46+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "GB official",
+     "title": "Jordan Love named Packers Club Winner for Walter Payton NFL Man of the Year Award",
+     "url": "https://www.packers.com/news/jordan-love-named-packers-club-winner-for-walter-payton-nfl-man-of-the-year-award-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Carnell Tate",
+    "Eli Raridon"
+   ],
+   "headline": "NFL rookie rankings: Highest-graded players after Week 13",
+   "summary": "Kansas City Chiefs cornerback Mansoor Delane leads PFF's 2026 NFL rookie rankings through Week 13, followed by Cleveland Browns teammates Emmanuel McNeil-Warren and Spencer Fano. Tennessee Titans wide receiver Carnell Tate enters the top 15 following a productive two-game stretch, while New England Patriots tight end Eli Raridon continues to impress as a receiver.",
+   "published": "2026-12-10T11:00:00Z",
+   "published_at": "2026-12-10T11:00:00Z",
+   "first_seen_at": "2026-12-10T23:26:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "NFL rookie rankings: Highest-graded players after Week 13",
+     "url": "https://www.pff.com/news/nfl-rookie-rankings"
+    }
+   ]
+  }
+ ],
+ "method": "DETERMINISTIC_FEEDS",
+ "model": "deterministic feed ingest (no model)",
+ "beats": [
+  "Feeds"
+ ],
+ "sources_unique": 48,
+ "outlets_unique": 24,
+ "feeds_generated_at": "2026-12-10T23:26:44+00:00"
+}
