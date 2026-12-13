@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:46:28Z",
+  "generated_at": "2026-12-13T07:35:13Z",
   "season": 2026,
   "week": 14,
   "schedule": {
@@ -16,10 +16,10 @@
     ]
   },
   "clocks": {
-    "research_as_of": "2026-12-13T02:46:28Z",
+    "research_as_of": "2026-12-13T07:35:13Z",
     "injuries_as_of": "week 14",
-    "roster_as_of": "2026-12-12T17:02:02Z",
-    "schedule_as_of": "2026-12-13T02:45:19Z"
+    "roster_as_of": "2026-12-13T07:02:39Z",
+    "schedule_as_of": "2026-12-13T07:15:17Z"
   },
   "injury_report": {
     "status": "PUBLISHED",
@@ -1022,7 +1022,7 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "JAX",
@@ -1040,7 +1040,7 @@
         "position": "WR",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "JAX",
@@ -1049,7 +1049,7 @@
         "position": "TE",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "JAX",
@@ -1058,7 +1058,7 @@
         "position": "T",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "JAX",
@@ -1074,8 +1074,8 @@
         "gsis_id": "00-0038606",
         "full_name": "Parker Washington",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Shoulder",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1128,8 +1128,8 @@
         "gsis_id": "00-0040719",
         "full_name": "Bhayshul Tuten",
         "position": "RB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Ankle",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1983,8 +1983,8 @@
         "gsis_id": "00-0039384",
         "full_name": "Tyrone Tracy Jr.",
         "position": "RB",
-        "report_status": "Questionable",
-        "report_primary_injury": "Hamstring",
+        "report_status": null,
+        "report_primary_injury": null,
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -2381,7 +2381,7 @@
         "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "PIT",
@@ -2390,7 +2390,7 @@
         "position": "CB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "PIT",
@@ -2399,7 +2399,7 @@
         "position": "TE",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "PIT",
@@ -2408,24 +2408,24 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "PIT",
         "gsis_id": "00-0036139",
         "full_name": "Rico Dowdle",
         "position": "RB",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Full Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Concussion",
+        "practice_status": "Did Not Participate In Practice"
       },
       {
         "team": "PIT",
         "gsis_id": "00-0036504",
         "full_name": "Brandin Echols",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Quadricep",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2442,8 +2442,8 @@
         "gsis_id": "00-0040160",
         "full_name": "Jack Sawyer",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2451,8 +2451,8 @@
         "gsis_id": "00-0040232",
         "full_name": "Donte Kent",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -3022,11 +3022,11 @@
     ],
     "teams_expected": 30,
     "teams_pending": [],
-    "with_designation": 117
+    "with_designation": 122
   },
   "jobs": {
     "status": "PUBLISHED",
-    "effective_at": "2026-12-12T17:01:02Z",
+    "effective_at": "2026-12-13T07:01:19Z",
     "teams": 32,
     "kickers": {
       "ARI": {
@@ -16335,16 +16335,16 @@
     {
       "source": "injuries_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-12T17:01:01Z",
+      "retrieved_at": "2026-12-13T07:01:07Z",
       "status": "OK",
       "rows": 4511
     },
     {
       "source": "depth_charts_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-12T17:01:10Z",
+      "retrieved_at": "2026-12-13T07:01:29Z",
       "status": "OK",
-      "rows": 896240
+      "rows": 898689
     },
     {
       "source": "snap_counts_2026.parquet",
@@ -16369,8 +16369,44 @@
   "diff": {
     "against": "2026-12-12.json",
     "new": [],
-    "changed": [],
+    "changed": [
+      {
+        "key": "JAX:Parker Washington",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "JAX:Bhayshul Tuten",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "NYG:Tyrone Tracy Jr.",
+        "was": "Questionable",
+        "now": "None"
+      },
+      {
+        "key": "PIT:Rico Dowdle",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "PIT:Brandin Echols",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "PIT:Jack Sawyer",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "PIT:Donte Kent",
+        "was": "None",
+        "now": "Out"
+      }
+    ],
     "removed": [],
-    "unchanged": 361
+    "unchanged": 354
   }
 }
