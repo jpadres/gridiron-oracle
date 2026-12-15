@@ -1,0 +1,1341 @@
+{
+ "date": "2026-12-15",
+ "schema_version": 2,
+ "items": [
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "Josh Allen erupts in second half to key comeback Bills victory over Packers",
+   "summary": "The Bills came back from the brink, using five consecutive touchdown drives to erase a three-score deficit in Green Bay.",
+   "published": "2026-12-14T14:25:05Z",
+   "published_at": "2026-12-14T14:25:05Z",
+   "first_seen_at": "2026-12-14T14:49:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Josh Allen erupts in second half to key comeback Bills victory over Packers",
+     "url": "https://www.espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders"
+   ],
+   "headline": "Big questions from NFL Week 14: What's left for the 49ers? Browns' ceiling with Shedeur Sanders?",
+   "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
+   "published": "2026-12-14T14:24:56Z",
+   "published_at": "2026-12-14T14:24:56Z",
+   "first_seen_at": "2026-12-14T14:49:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Big questions from NFL Week 14: What's left for the 49ers? Browns' ceiling with Shedeur Sanders?",
+     "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "With Bills in 'eerily similar' spot to last week, Allen delivers to cap comeback",
+   "summary": "Josh Allen threw for 256 yards and four touchdowns, adding a game-winning 1-yard rushing score with 21 seconds left to bring the Bills all the way back from a 17-point second-half deficit against the Packers and rectify last week's loss to the Patriots.",
+   "published": "2026-12-14T14:23:01Z",
+   "published_at": "2026-12-14T14:23:01Z",
+   "first_seen_at": "2026-12-14T14:49:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "With Bills in 'eerily similar' spot to last week, Allen delivers to cap comeback",
+     "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders"
+   ],
+   "headline": "With Deion on hand, Shedeur on mark again in another Browns win",
+   "summary": "Shedeur Sanders completed 30 of 33 passes for 235 yards and one touchdown in the Browns' 27-13 win.",
+   "published": "2026-12-14T14:23:01Z",
+   "published_at": "2026-12-14T14:23:01Z",
+   "first_seen_at": "2026-12-14T14:49:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "With Deion on hand, Shedeur on mark again in another Browns win",
+     "url": "https://www.espn.com/nfl/story/_/id/50774742/browns-shedeur-sanders-dazzles-deion-hand"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "IND",
+   "players": [
+    "Anthony Richardson"
+   ],
+   "headline": "Richardson: Tears at end of Colts' win reflective of my journey, team's support",
+   "summary": "Anthony Richardson Sr., the once-embattled ex-first-round pick, had tears of joy streaming down his face near the end of the Colts' 27-0 win vs. the Eagles.",
+   "published": "2026-12-14T14:23:01Z",
+   "published_at": "2026-12-14T14:23:01Z",
+   "first_seen_at": "2026-12-14T14:49:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Richardson: Tears at end of Colts' win reflective of my journey, team's support",
+     "url": "https://www.espn.com/nfl/story/_/id/50775182/anthony-richardson-sr-reflects-journey-colts-win"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "GB",
+   "players": [
+    "Tucker Kraft"
+   ],
+   "headline": "Packers give troubling Tucker Kraft injury update after scary knee hit",
+   "summary": "The Packers' star tight end suffered what looked to be a serious knee injury in the Packers' 40-37 loss to the Bills.",
+   "published": "2026-12-14T14:22:57Z",
+   "published_at": "2026-12-14T14:22:57Z",
+   "first_seen_at": "2026-12-14T14:49:51+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Packers give troubling Tucker Kraft injury update after scary knee hit",
+     "url": "https://sports.yahoo.com/nfl/articles/packers-troubling-tucker-kraft-injury-142257972.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "GB",
+   "players": [
+    "Tucker Kraft"
+   ],
+   "headline": "Packers don't believe Tucker Kraft's injury is serious, but it reportedly could still end his season",
+   "summary": "Kraft was carted off in the first quarter of Sunday's Week 14 loss to the Bills",
+   "published": "2026-12-14T14:05:58Z",
+   "published_at": "2026-12-14T14:05:58Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Packers don't believe Tucker Kraft's injury is serious, but it reportedly could still end his season",
+     "url": "https://www.cbssports.com/nfl/news/packers-tucker-kraft-knee-injury-update-bills-week-14"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford"
+   ],
+   "headline": "Matthew Stafford: I'm not getting into hypotheticals about my elbow",
+   "summary": "Prior to Sunday's loss to the 49ers, there was a report that Rams quarterback Matthew Stafford has been playing with a sprained UCL in his right elbow and that he may need surgery to fix the injury after the season.",
+   "published": "2026-12-14T13:40:37Z",
+   "published_at": "2026-12-14T13:40:37Z",
+   "first_seen_at": "2026-12-14T14:49:51+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Matthew Stafford: I'm not getting into hypotheticals about my elbow",
+     "url": "https://sports.yahoo.com/nfl/articles/matthew-stafford-im-not-getting-134037150.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "Josh Allen trolls Packers fans with fake Lambeau Leap, thumbs down taunt after game-winning touchdown",
+   "summary": "Josh Allen was feeling himself after leading the Bills to a late win.",
+   "published": "2026-12-14T13:39:37Z",
+   "published_at": "2026-12-14T13:39:37Z",
+   "first_seen_at": "2026-12-14T14:49:51+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Josh Allen trolls Packers fans with fake Lambeau Leap, thumbs down taunt after game-winning touchdown",
+     "url": "https://sports.yahoo.com/nfl/article/josh-allen-trolls-packers-fans-with-fake-lambeau-leap-thumbs-down-taunt-after-game-winning-touchdown-133937204.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TB",
+   "players": [
+    "Ted Hurst III"
+   ],
+   "headline": "Ted Hurst III Breaks Out in a Big Way in Baltimore",
+   "summary": "The Bucs’ rookie wide receiver caught two touchdown passes and set career highs in Baltimore, emerging as an X-factor in Tampa Bay's comeback victory",
+   "published": "2026-12-14T13:28:02Z",
+   "published_at": "2026-12-14T13:28:02Z",
+   "first_seen_at": "2026-12-14T14:49:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "TB official",
+     "title": "Ted Hurst III Breaks Out in a Big Way in Baltimore",
+     "url": "https://www.buccaneers.com/news/ted-hurst-iii-breaks-out-big-way-vs-baltimore"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Bryce Young"
+   ],
+   "headline": "NFL Winners and Losers from Week 14: Bryce Young and the Panthers make history",
+   "summary": "A mammoth game has the Panthers on cloud nine.",
+   "published": "2026-12-14T13:00:00Z",
+   "published_at": "2026-12-14T13:00:00Z",
+   "first_seen_at": "2026-12-14T14:49:51+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "NFL Winners and Losers from Week 14: Bryce Young and the Panthers make history",
+     "url": "https://sports.yahoo.com/nfl/articles/nfl-winners-losers-week-14-130000620.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders"
+   ],
+   "headline": "Browns Week 14 proved the team’s maturity, Shedeur Sanders’ growth",
+   "summary": "Shedeur Sanders led the Cleveland Browns big Week 14 victory, with the AFC playoffs in sight, a lot of takeaways",
+   "published": "2026-12-14T12:43:24Z",
+   "published_at": "2026-12-14T12:43:24Z",
+   "first_seen_at": "2026-12-14T14:49:51+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Browns Week 14 proved the team’s maturity, Shedeur Sanders’ growth",
+     "url": "https://sports.yahoo.com/nfl/articles/browns-week-14-proved-team-124324964.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Sam Darnold"
+   ],
+   "headline": "Giants-Seahawks: 5 plays that led to the loss",
+   "summary": "The New York Giants were soundly defeated by the Seattle Seahawks on Sunday, 38-10. New York couldn’t do much on offense, and the defense allowed Sam Darnold to achieve a perfect passer rating. He went 14 of 18 for 234 yards with five touchdowns, three of which went to Jaxson Smith-Njigba in the second half. […]",
+   "published": "2026-12-14T12:33:00Z",
+   "published_at": "2026-12-14T12:33:00Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "bigblueview.com",
+     "title": "Giants-Seahawks: 5 plays that led to the loss",
+     "url": "https://www.bigblueview.com/new-york-giants-analysis/183832/giants-seahawks-5-plays-that-led-to-the-loss"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "JAX",
+   "players": [
+    "Trevor Lawrence"
+   ],
+   "headline": "Is Trevor Lawrence living up to the hype under Liam Coen? What the Jaguars QB still needs to prove",
+   "summary": "Lawrence has arguably played the best football of his NFL career over the past 29 games. Is he finally considered an elite QB?",
+   "published": "2026-12-14T12:12:17Z",
+   "published_at": "2026-12-14T12:12:17Z",
+   "first_seen_at": "2026-12-14T14:49:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Is Trevor Lawrence living up to the hype under Liam Coen? What the Jaguars QB still needs to prove",
+     "url": "https://www.espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Sam Darnold"
+   ],
+   "headline": "Seahawks QB Sam Darnold trending in right direction as 2026 postseason race heats up",
+   "summary": "After enduring multiple injuries and struggling mightily, Seahawks quarterback Sam Darnold has elevated to become the NFL's highest-graded passer since Week 13. PFF data explains his recent trend, including superior work under duress and on play action.",
+   "published": "2026-12-14T12:00:00Z",
+   "published_at": "2026-12-14T12:00:00Z",
+   "first_seen_at": "2026-12-14T14:49:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "Seahawks QB Sam Darnold trending in right direction as 2026 postseason race heats up",
+     "url": "https://www.pff.com/news/seahawks-qb-sam-darnold-trending-in-right-direction-as-2026-postseason-race-heats-up"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Patrick Mahomes"
+   ],
+   "headline": "The gloves come off as Bryan Cook breaks Patrick Mahomes’ heart and saves the Bengals",
+   "summary": "Patrick Mahomes made the mistake of giving Bryan Cook a second chance. Cook made sure he wouldn’t need a third. With the Cincinnati Bengals clinging to a three-point lead, less than four minutes remaining, and the Kansas City Chiefs threatening to complete a fourth-quarter comeback, Cook literally took the gloves off Sunday afternoon at rain-soaked […]",
+   "published": "2026-12-14T11:30:00Z",
+   "published_at": "2026-12-14T11:30:00Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cincyjungle.com",
+     "title": "The gloves come off as Bryan Cook breaks Patrick Mahomes’ heart and saves the Bengals",
+     "url": "https://www.cincyjungle.com/cincinnati-bengals-analysis/208447/the-gloves-come-off-bryan-cook-patrick-mahomes-chiefs"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "MIN",
+   "players": [
+    "J.J. McCarthy"
+   ],
+   "headline": "NY Giants news: Reaction to Sunday’s loss as division lead shrinks",
+   "summary": "Good morning, New York Giants fans! Here are the stories you need to know about after the Giants’ NFC East lead shrank to one game on Sunday. Well, Let’s Talk About This J.J. McCarthy Story | Daily Norseman SB Nation Vikings writer reacts to the recent revelations about McCarthy’s time in Minnesota. Ranking the top […]",
+   "published": "2026-12-14T11:00:00Z",
+   "published_at": "2026-12-14T11:00:00Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "bigblueview.com",
+     "title": "NY Giants news: Reaction to Sunday’s loss as division lead shrinks",
+     "url": "https://www.bigblueview.com/new-york-giants-news/183611/reaction-loss-seahawks-nfc-east-stanings-commanders"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Keon Coleman"
+   ],
+   "headline": "‘Why Is (Keon) Coleman Getting Blamed?’ ‘The Refs Screwed Up’ — NFL Fans Defend Bills WR After Controversial Ruling in SNF vs. Packers",
+   "summary": "",
+   "published": "2026-12-14T10:00:19Z",
+   "published_at": "2026-12-14T10:00:19Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Why Is (Keon) Coleman Getting Blamed?’ ‘The Refs Screwed Up’ — NFL Fans Defend Bills WR After Controversial Ruling in SNF vs. Packers",
+     "url": "https://www.profootballnetwork.com/fans-defend-keon-coleman-fumble-ruling-bills-packers"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Sam Darnold"
+   ],
+   "headline": "‘That Stuff Was 2 Years Ago, Who Cares About It?’ — J.J. McCarthy Brushes Aside Reports of Friction With Seahawks Champ Sam Darnold",
+   "summary": "",
+   "published": "2026-12-14T09:31:53Z",
+   "published_at": "2026-12-14T09:31:53Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘That Stuff Was 2 Years Ago, Who Cares About It?’ — J.J. McCarthy Brushes Aside Reports of Friction With Seahawks Champ Sam Darnold",
+     "url": "https://www.profootballnetwork.com/jj-mccarthy-sam-darnold-vikings-report"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CHI",
+   "players": [
+    "Caleb Williams"
+   ],
+   "headline": "‘People Really Think This Is Top QB Play?’ — Le’Veon Bell Isn’t Buying the Hype around Caleb Williams’ Throw on Bears’ ‘Craziest’ TD vs. Dolphins",
+   "summary": "",
+   "published": "2026-12-14T09:07:22Z",
+   "published_at": "2026-12-14T09:07:22Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘People Really Think This Is Top QB Play?’ — Le’Veon Bell Isn’t Buying the Hype around Caleb Williams’ Throw on Bears’ ‘Craziest’ TD vs. Dolphins",
+     "url": "https://www.profootballnetwork.com/leveon-bell-caleb-williams-hype-td-vs-dolphins"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "GB",
+   "players": [
+    "Christian Watson"
+   ],
+   "headline": "‘Unacceptable,’ ‘Joe Brady Cannot Allow That Kind of Thing’ — NFL Reporters Call Out Bills CB’s Taunting Penalty on Packers WR Christian Watson",
+   "summary": "",
+   "published": "2026-12-14T08:57:17Z",
+   "published_at": "2026-12-14T08:57:17Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Unacceptable,’ ‘Joe Brady Cannot Allow That Kind of Thing’ — NFL Reporters Call Out Bills CB’s Taunting Penalty on Packers WR Christian Watson",
+     "url": "https://www.profootballnetwork.com/nfl-reporters-call-out-bills-cb-taunting-penalty-on-packers-wr-christian-watson"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Sam Darnold"
+   ],
+   "headline": "Seahawks elated to see Darnold hit stride with 5 TDs: 'Just a baller'",
+   "summary": "After injuries and interceptions defined Sam Darnold's first three months, his teammates were happy to revel in his five-touchdown performance Sunday.",
+   "published": "2026-12-14T07:36:25Z",
+   "published_at": "2026-12-14T07:36:25Z",
+   "first_seen_at": "2026-12-14T14:49:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Seahawks elated to see Darnold hit stride with 5 TDs: 'Just a baller'",
+     "url": "https://www.espn.com/nfl/story/_/id/50777334/seahawks-sam-darnold-breaks-5-tds-vs-giants"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford"
+   ],
+   "headline": "Rams' Stafford eases worries about ailing elbow: Ball coming out just fine",
+   "summary": "Rams QB Matthew Stafford said his ailing elbow isn't affecting his ability to make throws to all parts of the field.",
+   "published": "2026-12-14T07:36:25Z",
+   "published_at": "2026-12-14T07:36:25Z",
+   "first_seen_at": "2026-12-14T14:49:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Rams' Stafford eases worries about ailing elbow: Ball coming out just fine",
+     "url": "https://www.espn.com/nfl/story/_/id/50776564/rams-matthew-stafford-eases-worries-ailing-elbow"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Joe Burrow"
+   ],
+   "headline": "Burrow: Win over Chiefs 'big,' but Bengals already considered selves contenders",
+   "summary": "The notion that Sunday's 30-20 victory over the Chiefs was required to instill self-confidence with the Bengals felt like \"hyperbole\" to quarterback Joe Burrow.",
+   "published": "2026-12-14T07:36:25Z",
+   "published_at": "2026-12-14T07:36:25Z",
+   "first_seen_at": "2026-12-14T14:49:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Burrow: Win over Chiefs 'big,' but Bengals already considered selves contenders",
+     "url": "https://www.espn.com/nfl/story/_/id/50775063/joe-burrow-win-vs-chiefs-big-bengals-already-contenders"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Patrick Mahomes"
+   ],
+   "headline": "Mahomes takes blame for end zone INT, recent fourth-quarter woes",
+   "summary": "Patrick Mahomes took the blame for a late-game INT at the 2-yard line while acknowledging the Chiefs' recent struggles in the fourth quarter of close games.",
+   "published": "2026-12-14T07:36:25Z",
+   "published_at": "2026-12-14T07:36:25Z",
+   "first_seen_at": "2026-12-14T14:49:45+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Mahomes takes blame for end zone INT, recent fourth-quarter woes",
+     "url": "https://www.espn.com/nfl/story/_/id/50775959/mahomes-takes-blame-endzone-int-recent-4th-quarter-woes"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Cooper Kupp"
+   ],
+   "headline": "Why Cooper Kupp’s tip drill catch vs. Giants was ruled a touchdown on replay review",
+   "summary": "The Seattle Seahawks were in such a groove on offense against the New York Giants that even potentially catastrophic plays turned into gold. Case in point: Cooper Kupp turning a deflected ball at the line of scrimmage into a touchdown catch right before halftime. Officials initially ruled that Kupp did not establish possession in the […]",
+   "published": "2026-12-14T07:27:29Z",
+   "published_at": "2026-12-14T07:27:29Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Why Cooper Kupp’s tip drill catch vs. Giants was ruled a touchdown on replay review",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/182284/nfl-rules-why-seahawks-cooper-kupp-tip-drill-catch-was-ruled-touchdown-replay-review"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Keon Coleman"
+   ],
+   "headline": "‘Complete Lack of Awareness,’ ‘Bench Him Again’ — NFL World Rips Keon Coleman Over Costly Blunder During Bills’ Clash vs. Packers",
+   "summary": "",
+   "published": "2026-12-14T07:14:07Z",
+   "published_at": "2026-12-14T07:14:07Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Complete Lack of Awareness,’ ‘Bench Him Again’ — NFL World Rips Keon Coleman Over Costly Blunder During Bills’ Clash vs. Packers",
+     "url": "https://www.profootballnetwork.com/nfl-fans-rip-keon-coleman-costly-blunder-bills-packers"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders"
+   ],
+   "headline": "‘Shedeur Sanders Isn’t Making Andrew Berry’s Decision Easy,’ ‘A Bit of a Mirage’ — NFL Analysts React As Browns QB Makes History in Win vs. Falcons",
+   "summary": "",
+   "published": "2026-12-14T06:50:09Z",
+   "published_at": "2026-12-14T06:50:09Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Shedeur Sanders Isn’t Making Andrew Berry’s Decision Easy,’ ‘A Bit of a Mirage’ — NFL Analysts React As Browns QB Makes History in Win vs. Falcons",
+     "url": "https://www.profootballnetwork.com/nfl-analysts-shedeur-sanders-andrew-berry-browns-falcons"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "IND",
+   "players": [
+    "Anthony Richardson"
+   ],
+   "headline": "‘So Happy for Him,’ ‘He Deserves This’ — NFL World Reacts to Anthony Richardson Sr. Getting Emotional After Colts’ Win vs. Eagles",
+   "summary": "",
+   "published": "2026-12-14T06:38:54Z",
+   "published_at": "2026-12-14T06:38:54Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘So Happy for Him,’ ‘He Deserves This’ — NFL World Reacts to Anthony Richardson Sr. Getting Emotional After Colts’ Win vs. Eagles",
+     "url": "https://www.profootballnetwork.com/nfl-world-reacts-anthony-richardson-sr-emotional-colts-eagles-win"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders"
+   ],
+   "headline": "‘The NFL Treated Your Son Unfairly’ — Cowboys Legend Salutes Deion Sanders As Shedeur Sanders Secures B2B Wins With Browns",
+   "summary": "",
+   "published": "2026-12-14T05:36:51Z",
+   "published_at": "2026-12-14T05:36:51Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘The NFL Treated Your Son Unfairly’ — Cowboys Legend Salutes Deion Sanders As Shedeur Sanders Secures B2B Wins With Browns",
+     "url": "https://www.profootballnetwork.com/cowboys-dez-bryant-deion-sanders-shedeur-sanders-browns-falcons"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Patrick Mahomes"
+   ],
+   "headline": "‘He’s Been More of a Liability Than an Asset’ — 2-Time Super Bowl Champion Criticizes Patrick Mahomes Following Chiefs’ Loss to Bengals",
+   "summary": "",
+   "published": "2026-12-14T04:22:45Z",
+   "published_at": "2026-12-14T04:22:45Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘He’s Been More of a Liability Than an Asset’ — 2-Time Super Bowl Champion Criticizes Patrick Mahomes Following Chiefs’ Loss to Bengals",
+     "url": "https://www.profootballnetwork.com/two-time-super-bowl-champion-criticizes-patrick-mahomes-chiefs-bengals"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Sam Darnold"
+   ],
+   "headline": "Sam Darnold's 'Remarkable' Five-TD Performance Helps Lead Seahawks To 38-10 Win Over Giants",
+   "summary": "Quarterback Sam Darnold played his best game of the season to help lead the Seahawks to a lopsided win over the New York Giants.",
+   "published": "2026-12-14T04:13:55Z",
+   "published_at": "2026-12-14T04:13:55Z",
+   "first_seen_at": "2026-12-14T14:49:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Sam Darnold's 'Remarkable' Five-TD Performance Helps Lead Seahawks To 38-10 Win Over Giants",
+     "url": "https://www.seahawks.com/news/sam-darnold-s-remarkable-five-td-performance-helps-lead-seahawks-to-38-10-win-over-giants"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "'MVP' Chants Echo Inside Lumen Field As Jaxon Smith-Njigba Delivers Another Monster Performance",
+   "summary": "Seahawks receiver Jaxon Smith-Njigba had a monstrous second-half performance in Sunday’s win.",
+   "published": "2026-12-14T04:13:34Z",
+   "published_at": "2026-12-14T04:13:34Z",
+   "first_seen_at": "2026-12-14T14:49:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "'MVP' Chants Echo Inside Lumen Field As Jaxon Smith-Njigba Delivers Another Monster Performance",
+     "url": "https://www.seahawks.com/news/mvp-chants-echo-inside-lumen-field-as-jaxon-smith-njigba-delivers-another-monster-performance"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders"
+   ],
+   "headline": "‘Might Have Just Got Him Fired’ — Ex-Browns QB Speculates on Impact of Shedeur Sanders’ Performance in Win vs. Kevin Stefanski’s Falcons",
+   "summary": "",
+   "published": "2026-12-14T04:00:22Z",
+   "published_at": "2026-12-14T04:00:22Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Might Have Just Got Him Fired’ — Ex-Browns QB Speculates on Impact of Shedeur Sanders’ Performance in Win vs. Kevin Stefanski’s Falcons",
+     "url": "https://www.profootballnetwork.com/ex-browns-qb-shedeur-sanders-win-impact-kevin-stefanski-falcons"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAC",
+   "players": [
+    "Justin Herbert"
+   ],
+   "headline": "Justin Herbert's resurgence raises questions about delayed OC change for Chargers",
+   "summary": "Justin Herbert delivered his best performance in months with a new play-caller, offering a glimpse of his old self while raising questions about why the Chargers waited so long to make a change",
+   "published": "2026-12-14T03:17:27Z",
+   "published_at": "2026-12-14T03:17:27Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Justin Herbert's resurgence raises questions about delayed OC change for Chargers",
+     "url": "https://www.cbssports.com/nfl/news/justin-herbert-resurgence-chargers-oc-jim-harbaugh"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders"
+   ],
+   "headline": "‘I Wonder How The DC And His Son Feel’ — Former Cowboys All-Pro WR Twists The Knife on Jeff Ulbrich After Shedeur Sanders’ Browns Pummel Falcons",
+   "summary": "",
+   "published": "2026-12-14T03:15:32Z",
+   "published_at": "2026-12-14T03:15:32Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘I Wonder How The DC And His Son Feel’ — Former Cowboys All-Pro WR Twists The Knife on Jeff Ulbrich After Shedeur Sanders’ Browns Pummel Falcons",
+     "url": "https://www.profootballnetwork.com/dez-bryant-jeff-ulbrich-falcons-shedeur-sanders-browns-week-14"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Sam Darnold"
+   ],
+   "headline": "Giants-Seahawks: Instant grades following Week 14 loss by New York",
+   "summary": "The New York Giants were beaten badly by a better football team in Seattle on Sunday. The Seahawks won in each phase of football. Seattle’s defensive line got pressure on J.J. McCarthy and the New York’s defense surrendered several explosive plays to Jaxson Smith-Njigba, as Sam Darnold enjoyed a career day. The special teams had […]",
+   "published": "2026-12-14T02:27:37Z",
+   "published_at": "2026-12-14T02:27:37Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "bigblueview.com",
+     "title": "Giants-Seahawks: Instant grades following Week 14 loss by New York",
+     "url": "https://www.bigblueview.com/new-york-giants-analysis/183800/giants-seahawks-instant-grades-following-38-10-loss-by-new-york"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAC",
+   "players": [
+    "Justin Herbert"
+   ],
+   "headline": "5 Takeaways: How Justin Herbert & Chargers Played Best Game of 2026 Season",
+   "summary": "The Chargers are now 2-11 after Sunday's road 41-18 win against the Raiders",
+   "published": "2026-12-14T02:16:08Z",
+   "published_at": "2026-12-14T02:16:08Z",
+   "first_seen_at": "2026-12-14T14:49:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "LAC official",
+     "title": "5 Takeaways: How Justin Herbert & Chargers Played Best Game of 2026 Season",
+     "url": "https://www.chargers.com/news/justin-herbert-shane-day-raiders-win-game-recap"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAC",
+   "players": [
+    "Justin Herbert"
+   ],
+   "headline": "How Chargers Saw 'Vintage Justin Herbert' in Win Over Raiders",
+   "summary": "The Chargers quarterback put together his best game of the season to date, totaling 329 total yards and four touchdowns",
+   "published": "2026-12-14T02:10:00Z",
+   "published_at": "2026-12-14T02:10:00Z",
+   "first_seen_at": "2026-12-14T14:49:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "LAC official",
+     "title": "How Chargers Saw 'Vintage Justin Herbert' in Win Over Raiders",
+     "url": "https://www.chargers.com/news/justin-herbert-raiders-shane-day-stats"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DEN",
+   "players": [
+    "Troy Franklin"
+   ],
+   "headline": "'He made the most important play of the game': WR Troy Franklin stays ready for opportunity, hauls in key catch to help earn win vs. Jets",
+   "summary": "“Take that play, it speaks to our team,” quarterback Bo Nix said. “That’s just what kind of team we have. We have a bunch of selfless guys that when their number is called in a big moment like that, they respond.”",
+   "published": "2026-12-14T02:03:25Z",
+   "published_at": "2026-12-14T02:03:25Z",
+   "first_seen_at": "2026-12-14T14:49:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "DEN official",
+     "title": "'He made the most important play of the game': WR Troy Franklin stays ready for opportunity, hauls in key catch to help earn win vs. Jets",
+     "url": "https://www.denverbroncos.com/news/he-made-the-most-important-play-of-the-game-wr-troy-franklin-stays-ready-for-opportunity-hauls-in-key-catch-to-help-earn-win-vs-jets"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Malik Nabers"
+   ],
+   "headline": "NY Giants’ WR Malik Nabers played vs. Seahawks with 7 stitches in his finger",
+   "summary": "New York Giants wide receiver Malik Nabers played in Sunday’s game against the Seattle Seahawks with seven stitches in his right ring finger. Nabers did not practice on Friday, with the reasons listed as “heel/finger.” Nabers was seen at his locker after practice on Thursday with a bloody bandage on his right hand. While he […]",
+   "published": "2026-12-14T01:47:43Z",
+   "published_at": "2026-12-14T01:47:43Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "bigblueview.com",
+     "title": "NY Giants’ WR Malik Nabers played vs. Seahawks with 7 stitches in his finger",
+     "url": "https://www.bigblueview.com/new-york-giants-news/183816/ny-giants-wr-malik-nabers-played-vs-seahawks-with-7-stitches-in-his-finger"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Josh Allen",
+    "Jordan Love",
+    "Tommy DeVito",
+    "James Cook"
+   ],
+   "headline": "Packers vs. Bills live discussion: Jordan Love takes on Josh Allen",
+   "summary": "The 10-2 Buffalo Bills travel to Lambeau Field after a gut-wrenching loss against the New England Patriots. Josh Allen and James Cook will look to run wild against a Green Bay Packers defense that has trouble getting stops on the ground. Jordan Love and the Packers will look to repeat what Tommy DeVito and the […]",
+   "published": "2026-12-14T01:25:59Z",
+   "published_at": "2026-12-14T01:25:59Z",
+   "first_seen_at": "2026-12-14T14:49:53+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "Packers vs. Bills live discussion: Jordan Love takes on Josh Allen",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-discussion/167202/packers-vs-bills-live-discussion-jordan-love-takes-on-josh-allen"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Patrick Mahomes"
+   ],
+   "headline": "‘Ja’Marr Chase Is a Flag Merchant’ — Patrick Mahomes’ Ex-Teammate Criticizes Bengals Star WR During Chiefs’ Most Penalized Game of 2026",
+   "summary": "",
+   "published": "2026-12-14T01:09:28Z",
+   "published_at": "2026-12-14T01:09:28Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Ja’Marr Chase Is a Flag Merchant’ — Patrick Mahomes’ Ex-Teammate Criticizes Bengals Star WR During Chiefs’ Most Penalized Game of 2026",
+     "url": "https://www.profootballnetwork.com/jamarr-chase-flag-merchant-chiefs-penalized"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NO",
+   "players": [
+    "Spencer Rattler"
+   ],
+   "headline": "Spencer Rattler's career day not enough as Saints fall to Panthers, are eliminated from playoffs",
+   "summary": "\"That's the Spencer I know, that's the Spencer we all see, even since last year\"",
+   "published": "2026-12-14T01:07:32Z",
+   "published_at": "2026-12-14T01:07:32Z",
+   "first_seen_at": "2026-12-14T14:49:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NO official",
+     "title": "Spencer Rattler's career day not enough as Saints fall to Panthers, are eliminated from playoffs",
+     "url": "https://www.neworleanssaints.com/news/spencer-rattler-s-career-day-not-enough-as-saints-fall-to-panthers-are-eliminated-from-playoffs"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Jonathon Brooks"
+   ],
+   "headline": "Better than a dream: The emotion, celebration, and logistics that surrounded Jonathon Brooks' first NFL touchdown",
+   "summary": "It was a \"rough three years\" for Jonathon Brooks, but on Sunday, as the Panthers defeated the Saints, the running back finally scored his first NFL touchdown, bringing about a moment for he, his team, and the Panthers fanbase that was even better than his dreams.",
+   "published": "2026-12-14T00:51:08Z",
+   "published_at": "2026-12-14T00:51:08Z",
+   "first_seen_at": "2026-12-14T14:49:47+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "Better than a dream: The emotion, celebration, and logistics that surrounded Jonathon Brooks' first NFL touchdown",
+     "url": "https://www.panthers.com/news/better-than-a-dream-the-emotion-celebration-and-logistics-that-surrounded-jonathon-brooks-first-nfl-touchdown"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Chuba Hubbard"
+   ],
+   "headline": "\"Crazy Legs\" and the workhorse: How Tommy Tremble and Chuba Hubbard did this together",
+   "summary": "The running who has carried the load all year, and the tight end who is by his side at every turn, took turns in the spotlight in Sunday's 52-35 win over the Saints.",
+   "published": "2026-12-14T00:50:59Z",
+   "published_at": "2026-12-14T00:50:59Z",
+   "first_seen_at": "2026-12-14T14:49:47+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "\"Crazy Legs\" and the workhorse: How Tommy Tremble and Chuba Hubbard did this together",
+     "url": "https://www.panthers.com/news/crazy-legs-and-the-workhorse-how-tommy-tremble-and-chuba-hubbard-did-this-together"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Bryce Young"
+   ],
+   "headline": "From Man of the Year to the man, Bryce Young continues to deliver",
+   "summary": "The Panthers quarterback had his latest greatest day, throwing a career-high four touchdowns and setting a new personal best in passer rating. But for him, it was as simple as winning the game, which he also did.",
+   "published": "2026-12-14T00:38:51Z",
+   "published_at": "2026-12-14T00:38:51Z",
+   "first_seen_at": "2026-12-14T14:49:47+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "From Man of the Year to the man, Bryce Young continues to deliver",
+     "url": "https://www.panthers.com/news/from-man-of-the-year-to-the-man-bryce-young-continues-to-deliver"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford"
+   ],
+   "headline": "From the Podium: Sean McVay and Matthew Stafford recap Rams' Week 14 loss to 49ers",
+   "summary": "Head coach Sean McVay and quarterback Matthew Stafford detail the Rams' 27-12 loss to the 49ers at Levi's Stadium.",
+   "published": "2026-12-14T00:35:00Z",
+   "published_at": "2026-12-14T00:35:00Z",
+   "first_seen_at": "2026-12-14T14:49:49+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "LAR official",
+     "title": "From the Podium: Sean McVay and Matthew Stafford recap Rams' Week 14 loss to 49ers",
+     "url": "https://www.therams.com/news/from-the-podium-head-coach-sean-mcvay-quarterback-matthew-stafford-recap-rams-week-14-loss-to-49ers-press-conference-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Sam Darnold"
+   ],
+   "headline": "Seahawks-Giants score: Seahawks annihilate Giants behind Sam Darnold’s 5-touchdown day",
+   "summary": "The Seattle Seahawks (8-5) are looking a lot more like their Super Bowl caliber selves. On a rainy day at Lumen Field, Sam Darnold unleashed one of the best games of his career, going 14/18 for 234 yards and a career-high 5 touchdowns (and 0 turnovers!) in a 38-10 walloping of the New York Giants […]",
+   "published": "2026-12-14T00:30:53Z",
+   "published_at": "2026-12-14T00:30:53Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Seahawks-Giants score: Seahawks annihilate Giants behind Sam Darnold’s 5-touchdown day",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-scores-results/182161/seahawks-vs-giants-nfl-week-14-score-results-highlights-recap-playoff-picture"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Chuba Hubbard",
+    "Bryce Young"
+   ],
+   "headline": "Panthers' Chuba Hubbard declares Bryce Young is 'going to get paid' after career day. What could QB sign for?",
+   "summary": "Young threw a career-high four passing touchdowns, and he is having the best season of his career prior to contract year in 2027",
+   "published": "2026-12-14T00:23:38Z",
+   "published_at": "2026-12-14T00:23:38Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Panthers' Chuba Hubbard declares Bryce Young is 'going to get paid' after career day. What could QB sign for?",
+     "url": "https://www.cbssports.com/nfl/news/panthers-chuba-hubbard-declares-bryce-young-get-paid-career-day-what-qb-sign"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Blake Corum"
+   ],
+   "headline": "49ers make a statement after beating the Rams by multiple touchdowns",
+   "summary": "The San Francisco 49ers defense began the game with a three-and-out, but their offense did the same. The 49ers’ defense, the same one known for leading the league in stopping explosive runs, allowed a 47-yard run after Marques Sigle ran into a teammate fitting the run, and Ji’Ayir Brown whiffed on a tackle. Blake Corum […]",
+   "published": "2026-12-14T00:21:22Z",
+   "published_at": "2026-12-14T00:21:22Z",
+   "first_seen_at": "2026-12-14T14:49:53+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "49ers make a statement after beating the Rams by multiple touchdowns",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-scores-results/167184/49ers-make-a-statement-after-beating-the-rams-by-multiple-touchdowns"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders",
+    "Bijan Robinson"
+   ],
+   "headline": "Shedeur Sanders' confidence and composure leads Browns to win over Falcons | 3 Big Takeaways",
+   "summary": "Run defense contains Falcons RB Bijan Robinson to take away the run game",
+   "published": "2026-12-14T00:10:11Z",
+   "published_at": "2026-12-14T00:10:11Z",
+   "first_seen_at": "2026-12-14T14:49:47+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CLE official",
+     "title": "Shedeur Sanders' confidence and composure leads Browns to win over Falcons | 3 Big Takeaways",
+     "url": "https://www.clevelandbrowns.com/news/shedeur-sanders-confidence-and-composure-leads-browns-to-win-over-falcons-3-big-takeaways"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYJ",
+   "players": [
+    "Geno Smith"
+   ],
+   "headline": "Jets-Broncos Game Recap | Despite Late TD, Green & White Fall, 24-22, to Denver",
+   "summary": "Geno Smith Finds Adonai Mitchell for Late Score, Bo Nix & Broncos Answer with Game-Winning FG Drive",
+   "published": "2026-12-14T00:00:00Z",
+   "published_at": "2026-12-14T00:00:00Z",
+   "first_seen_at": "2026-12-14T14:49:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NYJ official",
+     "title": "Jets-Broncos Game Recap | Despite Late TD, Green & White Fall, 24-22, to Denver",
+     "url": "https://www.newyorkjets.com/news/jets-broncos-game-recap-12-13-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TB",
+   "players": [
+    "Baker Mayfield",
+    "Cade Otton"
+   ],
+   "headline": "Bucs Rally for Incredible Last-Second Win in Baltimore to Save Playoff Hopes",
+   "summary": "Cade Otton's diving, fourth-down scoring catch as time expired gave the Bucs an incredible 33-32 win over the Ravens as Baker Mayfield threw four touchdown passes to help the Bucs rally from nine points down in the final 10 minutes",
+   "published": "2026-12-14T00:00:00Z",
+   "published_at": "2026-12-14T00:00:00Z",
+   "first_seen_at": "2026-12-14T14:49:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "TB official",
+     "title": "Bucs Rally for Incredible Last-Second Win in Baltimore to Save Playoff Hopes",
+     "url": "https://www.buccaneers.com/news/bucs-ravens-week-14-recap-postgame-report-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYJ",
+   "players": [
+    "Geno Smith"
+   ],
+   "headline": "Jets QB Geno Smith Reflects on 24-22 Loss to the Broncos",
+   "summary": "Veteran QB: ‘We Haven’t Found Ways to Win Those Games’",
+   "published": "2026-12-13T23:58:00Z",
+   "published_at": "2026-12-13T23:58:00Z",
+   "first_seen_at": "2026-12-14T14:49:50+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NYJ official",
+     "title": "Jets QB Geno Smith Reflects on 24-22 Loss to the Broncos",
+     "url": "https://www.newyorkjets.com/news/jets-qb-geno-smith-reflects-on-back-and-forth-loss-to-the-broncos-12-13-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CHI",
+   "players": [
+    "Caleb Williams",
+    "Luther Burden III"
+   ],
+   "headline": "'Give me that': How Luther Burden III and Caleb Williams turned a broken play, would-be sack into a 58-yard TD",
+   "summary": "By now, Bears players are almost immune to the seemingly miraculous weekly moments that come from quarterback Caleb Williams' ability to create positive plays under duress. On Sunday against the Dolphins, receiver Luther Burden III got in on the fun, turning a tipped ball that Williams was trying to throw out of bounds into a 58-yard touchdown.",
+   "published": "2026-12-13T23:41:53Z",
+   "published_at": "2026-12-13T23:41:53Z",
+   "first_seen_at": "2026-12-14T14:49:47+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CHI official",
+     "title": "'Give me that': How Luther Burden III and Caleb Williams turned a broken play, would-be sack into a 58-yard TD",
+     "url": "https://www.chicagobears.com/news/give-me-that-how-luther-burden-iii-and-caleb-williams-turned-a-would-be-sack-broken-play-into-a-58-yard-td"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Jayden Daniels"
+   ],
+   "headline": "What Dan Quinn, Jayden Daniels, Sonny Styles said about Commanders win",
+   "summary": "Head coach Dan Quinn told his Commanders all week that Sunday’s game against the Houston Texans would come down to the wire. He wanted players and coaches prepared to weather storms and go win it at the end. He wasn’t expecting an overtime finish, necessarily, but he said repeatedly that it was going to be […]",
+   "published": "2026-12-13T23:27:05Z",
+   "published_at": "2026-12-13T23:27:05Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "hogshaven.com",
+     "title": "What Dan Quinn, Jayden Daniels, Sonny Styles said about Commanders win",
+     "url": "https://www.hogshaven.com/pressers/460191/commanders-dan-quinn-jayden-daniels-sonny-styles-croskey-merritt-houston-texans"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "IND",
+   "players": [
+    "Anthony Richardson"
+   ],
+   "headline": "Anthony Richardson Sr. didn't give up, and the next chapter in his journey became a dominant Colts win over the Eagles in Week 14",
+   "summary": "Richardson threw for 210 yards with three touchdowns and rushed for 61 more yards in the Colts' 27-0 win over the Philadelphia Eagles on Sunday at Lincoln Financial Field.",
+   "published": "2026-12-13T23:23:57Z",
+   "published_at": "2026-12-13T23:23:57Z",
+   "first_seen_at": "2026-12-14T14:49:48+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "IND official",
+     "title": "Anthony Richardson Sr. didn't give up, and the next chapter in his journey became a dominant Colts win over the Eagles in Week 14",
+     "url": "https://www.colts.com/news/anthony-richardson-sr-didn-t-give-up-and-the-next-chapter-in-his-journey-became-a-dominant-colts-win-over-the-eagles-in-week-14"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders"
+   ],
+   "headline": "Week 14 Snap Reactions: Stefanki’s Falcons fall flat on their face in his return",
+   "summary": "The Atlanta Falcons hardly put up a fight as Shedeur Sanders and the Browns cruised to victory. The team has officially been eliminated from the playoffs and has double-digit losses for the first time since Arthur Smith’s final season. Here are the Week 14 snap reactions. Defense was a no-show I can count on one […]",
+   "published": "2026-12-13T23:08:32Z",
+   "published_at": "2026-12-13T23:08:32Z",
+   "first_seen_at": "2026-12-14T14:49:52+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "thefalcoholic.com",
+     "title": "Week 14 Snap Reactions: Stefanki’s Falcons fall flat on their face in his return",
+     "url": "https://www.thefalcoholic.com/atlanta-falcons-analysis/99411/week-14-snap-reactions-stefankis-falcons-fall-flat-on-their-face-in-his-return-tommy-rees-craig-aukerman"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Raheim Sanders"
+   ],
+   "headline": "Raheim Sanders rushes for 107 yards in Browns' win over Falcons | By the Numbers",
+   "summary": "The Browns held the Falcons to 31 rushing yards",
+   "published": "2026-12-13T23:07:34Z",
+   "published_at": "2026-12-13T23:07:34Z",
+   "first_seen_at": "2026-12-14T14:49:47+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CLE official",
+     "title": "Raheim Sanders rushes for 107 yards in Browns' win over Falcons | By the Numbers",
+     "url": "https://www.clevelandbrowns.com/news/raheim-sanders-rushes-for-107-yards-in-browns-win-over-falcons-by-the-numbers"
+    }
+   ]
+  }
+ ],
+ "method": "DETERMINISTIC_FEEDS",
+ "model": "deterministic feed ingest (no model)",
+ "beats": [
+  "Feeds"
+ ],
+ "sources_unique": 49,
+ "outlets_unique": 22,
+ "feeds_generated_at": "2026-12-14T14:49:45+00:00"
+}
