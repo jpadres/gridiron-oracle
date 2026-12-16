@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:05:15Z",
+  "generated_at": "2026-12-16T17:31:15Z",
   "season": 2026,
   "week": 15,
   "schedule": {
@@ -17,21 +17,563 @@
     ]
   },
   "clocks": {
-    "research_as_of": "2026-12-16T06:05:15Z",
-    "injuries_as_of": "NOT_PUBLISHED_YET",
-    "roster_as_of": "2026-12-15T17:03:59Z",
-    "schedule_as_of": "2026-12-16T05:45:19Z"
+    "research_as_of": "2026-12-16T17:31:15Z",
+    "injuries_as_of": "week 15 PARTIAL · 6 of 32 clubs filed",
+    "roster_as_of": "2026-12-16T17:04:11Z",
+    "schedule_as_of": "2026-12-16T17:15:20Z"
   },
   "injury_report": {
-    "status": "NOT_PUBLISHED_YET",
+    "status": "PARTIALLY_FILED",
     "week": 15,
-    "rows": [],
-    "last_published_week": 14,
-    "note": "clubs file the week's report from Wednesday on; the previous week's designation is NOT carried forward as if it were this week's"
+    "rows": [
+      {
+        "team": "BUF",
+        "gsis_id": "00-0036914",
+        "full_name": "Greg Rousseau",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "BUF",
+        "gsis_id": "00-0040363",
+        "full_name": "Keleki Latu",
+        "position": "TE",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "BUF",
+        "gsis_id": "00-0040724",
+        "full_name": "T.J. Sanders",
+        "position": "DE",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "CHI",
+        "gsis_id": "00-0035357",
+        "full_name": "Cam Lewis",
+        "position": "S",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "CHI",
+        "gsis_id": "00-0036275",
+        "full_name": "D'Andre Swift",
+        "position": "RB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "CHI",
+        "gsis_id": "00-0038568",
+        "full_name": "Clark Phillips III",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "CHI",
+        "gsis_id": "00-0039840",
+        "full_name": "Austin Booker",
+        "position": "DE",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "CHI",
+        "gsis_id": "00-0040126",
+        "full_name": "Colston Loveland",
+        "position": "TE",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "CHI",
+        "gsis_id": "00-0040740",
+        "full_name": "Ozzy Trapilo",
+        "position": "T",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "CHI",
+        "gsis_id": "00-0041170",
+        "full_name": "Hayden Large",
+        "position": "TE",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "LAC",
+        "gsis_id": "00-0033885",
+        "full_name": "David Njoku",
+        "position": "TE",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "LAC",
+        "gsis_id": "00-0034790",
+        "full_name": "Derwin James",
+        "position": "S",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "LAC",
+        "gsis_id": "00-0038553",
+        "full_name": "Daiyan Henley",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "LAC",
+        "gsis_id": "00-0038614",
+        "full_name": "Scott Matlock",
+        "position": "FB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "LAC",
+        "gsis_id": "00-0039391",
+        "full_name": "Kimani Vidal",
+        "position": "RB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "LAC",
+        "gsis_id": "00-0040727",
+        "full_name": "Tre Harris",
+        "position": "WR",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "LAC",
+        "gsis_id": "00-0041058",
+        "full_name": "Travis Burke",
+        "position": "T",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0032580",
+        "full_name": "Jonathan Jones",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0033393",
+        "full_name": "Kenny Moore II",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0033787",
+        "full_name": "Jake Elliott",
+        "position": "K",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0034351",
+        "full_name": "Dallas Goedert",
+        "position": "TE",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0034993",
+        "full_name": "Marcus Epps",
+        "position": "S",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0036501",
+        "full_name": "Michael Carter II",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0036912",
+        "full_name": "DeVonta Smith",
+        "position": "WR",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0037079",
+        "full_name": "Riq Woolen",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0038386",
+        "full_name": "Jalen Carter",
+        "position": "DT",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0038412",
+        "full_name": "Moro Ojomo",
+        "position": "DT",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0038978",
+        "full_name": "Byron Young",
+        "position": "DT",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0039140",
+        "full_name": "Kelee Ringo",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0039826",
+        "full_name": "Jeremiah Trotter Jr.",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0040013",
+        "full_name": "Smael Mondon Jr.",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0040024",
+        "full_name": "Darius Cooper",
+        "position": "WR",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0040587",
+        "full_name": "Drew Kendall",
+        "position": "C",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "PHI",
+        "gsis_id": "00-0040708",
+        "full_name": "Jihaad Campbell",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "SEA",
+        "gsis_id": "00-0031411",
+        "full_name": "DeMarcus Lawrence",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "SEA",
+        "gsis_id": "00-0032387",
+        "full_name": "Jarran Reed",
+        "position": "DT",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "SEA",
+        "gsis_id": "00-0034342",
+        "full_name": "Quenton Nelson",
+        "position": "G",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "SEA",
+        "gsis_id": "00-0036994",
+        "full_name": "Ernest Jones",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "SEA",
+        "gsis_id": "00-0037156",
+        "full_name": "Irvin Charles",
+        "position": "WR",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "SEA",
+        "gsis_id": "00-0037545",
+        "full_name": "Rashid Shaheed",
+        "position": "WR",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "SEA",
+        "gsis_id": "00-0037812",
+        "full_name": "Abraham Lucas",
+        "position": "T",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "SEA",
+        "gsis_id": "00-0038543",
+        "full_name": "Jaxon Smith-Njigba",
+        "position": "WR",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "SEA",
+        "gsis_id": "00-0038764",
+        "full_name": "Patrick O'Connell",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "SEA",
+        "gsis_id": "00-0038765",
+        "full_name": "Ty Okada",
+        "position": "S",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "SEA",
+        "gsis_id": "00-0039165",
+        "full_name": "Zach Charbonnet",
+        "position": "RB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "SEA",
+        "gsis_id": "00-0039795",
+        "full_name": "Nehemiah Pritchett",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "SF",
+        "gsis_id": "00-0031408",
+        "full_name": "Mike Evans",
+        "position": "WR",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "SF",
+        "gsis_id": "00-0034391",
+        "full_name": "Siran Neal",
+        "position": "S",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "SF",
+        "gsis_id": "00-0034982",
+        "full_name": "Dre Greenlaw",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "SF",
+        "gsis_id": "00-0035413",
+        "full_name": "Luke Gifford",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "SF",
+        "gsis_id": "00-0035719",
+        "full_name": "Deebo Samuel Sr.",
+        "position": "WR",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "SF",
+        "gsis_id": "00-0036563",
+        "full_name": "Deommodore Lenoir",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "SF",
+        "gsis_id": "00-0036844",
+        "full_name": "Garret Wallow",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "SF",
+        "gsis_id": "00-0036972",
+        "full_name": "Mac Jones",
+        "position": "QB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "SF",
+        "gsis_id": "00-0039351",
+        "full_name": "Dominick Puni",
+        "position": "G",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "SF",
+        "gsis_id": "00-0040152",
+        "full_name": "Upton Stout",
+        "position": "CB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      }
+    ],
+    "teams": 6,
+    "teams_filed": [
+      "BUF",
+      "CHI",
+      "LAC",
+      "PHI",
+      "SEA",
+      "SF"
+    ],
+    "teams_expected": 32,
+    "teams_pending": [
+      "ARI",
+      "ATL",
+      "BAL",
+      "CAR",
+      "CIN",
+      "CLE",
+      "DAL",
+      "DEN",
+      "DET",
+      "GB",
+      "HOU",
+      "IND",
+      "JAX",
+      "KC",
+      "LAR",
+      "LV",
+      "MIA",
+      "MIN",
+      "NE",
+      "NO",
+      "NYG",
+      "NYJ",
+      "PIT",
+      "TB",
+      "TEN",
+      "WAS"
+    ],
+    "with_designation": 0
   },
   "jobs": {
     "status": "PUBLISHED",
-    "effective_at": "2026-12-15T17:01:14Z",
+    "effective_at": "2026-12-16T07:01:10Z",
     "teams": 32,
     "kickers": {
       "ARI": {
@@ -14230,16 +14772,16 @@
     {
       "source": "injuries_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-15T17:01:05Z",
+      "retrieved_at": "2026-12-16T17:01:23Z",
       "status": "OK",
-      "rows": 4511
+      "rows": 4567
     },
     {
       "source": "depth_charts_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-15T17:01:28Z",
+      "retrieved_at": "2026-12-16T07:01:21Z",
       "status": "OK",
-      "rows": 910916
+      "rows": 913337
     },
     {
       "source": "snap_counts_2026.parquet",
@@ -14258,13 +14800,238 @@
     }
   ],
   "unknowns": [
-    "official injury report for week 15: NOT_PUBLISHED_YET",
+    "official injury report for week 15: 26 of 32 clubs have not filed yet (ARI, ATL, BAL, CAR, CIN, CLE, DAL, DEN, DET, GB, HOU, IND, JAX, KC, LAR, LV, MIA, MIN, NE, NO, NYG, NYJ, PIT, TB, TEN, WAS) — no designation for their players means NOT REPORTED, not healthy",
     "route participation: nflverse does not publish per-player routes in this dataset, so role is measured by snap share and targets, not routes",
     "press, unofficial depth charts and transactions: SOURCE UNAVAILABLE from this environment"
   ],
   "diff": {
     "against": "2026-12-15.json",
-    "new": [],
+    "new": [
+      {
+        "key": "BUF:Greg Rousseau",
+        "now": "None"
+      },
+      {
+        "key": "BUF:Keleki Latu",
+        "now": "None"
+      },
+      {
+        "key": "BUF:T.J. Sanders",
+        "now": "None"
+      },
+      {
+        "key": "CHI:Cam Lewis",
+        "now": "None"
+      },
+      {
+        "key": "CHI:D'Andre Swift",
+        "now": "None"
+      },
+      {
+        "key": "CHI:Clark Phillips III",
+        "now": "None"
+      },
+      {
+        "key": "CHI:Austin Booker",
+        "now": "None"
+      },
+      {
+        "key": "CHI:Colston Loveland",
+        "now": "None"
+      },
+      {
+        "key": "CHI:Ozzy Trapilo",
+        "now": "None"
+      },
+      {
+        "key": "CHI:Hayden Large",
+        "now": "None"
+      },
+      {
+        "key": "LAC:David Njoku",
+        "now": "None"
+      },
+      {
+        "key": "LAC:Derwin James",
+        "now": "None"
+      },
+      {
+        "key": "LAC:Daiyan Henley",
+        "now": "None"
+      },
+      {
+        "key": "LAC:Scott Matlock",
+        "now": "None"
+      },
+      {
+        "key": "LAC:Kimani Vidal",
+        "now": "None"
+      },
+      {
+        "key": "LAC:Tre Harris",
+        "now": "None"
+      },
+      {
+        "key": "LAC:Travis Burke",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Jonathan Jones",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Kenny Moore II",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Jake Elliott",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Dallas Goedert",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Marcus Epps",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Michael Carter II",
+        "now": "None"
+      },
+      {
+        "key": "PHI:DeVonta Smith",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Riq Woolen",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Jalen Carter",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Moro Ojomo",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Byron Young",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Kelee Ringo",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Jeremiah Trotter Jr.",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Smael Mondon Jr.",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Darius Cooper",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Drew Kendall",
+        "now": "None"
+      },
+      {
+        "key": "PHI:Jihaad Campbell",
+        "now": "None"
+      },
+      {
+        "key": "SEA:DeMarcus Lawrence",
+        "now": "None"
+      },
+      {
+        "key": "SEA:Jarran Reed",
+        "now": "None"
+      },
+      {
+        "key": "SEA:Quenton Nelson",
+        "now": "None"
+      },
+      {
+        "key": "SEA:Ernest Jones",
+        "now": "None"
+      },
+      {
+        "key": "SEA:Irvin Charles",
+        "now": "None"
+      },
+      {
+        "key": "SEA:Rashid Shaheed",
+        "now": "None"
+      },
+      {
+        "key": "SEA:Abraham Lucas",
+        "now": "None"
+      },
+      {
+        "key": "SEA:Jaxon Smith-Njigba",
+        "now": "None"
+      },
+      {
+        "key": "SEA:Patrick O'Connell",
+        "now": "None"
+      },
+      {
+        "key": "SEA:Ty Okada",
+        "now": "None"
+      },
+      {
+        "key": "SEA:Zach Charbonnet",
+        "now": "None"
+      },
+      {
+        "key": "SEA:Nehemiah Pritchett",
+        "now": "None"
+      },
+      {
+        "key": "SF:Mike Evans",
+        "now": "None"
+      },
+      {
+        "key": "SF:Siran Neal",
+        "now": "None"
+      },
+      {
+        "key": "SF:Dre Greenlaw",
+        "now": "None"
+      },
+      {
+        "key": "SF:Luke Gifford",
+        "now": "None"
+      },
+      {
+        "key": "SF:Deebo Samuel Sr.",
+        "now": "None"
+      },
+      {
+        "key": "SF:Deommodore Lenoir",
+        "now": "None"
+      },
+      {
+        "key": "SF:Garret Wallow",
+        "now": "None"
+      },
+      {
+        "key": "SF:Mac Jones",
+        "now": "None"
+      },
+      {
+        "key": "SF:Dominick Puni",
+        "now": "None"
+      },
+      {
+        "key": "SF:Upton Stout",
+        "now": "None"
+      }
+    ],
     "changed": [],
     "removed": [],
     "unchanged": 32
