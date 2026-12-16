@@ -4,7 +4,7 @@
 > arquitectura descrita aquí, y **ya se ha ejecutado contra los datos reales de
 > nflverse**. El backtest reprodujo en su día el recuento de partidos y el MAE
 > del mercado del proyecto original (3.829 y 9.98); la muestra CRECE cada
-> jornada según se juega 2026, y hoy son **4.022** partidos con Brier **0.2126**
+> jornada según se juega 2026, y hoy son **4.037** partidos con Brier **0.2125**
 > frente al 0.2119 del mercado y MAE **10.01** frente a **9.94**. Las diferencias en el tercer decimal son de
 > implementación, no de método: dos implementaciones independientes sobre los
 > mismos datos aterrizan en el mismo sitio, que es la mejor señal de que ninguna
@@ -26,8 +26,8 @@ gratuitos de GitHub y Vercel — coste total del proyecto: 0.
 
 ## Resultado honesto en una línea
 
-**El modelo iguala a la línea de cierre del mercado.** En 4.022 partidos fuera de
-muestra obtiene un Brier de **0.2126** frente al **0.2119** de las
+**El modelo iguala a la línea de cierre del mercado.** En 4.037 partidos fuera de
+muestra obtiene un Brier de **0.2125** frente al **0.2119** de las
 casas de apuestas, y un MAE de margen de **10.01** frente a **9.94**.
 
 Esas cifras son las que produce ESTE código y las que publica la web: salen de
@@ -46,7 +46,7 @@ Lo que sí aporta este modelo:
 
 | | Modelo (medido aquí) | Mercado (cierre) | Proyecto original |
 |---|---|---|---|
-| Brier (prob. de victoria) | 0.2126 | 0.2119 | 0.2118 / 0.2113 |
+| Brier (prob. de victoria) | 0.2125 | 0.2119 | 0.2118 / 0.2113 |
 | Log-loss | 0.6139 | — | 0.6113 |
 | Error de calibración (ECE) | **0.0162** | — | 0.0172 |
 | MAE del margen | 10.01 | 9.94 | 10.00 / 9.98 |
@@ -61,7 +61,7 @@ a sí misma. Publicar un «10.53 del modelo» era anunciar una capacidad que ya 
 existe.
 
 Y sin usar la línea en absoluto (`pred_margin_free`, sólo señal deportiva):
-Brier **0.2182** frente a **0.2126**, MAE **10.24** frente a **10.01** — un
+Brier **0.2181** frente a **0.2125**, MAE **10.24** frente a **10.01** — un
 modelo autónomo a 0,31 puntos de la línea de Las Vegas con datos gratuitos.
 
 Desde el 5 de septiembre de 2026 **estas cifras están medidas en esta
