@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:16:39Z",
+  "generated_at": "2026-12-19T12:15:12Z",
   "season": 2026,
   "week": 15,
   "schedule": {
@@ -17,10 +17,10 @@
     ]
   },
   "clocks": {
-    "research_as_of": "2026-12-19T05:16:39Z",
+    "research_as_of": "2026-12-19T12:15:12Z",
     "injuries_as_of": "week 15",
-    "roster_as_of": "2026-12-18T17:04:17Z",
-    "schedule_as_of": "2026-12-19T05:15:20Z"
+    "roster_as_of": "2026-12-19T07:02:42Z",
+    "schedule_as_of": "2026-12-19T12:15:09Z"
   },
   "injury_report": {
     "status": "PUBLISHED",
@@ -69,6 +69,15 @@
         "position": "RB",
         "report_status": null,
         "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "ARI",
+        "gsis_id": "00-0037277",
+        "full_name": "Teagan Quitoriano",
+        "position": "TE",
+        "report_status": "Questionable",
+        "report_primary_injury": "Hamstring",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -78,7 +87,7 @@
         "position": "G",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "ARI",
@@ -87,7 +96,7 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "ARI",
@@ -96,7 +105,7 @@
         "position": "CB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "ARI",
@@ -105,15 +114,15 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "ARI",
         "gsis_id": "00-0041027",
         "full_name": "Jeremiyah Love",
         "position": "RB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Ankle",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -121,15 +130,24 @@
         "gsis_id": "00-0041370",
         "full_name": "Wydett Williams Jr.",
         "position": "S",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Knee",
+        "practice_status": "Did Not Participate In Practice"
       },
       {
         "team": "ARI",
         "gsis_id": "00-0041561",
         "full_name": "Carson Beck",
         "position": "QB",
+        "report_status": "Questionable",
+        "report_primary_injury": "Back",
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "ATL",
+        "gsis_id": "00-0031279",
+        "full_name": "Jake Matthews",
+        "position": "T",
         "report_status": null,
         "report_primary_injury": null,
         "practice_status": "Limited Participation in Practice"
@@ -145,11 +163,20 @@
       },
       {
         "team": "ATL",
+        "gsis_id": "00-0033945",
+        "full_name": "Samson Ebukam",
+        "position": "DE",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "ATL",
         "gsis_id": "00-0034801",
         "full_name": "Josh Woods",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Back",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -159,15 +186,15 @@
         "position": "T",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "ATL",
         "gsis_id": "00-0036204",
         "full_name": "LaCale London",
         "position": "DT",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Hip",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -177,7 +204,7 @@
         "position": "CB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "ATL",
@@ -193,8 +220,8 @@
         "gsis_id": "00-0037746",
         "full_name": "Brian Robinson",
         "position": "RB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Hamstring",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -204,16 +231,16 @@
         "position": "DE",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "ATL",
         "gsis_id": "00-0038628",
         "full_name": "DeMarcco Hellams",
         "position": "S",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Foot",
+        "practice_status": "Did Not Participate In Practice"
       },
       {
         "team": "ATL",
@@ -222,7 +249,7 @@
         "position": "DE",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "ATL",
@@ -231,7 +258,16 @@
         "position": "S",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "ATL",
+        "gsis_id": "00-0039048",
+        "full_name": "Matthew Bergeron",
+        "position": "G",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "ATL",
@@ -256,8 +292,8 @@
         "gsis_id": "00-0040156",
         "full_name": "Billy Bowman Jr.",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Hamstring",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -276,7 +312,7 @@
         "position": "WR",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "ATL",
@@ -285,7 +321,7 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "BAL",
@@ -294,15 +330,24 @@
         "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Full Participation in Practice"
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "BAL",
+        "gsis_id": "00-0032965",
+        "full_name": "Ronnie Stanley",
+        "position": "T",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
       },
       {
         "team": "BAL",
         "gsis_id": "00-0033935",
         "full_name": "Trey Hendrickson",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Elbow",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -321,7 +366,7 @@
         "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "BAL",
@@ -357,15 +402,15 @@
         "position": "WR",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "BAL",
         "gsis_id": "00-0039232",
         "full_name": "Nate Wiggins",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Concussion",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -382,8 +427,8 @@
         "gsis_id": "00-0039792",
         "full_name": "Devontez Walker",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -391,8 +436,8 @@
         "gsis_id": "00-0040073",
         "full_name": "Bilhal Kone",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Quadricep",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -400,8 +445,8 @@
         "gsis_id": "00-0040074",
         "full_name": "Tyler Loop",
         "position": "K",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Groin",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -409,8 +454,8 @@
         "gsis_id": "00-0040636",
         "full_name": "Keyon Martin",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Concussion",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -418,9 +463,9 @@
         "gsis_id": "00-0040722",
         "full_name": "Mike Green",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Foot",
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "BAL",
@@ -499,8 +544,8 @@
         "gsis_id": "00-0031610",
         "full_name": "Darren Waller",
         "position": "TE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Doubtful",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -517,9 +562,9 @@
         "gsis_id": "00-0036417",
         "full_name": "Damien Lewis",
         "position": "G",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Ankle",
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "CAR",
@@ -535,8 +580,8 @@
         "gsis_id": "00-0036825",
         "full_name": "Feleipe Franks",
         "position": "TE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Wrist",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -544,8 +589,8 @@
         "gsis_id": "00-0036944",
         "full_name": "Jaycee Horn",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Quadricep",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -553,8 +598,8 @@
         "gsis_id": "00-0037007",
         "full_name": "Patrick Jones II",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Ankle",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -562,8 +607,8 @@
         "gsis_id": "00-0037229",
         "full_name": "Ikem Ekwonu",
         "position": "T",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Knee",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -571,8 +616,8 @@
         "gsis_id": "00-0037244",
         "full_name": "Devin Lloyd",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Groin",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -663,24 +708,24 @@
         "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "CIN",
         "gsis_id": "00-0033526",
         "full_name": "Samaje Perine",
         "position": "RB",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Hip",
+        "practice_status": "Did Not Participate In Practice"
       },
       {
         "team": "CIN",
         "gsis_id": "00-0034754",
         "full_name": "Oren Burks",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Doubtful",
+        "report_primary_injury": "Groin",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -690,7 +735,16 @@
         "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "CIN",
+        "gsis_id": "00-0035683",
+        "full_name": "Dexter Lawrence",
+        "position": "DT",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
       },
       {
         "team": "CIN",
@@ -708,7 +762,7 @@
         "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "CLE",
@@ -717,7 +771,7 @@
         "position": "T",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "CLE",
@@ -726,7 +780,7 @@
         "position": "C",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "CLE",
@@ -751,8 +805,8 @@
         "gsis_id": "00-0039895",
         "full_name": "Mike Hall Jr.",
         "position": "DT",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Concussion",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -762,15 +816,15 @@
         "position": "TE",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "CLE",
         "gsis_id": "00-0040784",
         "full_name": "Quinshon Judkins",
         "position": "RB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Concussion",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -778,9 +832,9 @@
         "gsis_id": "00-0041037",
         "full_name": "Denzel Boston",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Concussion",
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "DAL",
@@ -796,17 +850,17 @@
         "gsis_id": "00-0037801",
         "full_name": "KaVontae Turpin",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Toe",
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "DAL",
         "gsis_id": "00-0038041",
         "full_name": "Jake Ferguson",
         "position": "TE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Knee",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -816,7 +870,7 @@
         "position": "WR",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "DAL",
@@ -835,6 +889,24 @@
         "report_status": null,
         "report_primary_injury": null,
         "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "DAL",
+        "gsis_id": "00-0040865",
+        "full_name": "Caleb Downs",
+        "position": "S",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "DEN",
+        "gsis_id": "00-0033538",
+        "full_name": "Garett Bolles",
+        "position": "T",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
       },
       {
         "team": "DEN",
@@ -886,8 +958,8 @@
         "gsis_id": "00-0036952",
         "full_name": "Jonathon Cooper",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Ankle",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -913,8 +985,8 @@
         "gsis_id": "00-0031763",
         "full_name": "DeAndre Carter",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Abdomen",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -922,17 +994,17 @@
         "gsis_id": "00-0037197",
         "full_name": "Isiah Pacheco",
         "position": "RB",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Out",
+        "report_primary_injury": "Ankle",
+        "practice_status": "Did Not Participate In Practice"
       },
       {
         "team": "DET",
         "gsis_id": "00-0037414",
         "full_name": "Devin Cochran",
         "position": "T",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -940,8 +1012,8 @@
         "gsis_id": "00-0038940",
         "full_name": "Tyler Lacy",
         "position": "DE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Shoulder",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -958,8 +1030,8 @@
         "gsis_id": "00-0039362",
         "full_name": "Giovanni Manu",
         "position": "T",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Achilles",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -967,8 +1039,8 @@
         "gsis_id": "00-0039364",
         "full_name": "Sione Vaki",
         "position": "RB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Concussion",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -976,8 +1048,8 @@
         "gsis_id": "00-0039660",
         "full_name": "Thomas Harper",
         "position": "S",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Ankle",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -985,8 +1057,8 @@
         "gsis_id": "00-0039862",
         "full_name": "Ennis Rakestraw Jr.",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Shoulder",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -996,15 +1068,15 @@
         "position": "C",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "DET",
         "gsis_id": "00-0041439",
         "full_name": "Blake Miller",
         "position": "T",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1014,15 +1086,15 @@
         "position": "RB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "GB",
         "gsis_id": "00-0036551",
         "full_name": "Aaron Banks",
         "position": "G",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Elbow",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1039,8 +1111,8 @@
         "gsis_id": "00-0038090",
         "full_name": "Skyy Moore",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Rib",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1048,8 +1120,8 @@
         "gsis_id": "00-0038398",
         "full_name": "Karl Brooks",
         "position": "DT",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1059,15 +1131,24 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "GB",
+        "gsis_id": "00-0039831",
+        "full_name": "Kamal Hadden",
+        "position": "CB",
+        "report_status": "Questionable",
+        "report_primary_injury": "Hamstring",
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "GB",
         "gsis_id": "00-0040012",
         "full_name": "Collin Oliver",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Calf",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -1075,8 +1156,8 @@
         "gsis_id": "00-0040016",
         "full_name": "Warren Brinson",
         "position": "DT",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Groin",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1084,8 +1165,8 @@
         "gsis_id": "00-0041470",
         "full_name": "Brandon Cisse",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Ankle",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1093,9 +1174,9 @@
         "gsis_id": "00-0032071",
         "full_name": "Trent Brown",
         "position": "T",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Finger",
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "HOU",
@@ -1104,15 +1185,15 @@
         "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "HOU",
         "gsis_id": "00-0036981",
         "full_name": "Christian Barmore",
         "position": "DT",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Knee",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1129,17 +1210,17 @@
         "gsis_id": "00-0037457",
         "full_name": "Jake Hansen",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Back",
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "HOU",
         "gsis_id": "00-0038127",
         "full_name": "Logan Hall",
         "position": "DE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Knee",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1147,8 +1228,8 @@
         "gsis_id": "00-0038131",
         "full_name": "Ed Ingram",
         "position": "G",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Ankle",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1156,9 +1237,9 @@
         "gsis_id": "00-0038599",
         "full_name": "Henry To'oTo'o",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Hand",
+        "practice_status": "Did Not Participate In Practice"
       },
       {
         "team": "HOU",
@@ -1176,7 +1257,7 @@
         "position": "WR",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "HOU",
@@ -1185,7 +1266,7 @@
         "position": "WR",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "HOU",
@@ -1201,17 +1282,17 @@
         "gsis_id": "00-0040745",
         "full_name": "Aireontae Ersery",
         "position": "T",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Groin",
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "HOU",
         "gsis_id": "00-0041472",
         "full_name": "Marlin Klein",
         "position": "TE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Concussion",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1221,7 +1302,7 @@
         "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "IND",
@@ -1237,8 +1318,8 @@
         "gsis_id": "00-0034825",
         "full_name": "Arden Key",
         "position": "DE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Ankle",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1264,8 +1345,8 @@
         "gsis_id": "00-0037292",
         "full_name": "Andrew Ogletree",
         "position": "TE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1282,8 +1363,8 @@
         "gsis_id": "00-0038107",
         "full_name": "Micheal Clemons",
         "position": "DE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Toe",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -1291,8 +1372,8 @@
         "gsis_id": "00-0038394",
         "full_name": "Will Mallory",
         "position": "TE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Hamstring",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1303,6 +1384,24 @@
         "report_status": null,
         "report_primary_injury": null,
         "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "IND",
+        "gsis_id": "00-0040139",
+        "full_name": "Justin Walley",
+        "position": "CB",
+        "report_status": "Questionable",
+        "report_primary_injury": "Hip",
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "IND",
+        "gsis_id": "00-0040347",
+        "full_name": "Johnathan Edwards",
+        "position": "CB",
+        "report_status": "Questionable",
+        "report_primary_injury": "Illness",
+        "practice_status": "Did Not Participate In Practice"
       },
       {
         "team": "IND",
@@ -1320,15 +1419,15 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "JAX",
         "gsis_id": "00-0036971",
         "full_name": "Trevor Lawrence",
         "position": "QB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Concussion",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1363,8 +1462,8 @@
         "gsis_id": "00-0038823",
         "full_name": "Kaevon Merriweather",
         "position": "S",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Foot",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1372,8 +1471,8 @@
         "gsis_id": "00-0040209",
         "full_name": "Jalen McLeod",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Concussion",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1410,7 +1509,7 @@
         "position": "T",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Full Participation in Practice"
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "KC",
@@ -1476,6 +1575,15 @@
         "practice_status": "Limited Participation in Practice"
       },
       {
+        "team": "KC",
+        "gsis_id": "00-0040959",
+        "full_name": "Jaydn Ott",
+        "position": "RB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
         "team": "LAR",
         "gsis_id": "00-0026498",
         "full_name": "Matthew Stafford",
@@ -1486,12 +1594,30 @@
       },
       {
         "team": "LAR",
-        "gsis_id": "00-0033868",
-        "full_name": "Myles Garrett",
-        "position": "LB",
+        "gsis_id": "00-0031388",
+        "full_name": "Aaron Donald",
+        "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
         "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "LAR",
+        "gsis_id": "00-0033110",
+        "full_name": "Tyler Higbee",
+        "position": "TE",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "LAR",
+        "gsis_id": "00-0033868",
+        "full_name": "Myles Garrett",
+        "position": "LB",
+        "report_status": "Questionable",
+        "report_primary_injury": "Knee",
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "LAR",
@@ -1513,11 +1639,20 @@
       },
       {
         "team": "LAR",
+        "gsis_id": "00-0039137",
+        "full_name": "Byron Young",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "LAR",
         "gsis_id": "00-0039772",
         "full_name": "Josh Wallace",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Hamstring",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1525,8 +1660,8 @@
         "gsis_id": "00-0039774",
         "full_name": "Omar Speights",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1617,7 +1752,7 @@
         "position": "WR",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "LV",
@@ -1626,7 +1761,7 @@
         "position": "FB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "LV",
@@ -1644,16 +1779,16 @@
         "position": "G",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "LV",
         "gsis_id": "00-0038594",
         "full_name": "Darrell Luter Jr.",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Hamstring",
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "LV",
@@ -1669,8 +1804,8 @@
         "gsis_id": "00-0040199",
         "full_name": "JJ Pegues",
         "position": "DT",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Elbow",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -1687,17 +1822,17 @@
         "gsis_id": "00-0040729",
         "full_name": "Jack Bech",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Concussion",
+        "practice_status": "Did Not Participate In Practice"
       },
       {
         "team": "LV",
         "gsis_id": "00-0040871",
         "full_name": "Trey Zuhn III",
         "position": "C",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Illness",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1741,8 +1876,8 @@
         "gsis_id": "00-0036677",
         "full_name": "Zayne Anderson",
         "position": "S",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Neck",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -1752,15 +1887,15 @@
         "position": "TE",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "MIA",
         "gsis_id": "00-0038128",
         "full_name": "Malik Willis",
         "position": "QB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Groin",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1777,8 +1912,8 @@
         "gsis_id": "00-0040182",
         "full_name": "Dante Trader Jr.",
         "position": "S",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Doubtful",
+        "report_primary_injury": "Groin",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1786,8 +1921,8 @@
         "gsis_id": "00-0040198",
         "full_name": "Ollie Gordon II",
         "position": "RB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Ankle",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1815,12 +1950,30 @@
         "position": "TE",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "MIA",
         "gsis_id": "00-0041526",
         "full_name": "Trey Moore",
+        "position": "LB",
+        "report_status": "Questionable",
+        "report_primary_injury": "Ankle",
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "MIN",
+        "gsis_id": "00-0029606",
+        "full_name": "Harrison Smith",
+        "position": "S",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "MIN",
+        "gsis_id": "00-0031360",
+        "full_name": "Kyle Van Noy",
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
@@ -1840,8 +1993,8 @@
         "gsis_id": "00-0035229",
         "full_name": "T.J. Hockenson",
         "position": "TE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Chest",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1864,12 +2017,21 @@
       },
       {
         "team": "MIN",
+        "gsis_id": "00-0036616",
+        "full_name": "Christian Darrisaw",
+        "position": "T",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "MIN",
         "gsis_id": "00-0040506",
         "full_name": "Myles Price",
         "position": "WR",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NE",
@@ -1932,7 +2094,7 @@
         "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NE",
@@ -1995,16 +2157,16 @@
         "position": "RB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NO",
         "gsis_id": "00-0035316",
         "full_name": "Kaden Elliss",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Hamstring",
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "NO",
@@ -2020,8 +2182,8 @@
         "gsis_id": "00-0036927",
         "full_name": "Pete Werner",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Hamstring",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2029,8 +2191,8 @@
         "gsis_id": "00-0037250",
         "full_name": "Martin Emerson",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Shin",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2040,16 +2202,16 @@
         "position": "K",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NO",
         "gsis_id": "00-0039622",
         "full_name": "Isaiah Stalbird",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Illness",
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "NO",
@@ -2058,7 +2220,7 @@
         "position": "T",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NO",
@@ -2074,8 +2236,8 @@
         "gsis_id": "00-0040743",
         "full_name": "Tyler Shough",
         "position": "QB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Shoulder",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2083,8 +2245,8 @@
         "gsis_id": "00-0041099",
         "full_name": "Barion Brown",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2101,8 +2263,8 @@
         "gsis_id": "00-0036309",
         "full_name": "Darnell Mooney",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2112,7 +2274,7 @@
         "position": "S",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NYG",
@@ -2130,7 +2292,7 @@
         "position": "WR",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NYG",
@@ -2146,9 +2308,18 @@
         "gsis_id": "00-0040243",
         "full_name": "Korie Black",
         "position": "CB",
+        "report_status": "Questionable",
+        "report_primary_injury": "Groin",
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "NYG",
+        "gsis_id": "00-0040694",
+        "full_name": "Darius Alexander",
+        "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Full Participation in Practice"
+        "practice_status": "Did Not Participate In Practice"
       },
       {
         "team": "NYG",
@@ -2164,8 +2335,8 @@
         "gsis_id": "00-0041505",
         "full_name": "Francis Mauigoa",
         "position": "T",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Shoulder",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2175,15 +2346,15 @@
         "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NYJ",
         "gsis_id": "00-0037526",
         "full_name": "Marcelino McCrary-Ball",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Ankle",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -2191,8 +2362,8 @@
         "gsis_id": "00-0038114",
         "full_name": "Max Mitchell",
         "position": "T",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Concussion",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -2209,8 +2380,8 @@
         "gsis_id": "00-0040196",
         "full_name": "Tyler Baron",
         "position": "DE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -2218,8 +2389,8 @@
         "gsis_id": "00-0041097",
         "full_name": "Anez Cooper",
         "position": "G",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Shoulder",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -2391,15 +2562,15 @@
         "position": "DT",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "PIT",
         "gsis_id": "00-0031136",
         "full_name": "Chris Boswell",
         "position": "K",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Back",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -2409,7 +2580,7 @@
         "position": "CB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Full Participation in Practice"
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "PIT",
@@ -2418,15 +2589,15 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "PIT",
         "gsis_id": "00-0035239",
         "full_name": "Sean Murphy-Bunting",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Quadricep",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2445,7 +2616,7 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "PIT",
@@ -2472,15 +2643,15 @@
         "position": "C",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "PIT",
         "gsis_id": "00-0040160",
         "full_name": "Jack Sawyer",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -2488,8 +2659,8 @@
         "gsis_id": "00-0040232",
         "full_name": "Donte Kent",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -2695,9 +2866,9 @@
         "gsis_id": "00-0033914",
         "full_name": "Alex Anzalone",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Ankle",
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "TB",
@@ -2706,15 +2877,15 @@
         "position": "WR",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "TB",
         "gsis_id": "00-0034989",
         "full_name": "Justin Skule",
         "position": "T",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Calf",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2731,8 +2902,8 @@
         "gsis_id": "00-0036411",
         "full_name": "Antoine Winfield Jr.",
         "position": "S",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Ankle",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2776,8 +2947,8 @@
         "gsis_id": "00-0039361",
         "full_name": "Bucky Irving",
         "position": "RB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Ankle",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2787,7 +2958,7 @@
         "position": "S",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "TB",
@@ -2830,8 +3001,8 @@
         "gsis_id": "00-0035889",
         "full_name": "Tommy Townsend",
         "position": "P",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Knee",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -2841,7 +3012,7 @@
         "position": "T",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "TEN",
@@ -2857,8 +3028,8 @@
         "gsis_id": "00-0038514",
         "full_name": "Truman Jones",
         "position": "DE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Hamstring",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2866,35 +3037,35 @@
         "gsis_id": "00-0039034",
         "full_name": "Peter Skoronski",
         "position": "G",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Hamstring",
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "TEN",
         "gsis_id": "00-0039430",
         "full_name": "James Williams",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Groin",
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "TEN",
         "gsis_id": "00-0039731",
         "full_name": "JC Latham",
         "position": "T",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Shoulder",
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "TEN",
         "gsis_id": "00-0040190",
         "full_name": "Jackson Slater",
         "position": "G",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Foot",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -2922,6 +3093,15 @@
         "position": "C",
         "report_status": null,
         "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "WAS",
+        "gsis_id": "00-0033947",
+        "full_name": "Deatrich Wise",
+        "position": "DE",
+        "report_status": null,
+        "report_primary_injury": null,
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -2938,8 +3118,8 @@
         "gsis_id": "00-0035279",
         "full_name": "Charles Omenihu",
         "position": "DE",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Calf",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2949,7 +3129,7 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "WAS",
@@ -2958,24 +3138,24 @@
         "position": "CB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "WAS",
         "gsis_id": "00-0036618",
         "full_name": "Sam Cosmi",
         "position": "G",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Ankle",
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "WAS",
         "gsis_id": "00-0036626",
         "full_name": "Dyami Brown",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -3003,7 +3183,7 @@
         "position": "TE",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "WAS",
@@ -3019,9 +3199,9 @@
         "gsis_id": "00-0041040",
         "full_name": "Antonio Williams",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Did Not Participate In Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Knee",
+        "practice_status": "Full Participation in Practice"
       }
     ],
     "teams": 32,
@@ -3061,11 +3241,11 @@
     ],
     "teams_expected": 32,
     "teams_pending": [],
-    "with_designation": 31
+    "with_designation": 139
   },
   "jobs": {
     "status": "PUBLISHED",
-    "effective_at": "2026-12-18T17:01:21Z",
+    "effective_at": "2026-12-19T07:01:06Z",
     "teams": 32,
     "kickers": {
       "ARI": {
@@ -3081,11 +3261,11 @@
         "competition": []
       },
       "BAL": {
-        "player_id": "00-0036816",
-        "player_name": "Riley Patterson",
+        "player_id": "00-0040074",
+        "player_name": "Tyler Loop",
         "contested": true,
         "competition": [
-          "Tyler Loop"
+          "Riley Patterson"
         ]
       },
       "BUF": {
@@ -17266,16 +17446,16 @@
     {
       "source": "injuries_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-18T17:01:29Z",
+      "retrieved_at": "2026-12-19T07:01:11Z",
       "status": "OK",
-      "rows": 4844
+      "rows": 4864
     },
     {
       "source": "depth_charts_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-18T17:01:30Z",
+      "retrieved_at": "2026-12-19T07:01:17Z",
       "status": "OK",
-      "rows": 923056
+      "rows": 925489
     },
     {
       "source": "snap_counts_2026.parquet",
@@ -17299,9 +17479,616 @@
   ],
   "diff": {
     "against": "2026-12-18.json",
-    "new": [],
-    "changed": [],
+    "new": [
+      {
+        "key": "ARI:Teagan Quitoriano",
+        "now": "Questionable"
+      },
+      {
+        "key": "ATL:Jake Matthews",
+        "now": "None"
+      },
+      {
+        "key": "ATL:Samson Ebukam",
+        "now": "None"
+      },
+      {
+        "key": "ATL:Matthew Bergeron",
+        "now": "None"
+      },
+      {
+        "key": "BAL:Ronnie Stanley",
+        "now": "None"
+      },
+      {
+        "key": "CIN:Dexter Lawrence",
+        "now": "None"
+      },
+      {
+        "key": "DAL:Caleb Downs",
+        "now": "None"
+      },
+      {
+        "key": "DEN:Garett Bolles",
+        "now": "None"
+      },
+      {
+        "key": "GB:Kamal Hadden",
+        "now": "Questionable"
+      },
+      {
+        "key": "IND:Justin Walley",
+        "now": "Questionable"
+      },
+      {
+        "key": "IND:Johnathan Edwards",
+        "now": "Questionable"
+      },
+      {
+        "key": "KC:Jaydn Ott",
+        "now": "None"
+      },
+      {
+        "key": "LAR:Aaron Donald",
+        "now": "None"
+      },
+      {
+        "key": "LAR:Tyler Higbee",
+        "now": "None"
+      },
+      {
+        "key": "LAR:Byron Young",
+        "now": "None"
+      },
+      {
+        "key": "MIN:Harrison Smith",
+        "now": "None"
+      },
+      {
+        "key": "MIN:Kyle Van Noy",
+        "now": "None"
+      },
+      {
+        "key": "MIN:Christian Darrisaw",
+        "now": "None"
+      },
+      {
+        "key": "NYG:Darius Alexander",
+        "now": "None"
+      },
+      {
+        "key": "WAS:Deatrich Wise",
+        "now": "None"
+      }
+    ],
+    "changed": [
+      {
+        "key": "ARI:Jeremiyah Love",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "ARI:Wydett Williams Jr.",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "ARI:Carson Beck",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "ATL:Josh Woods",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "ATL:LaCale London",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "ATL:Brian Robinson",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "ATL:DeMarcco Hellams",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "ATL:Billy Bowman Jr.",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "BAL:Trey Hendrickson",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "BAL:Nate Wiggins",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "BAL:Devontez Walker",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "BAL:Bilhal Kone",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "BAL:Tyler Loop",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "BAL:Keyon Martin",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "BAL:Mike Green",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "CAR:Darren Waller",
+        "was": "None",
+        "now": "Doubtful"
+      },
+      {
+        "key": "CAR:Damien Lewis",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "CAR:Feleipe Franks",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "CAR:Jaycee Horn",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "CAR:Patrick Jones II",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "CAR:Ikem Ekwonu",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "CAR:Devin Lloyd",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "CIN:Samaje Perine",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "CIN:Oren Burks",
+        "was": "None",
+        "now": "Doubtful"
+      },
+      {
+        "key": "CLE:Mike Hall Jr.",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "CLE:Quinshon Judkins",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "CLE:Denzel Boston",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "DAL:KaVontae Turpin",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "DAL:Jake Ferguson",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "DEN:Jonathon Cooper",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "DET:DeAndre Carter",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "DET:Isiah Pacheco",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "DET:Devin Cochran",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "DET:Tyler Lacy",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "DET:Giovanni Manu",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "DET:Sione Vaki",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "DET:Thomas Harper",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "DET:Ennis Rakestraw Jr.",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "DET:Blake Miller",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "GB:Aaron Banks",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "GB:Skyy Moore",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "GB:Karl Brooks",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "GB:Collin Oliver",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "GB:Warren Brinson",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "GB:Brandon Cisse",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "HOU:Trent Brown",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "HOU:Christian Barmore",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "HOU:Jake Hansen",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "HOU:Logan Hall",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "HOU:Ed Ingram",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "HOU:Henry To'oTo'o",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "HOU:Aireontae Ersery",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "HOU:Marlin Klein",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "IND:Arden Key",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "IND:Andrew Ogletree",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "IND:Micheal Clemons",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "IND:Will Mallory",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "JAX:Trevor Lawrence",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "JAX:Kaevon Merriweather",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "JAX:Jalen McLeod",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "LAR:Myles Garrett",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "LAR:Josh Wallace",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "LAR:Omar Speights",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "LV:Darrell Luter Jr.",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "LV:JJ Pegues",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "LV:Jack Bech",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "LV:Trey Zuhn III",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "MIA:Zayne Anderson",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "MIA:Malik Willis",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "MIA:Dante Trader Jr.",
+        "was": "None",
+        "now": "Doubtful"
+      },
+      {
+        "key": "MIA:Ollie Gordon II",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "MIA:Trey Moore",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "MIN:T.J. Hockenson",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "NO:Kaden Elliss",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "NO:Pete Werner",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "NO:Martin Emerson",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "NO:Isaiah Stalbird",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "NO:Tyler Shough",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "NO:Barion Brown",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "NYG:Darnell Mooney",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "NYG:Korie Black",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "NYG:Francis Mauigoa",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "NYJ:Marcelino McCrary-Ball",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "NYJ:Max Mitchell",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "NYJ:Tyler Baron",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "NYJ:Anez Cooper",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "PIT:Chris Boswell",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "PIT:Sean Murphy-Bunting",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "PIT:Jack Sawyer",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "PIT:Donte Kent",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "TB:Alex Anzalone",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "TB:Justin Skule",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "TB:Antoine Winfield Jr.",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "TB:Bucky Irving",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "TEN:Tommy Townsend",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "TEN:Truman Jones",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "TEN:Peter Skoronski",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "TEN:James Williams",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "TEN:JC Latham",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "TEN:Jackson Slater",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "WAS:Charles Omenihu",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "WAS:Sam Cosmi",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "WAS:Dyami Brown",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "WAS:Antonio Williams",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "K:BAL",
+        "was": "Riley Patterson",
+        "now": "Tyler Loop"
+      }
+    ],
     "removed": [],
-    "unchanged": 365
+    "unchanged": 260
   }
 }
