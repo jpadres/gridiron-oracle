@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:50:00Z",
+  "generated_at": "2026-12-19T17:11:53Z",
   "season": 2026,
   "week": 15,
   "schedule": {
@@ -17,10 +17,10 @@
     ]
   },
   "clocks": {
-    "research_as_of": "2026-12-19T15:50:00Z",
+    "research_as_of": "2026-12-19T17:11:53Z",
     "injuries_as_of": "week 15",
-    "roster_as_of": "2026-12-19T07:02:42Z",
-    "schedule_as_of": "2026-12-19T15:49:58Z"
+    "roster_as_of": "2026-12-19T17:04:04Z",
+    "schedule_as_of": "2026-12-19T17:05:19Z"
   },
   "injury_report": {
     "status": "PUBLISHED",
@@ -3245,7 +3245,7 @@
   },
   "jobs": {
     "status": "PUBLISHED",
-    "effective_at": "2026-12-19T07:01:06Z",
+    "effective_at": "2026-12-19T17:01:18Z",
     "teams": 32,
     "kickers": {
       "ARI": {
@@ -17446,16 +17446,16 @@
     {
       "source": "injuries_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-19T07:01:11Z",
+      "retrieved_at": "2026-12-19T17:01:20Z",
       "status": "OK",
       "rows": 4864
     },
     {
       "source": "depth_charts_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-19T07:01:17Z",
+      "retrieved_at": "2026-12-19T17:01:28Z",
       "status": "OK",
-      "rows": 925489
+      "rows": 927922
     },
     {
       "source": "snap_counts_2026.parquet",
