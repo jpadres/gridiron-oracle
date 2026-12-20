@@ -1,0 +1,1343 @@
+{
+ "date": "2026-12-20",
+ "schema_version": 2,
+ "items": [
+  {
+   "beat": "Feeds",
+   "team": "MIA",
+   "players": [
+    "Malik Willis"
+   ],
+   "headline": "Dolphins activate QB Willis from IR ahead of matchup vs. Packers, his ex-team",
+   "summary": "Dolphins quarterback Malik Willis has been activated from injured reserve in time to face his former team, the Packers.",
+   "published": "2026-12-20T12:35:09Z",
+   "published_at": "2026-12-20T12:35:09Z",
+   "first_seen_at": "2026-12-20T12:48:15+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Dolphins activate QB Willis from IR ahead of matchup vs. Packers, his ex-team",
+     "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NE",
+   "players": [
+    "Tommy DeVito"
+   ],
+   "headline": "Patriots QB DeVito questionable for MNF with rib injury",
+   "summary": "Patriots quarterback Tommy DeVito is questionable for Monday night's game against the Chiefs with a rib injury.",
+   "published": "2026-12-20T12:35:08Z",
+   "published_at": "2026-12-20T12:35:08Z",
+   "first_seen_at": "2026-12-20T12:48:15+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Patriots QB DeVito questionable for MNF with rib injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "PHI",
+   "players": [
+    "Saquon Barkley"
+   ],
+   "headline": "Eagles lose RB Barkley to another stinger, then see QB Milton carted off late",
+   "summary": "Eagles running back Saquon Barkley exited with another stinger in the first half, and quarterback Joe Milton III was carted off with an ankle injury in the fourth quarter of Saturday's 25-17 loss to the Seahawks.",
+   "published": "2026-12-20T12:35:08Z",
+   "published_at": "2026-12-20T12:35:08Z",
+   "first_seen_at": "2026-12-20T12:48:15+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Eagles lose RB Barkley to another stinger, then see QB Milton carted off late",
+     "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Raheim Sanders"
+   ],
+   "headline": "Browns-Giants fantasy and prop bets: Bet on Raheim Sanders",
+   "summary": "We have three bets you can make in the Browns-Giants game.",
+   "published": "2026-12-20T12:00:00Z",
+   "published_at": "2026-12-20T12:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Browns-Giants fantasy and prop bets: Bet on Raheim Sanders",
+     "url": "https://sports.yahoo.com/fantasy/articles/browns-giants-fantasy-prop-bets-120000657.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "Dak Prescott"
+   ],
+   "headline": "Cowboys news: Stephen Jones has no interest in trading Dak Prescott",
+   "summary": "Here's today's Cowboys news.",
+   "published": "2026-12-20T12:00:00Z",
+   "published_at": "2026-12-20T12:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Cowboys news: Stephen Jones has no interest in trading Dak Prescott",
+     "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-stephen-jones-no-120000717.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Joe Burrow"
+   ],
+   "headline": "The subtle difference in Joe Burrow that’s changed everything for Bengals",
+   "summary": "Joe Burrow; Joe Burrow's trainer, Dak Notestine.Joe Burrow changed the way he moved on the field, playing with more fluidity, which has led to the impressive season he’s put together...",
+   "published": "2026-12-20T12:00:00Z",
+   "published_at": "2026-12-20T12:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "The subtle difference in Joe Burrow that’s changed everything for Bengals",
+     "url": "https://sports.yahoo.com/nfl/articles/subtle-difference-joe-burrow-changed-120000431.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Jahmyr Gibbs"
+   ],
+   "headline": "Is Jahmyr Gibbs playing today? Latest updates on Lions RB's Week 15 status",
+   "summary": "The Lions are preparing for a pivotal Week 15 game against the Vikings. Will they have Jahmyr Gibbs at their disposal for it?",
+   "published": "2026-12-20T11:05:13Z",
+   "published_at": "2026-12-20T11:05:13Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Is Jahmyr Gibbs playing today? Latest updates on Lions RB's Week 15 status",
+     "url": "https://sports.yahoo.com/nfl/articles/jahmyr-gibbs-playing-today-latest-110513844.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "JAX",
+   "players": [
+    "Trevor Lawrence"
+   ],
+   "headline": "Who is Quinn Ewers? Jaguars QB starting Week 15 after Trevor Lawrence concussion",
+   "summary": "Quinn Ewers will be the Jacksonville Jaguars' Week 15 starting quarterback after Trevor Lawrence was ruled out due to a concussion. Get to know Ewers.",
+   "published": "2026-12-20T11:03:44Z",
+   "published_at": "2026-12-20T11:03:44Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Who is Quinn Ewers? Jaguars QB starting Week 15 after Trevor Lawrence concussion",
+     "url": "https://sports.yahoo.com/nfl/articles/quinn-ewers-jaguars-qb-starting-110344850.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "JAX",
+   "players": [
+    "Trevor Lawrence"
+   ],
+   "headline": "Why isn't Trevor Lawrence playing today? Injury update, return timeline for Jaguars QB",
+   "summary": "Trevor Lawrence will miss Sunday's Jaguars-Texans game with a concussion, leaving backup Quinn Ewers to start at quarterback for Jacksonville.",
+   "published": "2026-12-20T11:03:37Z",
+   "published_at": "2026-12-20T11:03:37Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Why isn't Trevor Lawrence playing today? Injury update, return timeline for Jaguars QB",
+     "url": "https://sports.yahoo.com/nfl/articles/why-isnt-trevor-lawrence-playing-110337381.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NE",
+   "players": [
+    "Tommy DeVito"
+   ],
+   "headline": "Sunday Patriots Notes: Tommy DeVito looking to fix deep ball struggles",
+   "summary": "Notes and thoughts on Tommy DeVito, recent roster moves, and more.",
+   "published": "2026-12-20T11:00:00Z",
+   "published_at": "2026-12-20T11:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Sunday Patriots Notes: Tommy DeVito looking to fix deep ball struggles",
+     "url": "https://sports.yahoo.com/nfl/articles/sunday-patriots-notes-tommy-devito-110000157.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Patrick Mahomes"
+   ],
+   "headline": "‘Better Luck Next Time,’ ‘Take Your Frustrations Out on the Pats’ — Chiefs Fans Take Notice of Patrick Mahomes’ Reaction to Texas Tech’s Double-OT Loss vs. Miami",
+   "summary": "",
+   "published": "2026-12-20T07:43:34Z",
+   "published_at": "2026-12-20T07:43:34Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Better Luck Next Time,’ ‘Take Your Frustrations Out on the Pats’ — Chiefs Fans Take Notice of Patrick Mahomes’ Reaction to Texas Tech’s Double-OT Loss vs. Miami",
+     "url": "https://www.profootballnetwork.com/cfb/chiefs-fans-react-patrick-mahomes-texas-tech-miami-loss"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "‘Unstoppable,’ ‘Are We Sure Josh Allen Shouldn’t Be MVP?’ — NFL World Raves About Bills Star’s 4-TD Performance in Comeback Win vs. Bears",
+   "summary": "",
+   "published": "2026-12-20T07:19:19Z",
+   "published_at": "2026-12-20T07:19:19Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Unstoppable,’ ‘Are We Sure Josh Allen Shouldn’t Be MVP?’ — NFL World Raves About Bills Star’s 4-TD Performance in Comeback Win vs. Bears",
+     "url": "https://www.profootballnetwork.com/nfl-world-reacts-josh-allen-comeback-win-bills-bears"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "PHI",
+   "players": [
+    "Makai Lemon",
+    "Eli Stowers"
+   ],
+   "headline": "Rookies Makai Lemon, Eli Stowers give Eagles a glimpse of the future",
+   "summary": "The Eagles' rookie duo of Makai Lemon and Eli Stowers continues to show promise as the team looks toward its offensive future.",
+   "published": "2026-12-20T07:00:00Z",
+   "published_at": "2026-12-20T07:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Rookies Makai Lemon, Eli Stowers give Eagles a glimpse of the future",
+     "url": "https://sports.yahoo.com/nfl/articles/rookies-makai-lemon-eli-stowers-070000222.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "Caleb Williams' career-best passing day not enough against Bills",
+   "summary": "Caleb Williams' 439 yards of total offense not enough to best Josh Allen and the Bills in a battle between two conference titans.",
+   "published": "2026-12-20T05:43:10Z",
+   "published_at": "2026-12-20T05:43:10Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Caleb Williams' career-best passing day not enough against Bills",
+     "url": "https://sports.yahoo.com/nfl/articles/caleb-williams-career-best-passing-054310429.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Jaxon Smith-Njigba Surpasses Doug Baldwin's Single-Season Touchdown Record",
+   "summary": "Receiver Jaxon Smith-Njigba broke Doug Baldwin’s single-season touchdown record and notched 100 receptions on the season on Saturday.",
+   "published": "2026-12-20T05:41:55Z",
+   "published_at": "2026-12-20T05:41:55Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Jaxon Smith-Njigba Surpasses Doug Baldwin's Single-Season Touchdown Record",
+     "url": "https://www.seahawks.com/news/jaxon-smith-njigba-surpasses-doug-baldwin-s-single-season-touchdown-record"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Cooper Kupp"
+   ],
+   "headline": "Cooper Kupp Shows 'He Can Still Ball' In Seahawks' Week 15 Win Over Eagles",
+   "summary": "With six catches and a touchdown, Cooper Kupp played a big role in Seattle’s offensive success during Saturday night’s win over the Eagles.",
+   "published": "2026-12-20T05:34:10Z",
+   "published_at": "2026-12-20T05:34:10Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Cooper Kupp Shows 'He Can Still Ball' In Seahawks' Week 15 Win Over Eagles",
+     "url": "https://www.seahawks.com/news/cooper-kupp-shows-he-can-still-ball-in-seahawks-week-15-win-over-eagles"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "James Cook"
+   ],
+   "headline": "Just two names left for James Cook III to catch",
+   "summary": "In just his fifth NFL season, James Cook III has climbed to third among the list of the Buffalo Bills’ all-time rushing yards leaders",
+   "published": "2026-12-20T05:28:16Z",
+   "published_at": "2026-12-20T05:28:16Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Just two names left for James Cook III to catch",
+     "url": "https://sports.yahoo.com/nfl/articles/just-two-names-left-james-052816291.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "Bills one win from top AFC seed after key win over Bears",
+   "summary": "Josh Allen threw four touchdown passes and the Bills rallied from a 14-point, first-half deficit to beat the Chicago Bears and clinch Buffalo its sixth AFC East title in seven years.",
+   "published": "2026-12-20T05:04:18Z",
+   "published_at": "2026-12-20T05:04:18Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Bills one win from top AFC seed after key win over Bears",
+     "url": "https://sports.yahoo.com/nfl/articles/bills-one-win-top-afc-050418259.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "49ers Playoff Picture: Niners get an early Christmas gift with the Bears loss",
+   "summary": "The Seattle Seahawks squeaked out a victory over the Philadelphia Eagles, while the Chicago Bears allowed the Buffalo Bills to go on a 24-0 run before Josh Allen and company held on for a win. Let’s look at the updated playoff picture now that the Saturday games are complete. NFC playoff standings 1. San Francisco […]",
+   "published": "2026-12-20T04:51:34Z",
+   "published_at": "2026-12-20T04:51:34Z",
+   "first_seen_at": "2026-12-20T12:48:21+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "49ers Playoff Picture: Niners get an early Christmas gift with the Bears loss",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-nfl-playoffs/167170/49ers-playoff-picture-niners-get-an-early-christmas-gift-with-the-bears-loss"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Sam Darnold"
+   ],
+   "headline": "Sam Darnold Played Another Strong, Turnover-Free Game On Saturday",
+   "summary": "Seahawks quarterback Sam Darnold had another “great game” on Saturday with no turnovers.",
+   "published": "2026-12-20T04:45:06Z",
+   "published_at": "2026-12-20T04:45:06Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Sam Darnold Played Another Strong, Turnover-Free Game On Saturday",
+     "url": "https://www.seahawks.com/news/sam-darnold-played-another-strong-turnover-free-game-on-saturday"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Caleb Williams",
+    "Josh Allen"
+   ],
+   "headline": "Bears vs. Bills prediction, odds, pick: Caleb Williams, Josh Allen duel in Saturday night showdown",
+   "summary": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
+   "published": "2026-12-20T01:32:12Z",
+   "published_at": "2026-12-20T01:32:12Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams, Josh Allen duel in Saturday night showdown",
+     "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "MIA",
+   "players": [
+    "Malik Willis"
+   ],
+   "headline": "Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft",
+   "summary": "Willis sat out the last five games due to a groin injury",
+   "published": "2026-12-20T01:16:31Z",
+   "published_at": "2026-12-20T01:16:31Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft",
+     "url": "https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Kyle Monangai",
+    "Josh Allen"
+   ],
+   "headline": "Bears vs. Bills live discussion: We’re all Josh Allen fans tonight",
+   "summary": "We have another AFC versus NFC matchup. We know which conference is superior. The Chicago Bears get D’Andre Swift back. They’ll need him after Kyle Monangai had 21 carries last week. Ben Johnson and company will look to play keepaway against a Buffalo Bills defense that is dead last in rushing success rate and 28th […]",
+   "published": "2026-12-20T01:10:00Z",
+   "published_at": "2026-12-20T01:10:00Z",
+   "first_seen_at": "2026-12-20T12:48:21+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "Bears vs. Bills live discussion: We’re all Josh Allen fans tonight",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-discussion/167516/bears-vs-bills-live-discussion-were-all-josh-allen-fans-tonight"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Cooper Kupp"
+   ],
+   "headline": "Seahawks-Eagles score: Seattle rallies for win over pesky Eagles team",
+   "summary": "Aaaaand exhale, if you’re the Seattle Seahawks (9-5). The reigning Super Bowl champions did not have it easy against the Philadelphia Eagles (4-10), who led for almost the entire game until the fourth quarter. Sam Darnold’s touchdown throw to Cooper Kupp with 10:07 to go gave Seattle the lead for good, turning a 17-9 deficit […]",
+   "published": "2026-12-20T01:02:27Z",
+   "published_at": "2026-12-20T01:02:27Z",
+   "first_seen_at": "2026-12-20T12:48:21+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Seahawks-Eagles score: Seattle rallies for win over pesky Eagles team",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-scores-results/182708/seahawks-vs-eagles-nfl-week-15-score-recap-highlights-playoff-picture"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Bijan Robinson"
+   ],
+   "headline": "The Falcoholic Reacts: A concerning uninspiring running game",
+   "summary": "To put your best player in a position where he isn’t close to being maximized should have everyone emotionally attached to the Falcons frustrated. Bijan Robinson has been neutralized for long stretches of the season. It’s the first time in his career that he isn’t changing games as frequently. That isn’t because of his ability […]",
+   "published": "2026-12-20T01:00:00Z",
+   "published_at": "2026-12-20T01:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "thefalcoholic.com",
+     "title": "The Falcoholic Reacts: A concerning uninspiring running game",
+     "url": "https://www.thefalcoholic.com/nfl-reacts-survey/99571/the-falcoholic-reacts-a-concerning-uninspiring-running-game"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Saquon Barkley",
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "NFL Week 15 Recap: Immediate fantasy football takeaways from Saturday’s games",
+   "summary": "Seahawks receiver Jaxon Smith-Njigba enjoying another strong outing and Eagles running back Saquon Barkley suffering a stinger were among fantasy football storylines to follow from Week 15's Saturday contests.",
+   "published": "2026-12-20T00:55:26Z",
+   "published_at": "2026-12-20T00:55:26Z",
+   "first_seen_at": "2026-12-20T12:48:16+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "NFL Week 15 Recap: Immediate fantasy football takeaways from Saturday’s games",
+     "url": "https://www.pff.com/news/nfl-week-15-recap-immediate-fantasy-football-takeaways-from-saturdays-games"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "PHI",
+   "players": [
+    "Saquon Barkley"
+   ],
+   "headline": "Saquon Barkley injury: Eagles running exits Seahawks game with stinger",
+   "summary": "Barkley has dealt with stingers throughout the 2026 season.",
+   "published": "2026-12-20T00:50:08Z",
+   "published_at": "2026-12-20T00:50:08Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Saquon Barkley injury: Eagles running exits Seahawks game with stinger",
+     "url": "https://www.cbssports.com/nfl/news/another-saquon-barkley-injury-eagles-running-exits-seahawks-game-stinger"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Zach Charbonnet"
+   ],
+   "headline": "Seahawks injury update: Zach Charbonnet out with a concussion vs. Eagles",
+   "summary": "While the Seattle Seahawks are working on closing out a comeback win over the Philadelphia Eagles, they received troubling news on starting running back Zach Charbonnet. Fresh off his best two weeks in the Seahawks backfield, Charbonnet was ruled out of the Seahawks’ game on Saturday with a concussion in the fourth quarter. Charbonnet was […]",
+   "published": "2026-12-20T00:45:25Z",
+   "published_at": "2026-12-20T00:45:25Z",
+   "first_seen_at": "2026-12-20T12:48:21+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Seahawks injury update: Zach Charbonnet out with a concussion vs. Eagles",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/182790/seahawks-injury-update-zach-charbonnet-out-concussion-vs-eagles"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Jaxon Smith-Njigba Breaks Seahawks' Single-Season Record For Receiving Touchdowns",
+   "summary": "Jaxon Smith-Njigba broke the franchise's single-season record for TD receptions with 15 after hauling in a 15-yard score late in the third quarter versus the Eagles on Saturday.",
+   "published": "2026-12-20T00:04:34Z",
+   "published_at": "2026-12-20T00:04:34Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Jaxon Smith-Njigba Breaks Seahawks' Single-Season Record For Receiving Touchdowns",
+     "url": "https://www.seahawks.com/news/jaxon-smith-njigba-breaks-seahawks-single-season-record-for-receiving-touchdowns"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Zach Charbonnet"
+   ],
+   "headline": "Seahawks at Eagles In-Game Injury Updates: Josh Jobe & Zach Charbonnet Out, Tyrice Knight Questionable",
+   "summary": "In-Game Injury News From The Week 15 Matchup Between Seattle and Philadelphia",
+   "published": "2026-12-19T23:28:11Z",
+   "published_at": "2026-12-19T23:28:11Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Seahawks at Eagles In-Game Injury Updates: Josh Jobe & Zach Charbonnet Out, Tyrice Knight Questionable",
+     "url": "https://www.seahawks.com/news/2026-week-15-seahawks-at-eagles-in-game-injury-updates"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TEN",
+   "players": [
+    "Tony Pollard"
+   ],
+   "headline": "Water treadmills, weights and workouts: Inside the routine of Titans' leading rusher Tony Pollard",
+   "summary": "The success of Tennessee's 29-year-old featured back is a testament to the sweat equity he puts in leading up to game days.",
+   "published": "2026-12-19T23:01:42Z",
+   "published_at": "2026-12-19T23:01:42Z",
+   "first_seen_at": "2026-12-20T12:48:15+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Water treadmills, weights and workouts: Inside the routine of Titans' leading rusher Tony Pollard",
+     "url": "https://www.espn.com/nfl/story/_/id/50799439/tennessee-titans-rb-tony-pollard-workout-routine"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Jayden Daniels"
+   ],
+   "headline": "NFL predictions: Washington Commanders vs Atlanta Falcons",
+   "summary": "The Washington Commanders host the Atlanta Falcons this week in a game between two teams that have played each other a lot recently. They’ve had a regular season game in each of the last five years, and Washington is 3-2 in those games, including an overtime victory during Jayden Daniels’ rookie season. The Commanders focused […]",
+   "published": "2026-12-19T23:00:00Z",
+   "published_at": "2026-12-19T23:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "hogshaven.com",
+     "title": "NFL predictions: Washington Commanders vs Atlanta Falcons",
+     "url": "https://www.hogshaven.com/washington-commanders-odds/462890/commanders-vs-falcons-predictions-week-15-picks"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYJ",
+   "players": [
+    "Garrett Wilson"
+   ],
+   "headline": "Jets-Cardinals Game Preview | Goal Remains to Finish Strong",
+   "summary": "Garrett Wilson: ‘You Just Keep Moving Forward’",
+   "published": "2026-12-19T22:00:00Z",
+   "published_at": "2026-12-19T22:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NYJ official",
+     "title": "Jets-Cardinals Game Preview | Goal Remains to Finish Strong",
+     "url": "https://www.newyorkjets.com/news/jets-cardinals-game-preview-geno-smith-kedon-slovis-week-15-12-20-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYJ",
+   "players": [
+    "Geno Smith"
+   ],
+   "headline": "Geno Smith Set to Lead Jets, Young & Old, to Arizona on Quest to Solve Some Riddles",
+   "summary": "QB Says of Offensive Focus Inside Opponents' 20: 'We Want to Be Better in That Area'",
+   "published": "2026-12-19T21:51:00Z",
+   "published_at": "2026-12-19T21:51:00Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NYJ official",
+     "title": "Geno Smith Set to Lead Jets, Young & Old, to Arizona on Quest to Solve Some Riddles",
+     "url": "https://www.newyorkjets.com/news/geno-smith-set-to-lead-jets-young-core-vs-cardinals-looking-for-red-zone-answers-12-17-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Brian Robinson"
+   ],
+   "headline": "Falcons elevate QB Daniel Jones from practice squad for Week 15; Brian Robinson activated",
+   "summary": "The Falcons announced on Saturday that quarterback Daniel Jones has been elevated from the practice squad to serve as Andy Dalton’s backup against the Washington Commanders in Week 15. In addition, running back Brian Robinson has been activated from injured reserve. The Falcons signed Jones to the team’s practice squad after he was waived by […]",
+   "published": "2026-12-19T21:36:01Z",
+   "published_at": "2026-12-19T21:36:01Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "thefalcoholic.com",
+     "title": "Falcons elevate QB Daniel Jones from practice squad for Week 15; Brian Robinson activated",
+     "url": "https://www.thefalcoholic.com/atlanta-falcons-game-information/99601/daniel-jones-elevation-practice-squad-week-15-brian-robinson-activated-ir"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "HOU",
+   "players": [
+    "C.J. Stroud"
+   ],
+   "headline": "Commanders EDGE K’Lavon Chaisson fined for hit on Texans QB C.J. Stroud",
+   "summary": "The NFL announced on Saturday afternoon that Commanders edge rusher K’Lavon Chaisson was fined $17,911 for a hit on Houston quarterback C.J. Stroud during a Week 14 overtime victory over the Texans. Chaisson was flagged for roughing the passer during the game for landing with his his full body weight on the sack. Here’s the […]",
+   "published": "2026-12-19T21:31:22Z",
+   "published_at": "2026-12-19T21:31:22Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "hogshaven.com",
+     "title": "Commanders EDGE K’Lavon Chaisson fined for hit on Texans QB C.J. Stroud",
+     "url": "https://www.hogshaven.com/washington-commanders-news/463327/commanders-edge-klavon-chaisson-fined-nfl-texans-cj-stroud-week-14"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Jahmyr Gibbs"
+   ],
+   "headline": "Detroit Lions elevate 2 from practice squad, make OL swap",
+   "summary": "The Detroit Lions made a few expected moves ahead of their Sunday night matchup with the Minnesota Vikings. Detroit elevated running back Jabari Small from the practice squad. With Isiah Pacheco (ankle) and Sione Vaki (concussion) already ruled out, Small is expected to be the third-string running back behind Jahmyr Gibbs and Jacob Saylors. And […]",
+   "published": "2026-12-19T21:23:08Z",
+   "published_at": "2026-12-19T21:23:08Z",
+   "first_seen_at": "2026-12-20T12:48:21+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "prideofdetroit.com",
+     "title": "Detroit Lions elevate 2 from practice squad, make OL swap",
+     "url": "https://www.prideofdetroit.com/detroit-lions-news/185857/detroit-lions-elevate-2-from-practice-squad-make-ol-swap"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ARI",
+   "players": [
+    "Jeremiyah Love"
+   ],
+   "headline": "Jeremiyah Love Remains On IR For Cardinals Ahead Of Jets Game",
+   "summary": "Dorsett, Bowman elevated from practice squad",
+   "published": "2026-12-19T21:01:18Z",
+   "published_at": "2026-12-19T21:01:18Z",
+   "first_seen_at": "2026-12-20T12:48:18+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ARI official",
+     "title": "Jeremiyah Love Remains On IR For Cardinals Ahead Of Jets Game",
+     "url": "https://www.azcardinals.com/news/jeremiyah-love-remains-on-ir-for-cardinals-ahead-of-jets-game"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CHI",
+   "players": [
+    "Hayden Large"
+   ],
+   "headline": "Chicago Bears announce roster moves",
+   "summary": "The Chicago Bears on Saturday activated tight end Hayden Large from Reserve/Injured; Designated for Return, signed defensive back Marlen Sewell to the active roster and placed offensive lineman Ozzy Trapilo on Reserve/Injured.",
+   "published": "2026-12-19T21:00:00Z",
+   "published_at": "2026-12-19T21:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CHI official",
+     "title": "Chicago Bears announce roster moves",
+     "url": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-12-19-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Jayden Daniels"
+   ],
+   "headline": "Falcons vs. Commanders preview: Dan Quinn, Jayden Daniels, and a decimated WR corps",
+   "summary": "The Falcons will meet up with an old friend on Sunday when they take on the Washington Commanders and former Atlanta head coach Dan Quinn in Landover, Md. in Week 15. Atlanta’s desperate for a win to snap a six-game skid, and the Commanders are trying to stay in contention for the top spot in […]",
+   "published": "2026-12-19T21:00:00Z",
+   "published_at": "2026-12-19T21:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "thefalcoholic.com",
+     "title": "Falcons vs. Commanders preview: Dan Quinn, Jayden Daniels, and a decimated WR corps",
+     "url": "https://www.thefalcoholic.com/atlanta-falcons-game-information/99588/falcons-vs-commanders-preview-dan-quinn-jayden-daniels-wr-injuries"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Brian Robinson"
+   ],
+   "headline": "Falcons activate RB Brian Robinson Jr. off injured reserve, elevate QB Daniel Jones from practice squad",
+   "summary": "This second time Atlanta has elevated Jones for a game this season.",
+   "published": "2026-12-19T20:59:17Z",
+   "published_at": "2026-12-19T20:59:17Z",
+   "first_seen_at": "2026-12-20T12:48:18+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ATL official",
+     "title": "Falcons activate RB Brian Robinson Jr. off injured reserve, elevate QB Daniel Jones from practice squad",
+     "url": "https://www.atlantafalcons.com/news/falcons-activate-brian-robinson-injured-reserve-daniel-jones"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Zach Charbonnet"
+   ],
+   "headline": "Zach Charbonnet & Jarran Reed Active For Seahawks' Week 15 Game at Philadelphia",
+   "summary": "A look at the inactive lists for the Seahawks’ Week 15 game at Philadelphia.",
+   "published": "2026-12-19T20:31:37Z",
+   "published_at": "2026-12-19T20:31:37Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Zach Charbonnet & Jarran Reed Active For Seahawks' Week 15 Game at Philadelphia",
+     "url": "https://www.seahawks.com/news/zach-charbonnet-jarran-reed-active-for-seahawks-week-15-game-at-philadelphia"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Mike Evans"
+   ],
+   "headline": "Rapoport: Mike Evans ‘intent on playing’ vs. Chiefs in Week 16",
+   "summary": "The San Francisco 49ers got some good news on Mike Evans’s injury this week after the wideout left Thursday’s win over the Los Angeles Chargers early with Achilles tendinitis. This time, however, the injury occurred to his left Achilles, rather than the right Achilles that has bothered him for half of the season. On Friday, […]",
+   "published": "2026-12-19T20:13:22Z",
+   "published_at": "2026-12-19T20:13:22Z",
+   "first_seen_at": "2026-12-20T12:48:21+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "Rapoport: Mike Evans ‘intent on playing’ vs. Chiefs in Week 16",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-news/167506/san-francisco-49ers-news-ian-rapoport-good-news-mike-evans-injury-compared-christian-mccaffrey-achilles-tendinitis"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NE",
+   "players": [
+    "Tommy DeVito",
+    "TreVeyon Henderson"
+   ],
+   "headline": "Injury Report Analysis: Patriots QB Tommy DeVito, RB TreVeyon Henderson among three questionable for Week 15 vs. Chiefs",
+   "summary": "DeVito (chest) and Henderson (illness) are officially questionable for Monday Night Football in Kansas City.",
+   "published": "2026-12-19T20:10:04Z",
+   "published_at": "2026-12-19T20:10:04Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NE official",
+     "title": "Injury Report Analysis: Patriots QB Tommy DeVito, RB TreVeyon Henderson among three questionable for Week 15 vs. Chiefs",
+     "url": "https://www.patriots.com/news/injury-report-analysis-patriots-qb-tommy-devito-rb-treveyon-henderson-among-three-questionable-for-week-15-vs-chiefs"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TB",
+   "players": [
+    "Bucky Irving"
+   ],
+   "headline": "Agent's Take: The economic fallout of a potential Bucky Irving retirement",
+   "summary": "The fallout and potential retirement from the Bucky Irving situation could have financial implications for the Buccaneers going forward.",
+   "published": "2026-12-19T19:05:25Z",
+   "published_at": "2026-12-19T19:05:25Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Agent's Take: The economic fallout of a potential Bucky Irving retirement",
+     "url": "https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Denzel Boston"
+   ],
+   "headline": "Browns elevate LB Krys Barnes and RB Hassan Haskins",
+   "summary": "WR Denzel Boston has cleared concussion protocol and will remain questionable",
+   "published": "2026-12-19T19:01:04Z",
+   "published_at": "2026-12-19T19:01:04Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CLE official",
+     "title": "Browns elevate LB Krys Barnes and RB Hassan Haskins",
+     "url": "https://www.clevelandbrowns.com/news/browns-elevate-lb-krys-barnes-and-rb-hassan-haskins-week-15"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Jahmyr Gibbs"
+   ],
+   "headline": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
+   "summary": "Injuries on the Lions' offensive line tilt the AFC North showdown in the Vikings' favor, but Jahmyr Gibbs will be back in action",
+   "published": "2026-12-19T18:45:35Z",
+   "published_at": "2026-12-19T18:45:35Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
+     "url": "https://www.cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "MIA",
+   "players": [
+    "Malik Willis"
+   ],
+   "headline": "Dolphins make roster moves",
+   "summary": "The Miami Dolphins announced today that they have activated quarterback Malik Willis off the injured reserve list and signed running back Carlos Washington Jr. to the active roster off the practice squad. The team also elevated safety Major Burns and defensive lineman Junior Tafuna to the active roster for Sunday’s game.",
+   "published": "2026-12-19T18:14:06Z",
+   "published_at": "2026-12-19T18:14:06Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "MIA official",
+     "title": "Dolphins make roster moves",
+     "url": "https://www.miamidolphins.com/news/dolphins-make-roster-moves-x3664"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford"
+   ],
+   "headline": "Matthew Stafford must play mistake-free football versus Cowboys",
+   "summary": "Matthew Stafford has struggled with turnovers and bad sacks in recent weeks. With the Los Angeles Rams’ playoff hopes on life support, at a minimum, he must take care of the football. LA’s offensive philosophy clearly took a turn in Week 10 against the Arizona Cardinals. Stafford averaged just over 40 passes per game in […]",
+   "published": "2026-12-19T16:32:27Z",
+   "published_at": "2026-12-19T16:32:27Z",
+   "first_seen_at": "2026-12-20T12:48:21+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Matthew Stafford must play mistake-free football versus Cowboys",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-analysis/157757/matthew-stafford-rams-cowboys-playoff-implications"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "GB",
+   "players": [
+    "Christian Watson"
+   ],
+   "headline": "WRs Christian Watson, Matthew Golden on pace to make Packers history",
+   "summary": "Plus a note on former Green Bay assistants coaching against Packers",
+   "published": "2026-12-19T15:00:00Z",
+   "published_at": "2026-12-19T15:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "GB official",
+     "title": "WRs Christian Watson, Matthew Golden on pace to make Packers history",
+     "url": "https://www.packers.com/news/wrs-christian-watson-matthew-golden-on-pace-to-make-packers-history-dec-19-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Jayden Daniels"
+   ],
+   "headline": "How David Blough could jump-start Jayden Daniels, Commanders passing game",
+   "summary": "There is a persistent problem with Washington’s offense this season that GM Adam Peters has called the “elephant in the room.” Slow Commanders starts and scoring woes have been well documented and often discussed over the last few weeks, but Washington’s offense still currently ranks 26th in first-half scoring while ranked ninth in second-half scoring. […]",
+   "published": "2026-12-19T14:00:00Z",
+   "published_at": "2026-12-19T14:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "hogshaven.com",
+     "title": "How David Blough could jump-start Jayden Daniels, Commanders passing game",
+     "url": "https://www.hogshaven.com/washington-commanders-analysis/463007/commanders-david-blough-jayden-daniels-passing-game-stats-analytics-falcons"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Ja'Marr Chase",
+    "Tee Higgins"
+   ],
+   "headline": "The scout team's \"Men of many numbers\" help Panthers prepare for stars",
+   "summary": "Practice squad receivers have to get reps where they can. This week, Ja'seem Reed is Ja'Marr Chase, and Casey Washington is Tee Higgins. But those assignments change weekly, with the goal of preparing the defense for high-octane stars like the Bengals are bringing this week.",
+   "published": "2026-12-19T13:43:18Z",
+   "published_at": "2026-12-19T13:43:18Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "The scout team's \"Men of many numbers\" help Panthers prepare for stars",
+     "url": "https://www.panthers.com/news/the-scout-team-s-men-of-many-numbers-help-panthers-prepare-for-stars-ja-marr-chase-tee-higgins-bengals-week-15"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Michael Penix Jr."
+   ],
+   "headline": "Washington Commanders vs Atlanta Falcons Week 15: Five Questions with The Falcoholic",
+   "summary": "It’s week 15 of the NFL season and the 6-6-1 Washington Commanders will be facing a 3-10 Atlanta Falcons team at home at Northwest Stadium in Landover, MD on Sunday at 1 p.m. ET. The Falcons went on quite a tear earlier in the season once QB Michael Penix Jr came back from injury, beating […]",
+   "published": "2026-12-19T13:00:00Z",
+   "published_at": "2026-12-19T13:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "hogshaven.com",
+     "title": "Washington Commanders vs Atlanta Falcons Week 15: Five Questions with The Falcoholic",
+     "url": "https://www.hogshaven.com/washington-commanders-analysis/462924/washington-commanders-vs-atlanta-falcons-week-15-five-questions-with-falcoholic"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "PHI",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Game Preview vs. Seahawks: Six storylines to follow",
+   "summary": "Jaxon Smith-Njigba will be a dangerous opponent against a banged-up Eagles defense.",
+   "published": "2026-12-19T12:00:00Z",
+   "published_at": "2026-12-19T12:00:00Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PHI official",
+     "title": "Game Preview vs. Seahawks: Six storylines to follow",
+     "url": "https://www.philadelphiaeagles.com/news/game-preview-vs-seahawks-six-storylines-to-follow-eagles-nfl-week-15-2026-jaxon-smith-njigba-jsn-devonta-smith-joe-milton-sam-darnold"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Bryce Young",
+    "Joe Burrow"
+   ],
+   "headline": "Bengals News: Two No. 1 QBs set to Duel on Sunday",
+   "summary": "Through various means, and a number of seasons, both the Cincinnati Bengals and the Carolina Panthers have recently relied upon a rebuild with a No. 1 overall pick on a franchise quarterback. Both Joe Burrow and Bryce Young had their share of ups and downs early in their career, but both are playing fine football […]",
+   "published": "2026-12-19T11:36:00Z",
+   "published_at": "2026-12-19T11:36:00Z",
+   "first_seen_at": "2026-12-20T12:48:21+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cincyjungle.com",
+     "title": "Bengals News: Two No. 1 QBs set to Duel on Sunday",
+     "url": "https://www.cincyjungle.com/cincinnati-bengals-news/208930/bengals-news-two-no-1-qbs-set-to-duel-on-sunday"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Jahmyr Gibbs",
+    "Trevor Lawrence"
+   ],
+   "headline": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
+   "summary": "The Jacksonville Jaguars will be without quarterback Trevor Lawrence (concussion)",
+   "published": "2026-12-19T05:29:27Z",
+   "published_at": "2026-12-19T05:29:27Z",
+   "first_seen_at": "2026-12-20T12:48:20+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LV",
+   "players": [
+    "Fernando Mendoza"
+   ],
+   "headline": "Key Matchups: Raiders look to protect Fernando Mendoza, stuff the run in Broncos rematch",
+   "summary": "Here’s one matchup on each side of the ball to follow heading into Week 15 contest against Denver Broncos.",
+   "published": "2026-12-19T01:45:00Z",
+   "published_at": "2026-12-19T01:45:00Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "LV official",
+     "title": "Key Matchups: Raiders look to protect Fernando Mendoza, stuff the run in Broncos rematch",
+     "url": "https://www.raiders.com/news/key-matchups-raiders-look-to-protect-fernando-mendoza-stuff-the-run-in-broncos-rematch"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "George Kittle",
+    "Brock Purdy"
+   ],
+   "headline": "What the 49ers and Chargers Had to Say After Week 15",
+   "summary": "See what Kyle Shanahan, Brock Purdy, Fred Warner, George Kittle, and Trent Williams had to say following the Week 15 matchup.",
+   "published": "2026-12-18T23:41:38Z",
+   "published_at": "2026-12-18T23:41:38Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SF official",
+     "title": "What the 49ers and Chargers Had to Say After Week 15",
+     "url": "https://www.49ers.com/news/what-the-49ers-and-chargers-had-to-say-after-week-15"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ARI",
+   "players": [
+    "Harrison Wallace III"
+   ],
+   "headline": "NFL Week 15: Same-game parlays",
+   "summary": "Cardinals receiver Harrison Wallace III continuing his good streak against the Jets' pass defense is one of PFF's featured same-game parlays for Week 15.",
+   "published": "2026-12-18T22:19:44Z",
+   "published_at": "2026-12-18T22:19:44Z",
+   "first_seen_at": "2026-12-20T12:48:16+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "NFL Week 15: Same-game parlays",
+     "url": "https://www.pff.com/news/nfl-week-15-same-game-parlays"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "GB",
+   "players": [
+    "Josh Jacobs"
+   ],
+   "headline": "Packers list three questionable, rule out four vs. Dolphins | Week 15 Injury Report",
+   "summary": "WR Skyy Moore is questionable, RB Josh Jacobs will play Sunday",
+   "published": "2026-12-18T21:10:05Z",
+   "published_at": "2026-12-18T21:10:05Z",
+   "first_seen_at": "2026-12-20T12:48:19+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "GB official",
+     "title": "Packers list three questionable, rule out four vs. Dolphins | Week 15 Injury Report",
+     "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report"
+    }
+   ]
+  }
+ ],
+ "method": "DETERMINISTIC_FEEDS",
+ "model": "deterministic feed ingest (no model)",
+ "beats": [
+  "Feeds"
+ ],
+ "sources_unique": 49,
+ "outlets_unique": 25,
+ "feeds_generated_at": "2026-12-20T12:48:15+00:00"
+}
