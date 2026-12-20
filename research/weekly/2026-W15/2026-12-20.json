@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:14:18Z",
+  "generated_at": "2026-12-20T14:39:42Z",
   "season": 2026,
   "week": 15,
   "schedule": {
@@ -17,10 +17,10 @@
     ]
   },
   "clocks": {
-    "research_as_of": "2026-12-20T08:14:18Z",
+    "research_as_of": "2026-12-20T14:39:42Z",
     "injuries_as_of": "week 15",
     "roster_as_of": "2026-12-20T07:03:05Z",
-    "schedule_as_of": "2026-12-20T08:05:19Z"
+    "schedule_as_of": "2026-12-20T14:35:19Z"
   },
   "injury_report": {
     "status": "PUBLISHED",
@@ -17469,9 +17469,9 @@
     {
       "source": "snap_counts_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-18T12:01:03Z",
+      "retrieved_at": "2026-12-20T12:02:27Z",
       "status": "OK",
-      "rows": 19509
+      "rows": 19697
     },
     {
       "source": "press_feeds",
