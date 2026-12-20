@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T01:00:24Z",
+  "generated_at": "2026-12-20T08:14:18Z",
   "season": 2026,
   "week": 15,
   "schedule": {
     "games": 16,
     "from": "2026-12-17",
     "to": "2026-12-21",
-    "played": 1,
+    "played": 3,
     "kickoffs": [
       "13:00",
       "16:05",
@@ -17,10 +17,10 @@
     ]
   },
   "clocks": {
-    "research_as_of": "2026-12-20T01:00:24Z",
+    "research_as_of": "2026-12-20T08:14:18Z",
     "injuries_as_of": "week 15",
-    "roster_as_of": "2026-12-19T17:04:04Z",
-    "schedule_as_of": "2026-12-20T00:45:17Z"
+    "roster_as_of": "2026-12-20T07:03:05Z",
+    "schedule_as_of": "2026-12-20T08:05:19Z"
   },
   "injury_report": {
     "status": "PUBLISHED",
@@ -1363,8 +1363,8 @@
         "gsis_id": "00-0038107",
         "full_name": "Micheal Clemons",
         "position": "DE",
-        "report_status": "Questionable",
-        "report_primary_injury": "Toe",
+        "report_status": null,
+        "report_primary_injury": null,
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -1390,8 +1390,8 @@
         "gsis_id": "00-0040139",
         "full_name": "Justin Walley",
         "position": "CB",
-        "report_status": "Questionable",
-        "report_primary_injury": "Hip",
+        "report_status": null,
+        "report_primary_injury": null,
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -1498,8 +1498,8 @@
         "gsis_id": "00-0036374",
         "full_name": "L'Jarius Sneed",
         "position": "CB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Knee",
         "practice_status": "Full Participation in Practice"
       },
       {
@@ -1507,8 +1507,8 @@
         "gsis_id": "00-0036557",
         "full_name": "Jaylon Moore",
         "position": "T",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Ankle",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1561,8 +1561,8 @@
         "gsis_id": "00-0040072",
         "full_name": "Jeffrey Bassa",
         "position": "LB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Ankle",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1570,8 +1570,8 @@
         "gsis_id": "00-0040748",
         "full_name": "Omarr Norman-Lott",
         "position": "DT",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Knee",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -1581,6 +1581,15 @@
         "position": "RB",
         "report_status": null,
         "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "KC",
+        "gsis_id": "00-0041358",
+        "full_name": "Bryson Eason",
+        "position": "DT",
+        "report_status": "Questionable",
+        "report_primary_injury": "Illness",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2040,7 +2049,7 @@
         "position": "T",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NE",
@@ -2049,7 +2058,7 @@
         "position": "G",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NE",
@@ -2058,7 +2067,7 @@
         "position": "FB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NE",
@@ -2067,15 +2076,15 @@
         "position": "RB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NE",
         "gsis_id": "00-0038476",
         "full_name": "Tommy DeVito",
         "position": "QB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Chest",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -2083,8 +2092,8 @@
         "gsis_id": "00-0038621",
         "full_name": "DeMario Douglas",
         "position": "WR",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Questionable",
+        "report_primary_injury": "Ankle",
         "practice_status": "Limited Participation in Practice"
       },
       {
@@ -2112,15 +2121,15 @@
         "position": "LB",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NE",
         "gsis_id": "00-0039851",
         "full_name": "Drake Maye",
         "position": "QB",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Fibula",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -2130,24 +2139,24 @@
         "position": "T",
         "report_status": null,
         "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NE",
         "gsis_id": "00-0040734",
         "full_name": "TreVeyon Henderson",
         "position": "RB",
-        "report_status": null,
-        "report_primary_injury": null,
-        "practice_status": "Limited Participation in Practice"
+        "report_status": "Questionable",
+        "report_primary_injury": "Illness",
+        "practice_status": "Full Participation in Practice"
       },
       {
         "team": "NE",
         "gsis_id": "00-0041541",
         "full_name": "Caleb Lomu",
         "position": "T",
-        "report_status": null,
-        "report_primary_injury": null,
+        "report_status": "Out",
+        "report_primary_injury": "Knee",
         "practice_status": "Did Not Participate In Practice"
       },
       {
@@ -3241,11 +3250,11 @@
     ],
     "teams_expected": 32,
     "teams_pending": [],
-    "with_designation": 139
+    "with_designation": 147
   },
   "jobs": {
     "status": "PUBLISHED",
-    "effective_at": "2026-12-19T17:01:18Z",
+    "effective_at": "2026-12-20T07:01:19Z",
     "teams": 32,
     "kickers": {
       "ARI": {
@@ -3263,10 +3272,8 @@
       "BAL": {
         "player_id": "00-0040074",
         "player_name": "Tyler Loop",
-        "contested": true,
-        "competition": [
-          "Riley Patterson"
-        ]
+        "contested": false,
+        "competition": []
       },
       "BUF": {
         "player_id": "00-0036162",
@@ -3416,8 +3423,10 @@
       "PIT": {
         "player_id": "00-0031136",
         "player_name": "Chris Boswell",
-        "contested": false,
-        "competition": []
+        "contested": true,
+        "competition": [
+          "Michael Badgley"
+        ]
       },
       "SEA": {
         "player_id": "00-0031492",
@@ -17446,16 +17455,16 @@
     {
       "source": "injuries_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-19T17:01:20Z",
+      "retrieved_at": "2026-12-20T07:01:16Z",
       "status": "OK",
-      "rows": 4864
+      "rows": 4865
     },
     {
       "source": "depth_charts_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-19T17:01:28Z",
+      "retrieved_at": "2026-12-20T07:01:31Z",
       "status": "OK",
-      "rows": 927922
+      "rows": 930399
     },
     {
       "source": "snap_counts_2026.parquet",
@@ -17479,9 +17488,70 @@
   ],
   "diff": {
     "against": "2026-12-19.json",
-    "new": [],
-    "changed": [],
+    "new": [
+      {
+        "key": "KC:Bryson Eason",
+        "now": "Questionable"
+      }
+    ],
+    "changed": [
+      {
+        "key": "IND:Micheal Clemons",
+        "was": "Questionable",
+        "now": "None"
+      },
+      {
+        "key": "IND:Justin Walley",
+        "was": "Questionable",
+        "now": "None"
+      },
+      {
+        "key": "KC:L'Jarius Sneed",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "KC:Jaylon Moore",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "KC:Jeffrey Bassa",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "KC:Omarr Norman-Lott",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "NE:Tommy DeVito",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "NE:DeMario Douglas",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "NE:Drake Maye",
+        "was": "None",
+        "now": "Out"
+      },
+      {
+        "key": "NE:TreVeyon Henderson",
+        "was": "None",
+        "now": "Questionable"
+      },
+      {
+        "key": "NE:Caleb Lomu",
+        "was": "None",
+        "now": "Out"
+      }
+    ],
     "removed": [],
-    "unchanged": 385
+    "unchanged": 374
   }
 }
