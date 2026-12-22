@@ -1,0 +1,1342 @@
+{
+ "date": "2026-12-22",
+ "schema_version": 2,
+ "items": [
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Davante Adams"
+   ],
+   "headline": "Is Davante Adams really going to play on Friday?",
+   "summary": "The Los Angeles Rams started the process of bringing back Davante Adams on Monday by opening his 21-day practice window, and Sean McVay told the media that the team would rather have him back in any capacity against the Seattle Seahawks on Friday than no capacity. However, is it realistic to expect much out of […]",
+   "published": "2026-12-22T14:25:00Z",
+   "published_at": "2026-12-22T14:25:00Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Is Davante Adams really going to play on Friday?",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-injuries/158041/davante-adams-injury-status-rams-seahawks"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NO",
+   "players": [
+    "Spencer Rattler"
+   ],
+   "headline": "Five things to know about the New Orleans Saints for Tuesday, December 22",
+   "summary": "Hear from Coach Moore, Spencer Rattler ahead of Week 16",
+   "published": "2026-12-22T14:15:49Z",
+   "published_at": "2026-12-22T14:15:49Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NO official",
+     "title": "Five things to know about the New Orleans Saints for Tuesday, December 22",
+     "url": "https://www.neworleanssaints.com/news/five-things-to-know-new-orleans-saints-tuesday-december-22"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NO",
+   "players": [
+    "Spencer Rattler"
+   ],
+   "headline": "Morning Break: Spencer Rattler, Chase Young stand out in Sunday's win",
+   "summary": "A collection of headlines and news about the Saints and the NFL for Tuesday, December 22",
+   "published": "2026-12-22T14:00:49Z",
+   "published_at": "2026-12-22T14:00:49Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NO official",
+     "title": "Morning Break: Spencer Rattler, Chase Young stand out in Sunday's win",
+     "url": "https://www.neworleanssaints.com/news/morning-break-spencer-rattler-chase-young-standouts-saints-win-buccaneers-week-15-new-orleans-news-headlines-12-22-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NO",
+   "players": [
+    "Spencer Rattler"
+   ],
+   "headline": "Could the Saints have a QB controversy on their hands this offseason?",
+   "summary": "Spencer Rattler is making the most of his opportunities, but could this complicate New Orleans' quarterback plans?",
+   "published": "2026-12-22T14:00:00Z",
+   "published_at": "2026-12-22T14:00:00Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Could the Saints have a QB controversy on their hands this offseason?",
+     "url": "https://sports.yahoo.com/nfl/articles/could-saints-qb-controversy-hands-140000143.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Travis Kelce",
+    "Patrick Mahomes"
+   ],
+   "headline": "Patrick Mahomes’ brutal mistake burns Chiefs in final minutes of crushing loss",
+   "summary": "Too much Travis Kelce can be a bad thing sometimes.",
+   "published": "2026-12-22T13:46:47Z",
+   "published_at": "2026-12-22T13:46:47Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Patrick Mahomes’ brutal mistake burns Chiefs in final minutes of crushing loss",
+     "url": "https://sports.yahoo.com/nfl/articles/patrick-mahomes-brutal-mistake-burns-134647074.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NE",
+   "players": [
+    "Tommy DeVito"
+   ],
+   "headline": "DeVito, Patriots shock Chiefs with late TD, improve playoff chances",
+   "summary": "The Chiefs have lost 3 of their past 4 as Tommy DeVito rallied New England.",
+   "published": "2026-12-22T13:45:59Z",
+   "published_at": "2026-12-22T13:45:59Z",
+   "first_seen_at": "2026-12-22T14:32:07+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "DeVito, Patriots shock Chiefs with late TD, improve playoff chances",
+     "url": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYJ",
+   "players": [
+    "Kenyon Sadiq"
+   ],
+   "headline": "Jets Players Give Back with Holiday Shopping Spree and Festive Events",
+   "summary": "TE Kenyon Sadiq: 'It's Super Important for Us with Platforms to Give Back'",
+   "published": "2026-12-22T13:10:00Z",
+   "published_at": "2026-12-22T13:10:00Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NYJ official",
+     "title": "Jets Players Give Back with Holiday Shopping Spree and Festive Events",
+     "url": "https://www.newyorkjets.com/news/jets-players-host-holiday-shopping-spree-for-students-in-the-brooklyn-community-12-22-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Christian McCaffrey",
+    "Kaelon Black"
+   ],
+   "headline": "Has Kaelon Black finally given the 49ers a viable backup to Christian McCaffrey?",
+   "summary": "For years, the 49ers struggled to keep the run game going when Christian McCaffrey was on the sideline. But they might have found an answer in Kaelon Black.",
+   "published": "2026-12-22T13:03:33Z",
+   "published_at": "2026-12-22T13:03:33Z",
+   "first_seen_at": "2026-12-22T14:32:07+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Has Kaelon Black finally given the 49ers a viable backup to Christian McCaffrey?",
+     "url": "https://www.espn.com/nfl/story/_/id/50849159/san-francisco-49ers-christian-mccaffrey-kaelon-black-rotation"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Travis Kelce",
+    "Patrick Mahomes"
+   ],
+   "headline": "Patrick Mahomes: I've got to find a way to make a play on fourth down",
+   "summary": "The Chiefs had a chance to ice Monday night's game against the Patriots by converting a fourth-and-1 on the Patriots' 41-yard-line with 1:34 left to play, but quarterback Patrick Mahomes's pass to tight end Travis Kelce fell incomplete to give New England the opportunity to win the game.",
+   "published": "2026-12-22T12:51:06Z",
+   "published_at": "2026-12-22T12:51:06Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Patrick Mahomes: I've got to find a way to make a play on fourth down",
+     "url": "https://sports.yahoo.com/nfl/articles/patrick-mahomes-ive-got-way-125106213.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NE",
+   "players": [
+    "Tommy DeVito"
+   ],
+   "headline": "Tommy DeVito embodies Patriots’ street fight mentality in win over Chiefs",
+   "summary": "DeVito led a game-winning drive in Kansas City on Monday night.",
+   "published": "2026-12-22T12:35:12Z",
+   "published_at": "2026-12-22T12:35:12Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Tommy DeVito embodies Patriots’ street fight mentality in win over Chiefs",
+     "url": "https://sports.yahoo.com/nfl/articles/tommy-devito-embodies-patriots-street-123512760.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Ja'Marr Chase"
+   ],
+   "headline": "Week 16 fantasy football wide receiver rankings: Top WR streamers, starts",
+   "summary": "Reliable Ja'Marr Chase of the Bengals turned 16 targets into a top-3 fantasy performance in Week 15 as many of the other top wideouts flamed out.",
+   "published": "2026-12-22T12:02:30Z",
+   "published_at": "2026-12-22T12:02:30Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Week 16 fantasy football wide receiver rankings: Top WR streamers, starts",
+     "url": "https://sports.yahoo.com/fantasy/articles/week-16-fantasy-football-wide-120230181.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Bryce Young"
+   ],
+   "headline": "Bengals Tuesday Trenches: What the !#@& was that?!?",
+   "summary": "Before I say anything, I want to give credit where credit is due. The Panthers are a good football team. I don’t think they’re Super Bowl contenders, but they’ll make someone pay in the wild-card round for overlooking them. I’m happy to see Bryce Young having the kind of year he’s having, and my fantasy […]",
+   "published": "2026-12-22T12:00:00Z",
+   "published_at": "2026-12-22T12:00:00Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cincyjungle.com",
+     "title": "Bengals Tuesday Trenches: What the !#@& was that?!?",
+     "url": "https://www.cincyjungle.com/cincinnati-bengals-discussion/209276/bengals-tuesday-trenches-what-the-was-that-carolina-panthers"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Jaxson Dart"
+   ],
+   "headline": "‘I Don’t Think J.J. McCarthy Will Be the Starter,’ ‘They Have More Juice With Jaxson Dart’ — Rob Gronkowski Makes Opinion Clear on Giants’ QB Future",
+   "summary": "",
+   "published": "2026-12-22T11:30:58Z",
+   "published_at": "2026-12-22T11:30:58Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘I Don’t Think J.J. McCarthy Will Be the Starter,’ ‘They Have More Juice With Jaxson Dart’ — Rob Gronkowski Makes Opinion Clear on Giants’ QB Future",
+     "url": "https://www.profootballnetwork.com/i-dont-think-j-j-mccarthy-will-be-the-starter-they-have-more-juice-with-jaxson-dart-rob-gronkowski-makes-opinion-clear-on-giants-qb-fu"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Malik Nabers"
+   ],
+   "headline": "NY Giants news: Giants playoff picture, Malik Nabers, Abdul Carter, more",
+   "summary": "New York Giants headlines for Tuesday.",
+   "published": "2026-12-22T11:00:00Z",
+   "published_at": "2026-12-22T11:00:00Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "NY Giants news: Giants playoff picture, Malik Nabers, Abdul Carter, more",
+     "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-giants-playoff-110000224.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Patrick Mahomes"
+   ],
+   "headline": "‘Worst Game of Patrick Mahomes’ Career,’ ‘This One Is On Him’ — NFL World Reacts to Chiefs Star’s 109-Yard Performance in MNF Loss vs. Patriots",
+   "summary": "",
+   "published": "2026-12-22T10:24:51Z",
+   "published_at": "2026-12-22T10:24:51Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Worst Game of Patrick Mahomes’ Career,’ ‘This One Is On Him’ — NFL World Reacts to Chiefs Star’s 109-Yard Performance in MNF Loss vs. Patriots",
+     "url": "https://www.profootballnetwork.com/nfl-world-patrick-mahomes-chiefs-patriots-week-15"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TEN",
+   "players": [
+    "Carnell Tate"
+   ],
+   "headline": "Grading all 32 NFL first-round rookies after Week 15",
+   "summary": "Commanders linebacker Sonny Styles continuing to dominate and Titans receiver Carnell Tate excelling prior to injury were among the highlights from first-round picks in Week 15.",
+   "published": "2026-12-22T10:00:00Z",
+   "published_at": "2026-12-22T10:00:00Z",
+   "first_seen_at": "2026-12-22T14:32:08+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "Grading all 32 NFL first-round rookies after Week 15",
+     "url": "https://www.pff.com/news/grading-all-32-nfl-first-round-rookies-after-week-15"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Patrick Mahomes"
+   ],
+   "headline": "‘Clock Is Ticking,’ ‘Andy Reid Needs to Hang It Up,’ ‘Patrick Mahomes Isn’t Broken’ — NFL Analysts Sound The Alarm As Chiefs Drop to 9-5",
+   "summary": "",
+   "published": "2026-12-22T09:40:10Z",
+   "published_at": "2026-12-22T09:40:10Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Clock Is Ticking,’ ‘Andy Reid Needs to Hang It Up,’ ‘Patrick Mahomes Isn’t Broken’ — NFL Analysts Sound The Alarm As Chiefs Drop to 9-5",
+     "url": "https://www.profootballnetwork.com/nfl-analysts-sound-alarm-patriots-chiefs-week-15"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NE",
+   "players": [
+    "Tommy DeVito"
+   ],
+   "headline": "DeVito steers Patriots through 'street fight' in MNF win over Chiefs",
+   "summary": "New England Patriots quarterback Tommy DeVito engineered a 23-20 comeback victory over the Kansas City Chiefs on Monday night at Arrowhead Stadium, a win that now puts his 8-6 club in control of its playoff hopes in the AFC with three games remaining.",
+   "published": "2026-12-22T07:02:17Z",
+   "published_at": "2026-12-22T07:02:17Z",
+   "first_seen_at": "2026-12-22T14:32:07+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "DeVito steers Patriots through 'street fight' in MNF win over Chiefs",
+     "url": "https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BAL",
+   "players": [
+    "Rashod Bateman"
+   ],
+   "headline": "Ravens' Bateman indicted by Georgia grand jury in domestic violence case",
+   "summary": "Ravens wide receiver Rashod Bateman was indicted Friday by a Georgia grand jury in a domestic violence case involving the mother of his child.",
+   "published": "2026-12-22T07:02:17Z",
+   "published_at": "2026-12-22T07:02:17Z",
+   "first_seen_at": "2026-12-22T14:32:07+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Ravens' Bateman indicted by Georgia grand jury in domestic violence case",
+     "url": "https://www.espn.com/nfl/story/_/id/50851930/ravens-rashod-bateman-indicted-domestic-violence-case"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Amon-Ra St. Brown"
+   ],
+   "headline": "Sources: Lions' St. Brown gets good news on injury, has chance to face Giants",
+   "summary": "Lions WR Amon-Ra St. Brown received good news as testing on his ribs revealed he doesn't have a long-term injury, sources told NFL Network's Ian Rapoport.",
+   "published": "2026-12-22T07:02:17Z",
+   "published_at": "2026-12-22T07:02:17Z",
+   "first_seen_at": "2026-12-22T14:32:07+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Sources: Lions' St. Brown gets good news on injury, has chance to face Giants",
+     "url": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ARI",
+   "players": [
+    "Kedon Slovis",
+    "Carson Beck"
+   ],
+   "headline": "Cardinals to start Beck at QB vs. Saints with Slovis recovering from injury",
+   "summary": "Cardinals rookie quarterback Carson Beck will start Sunday against the Saints as Kedon Slovis recovers from an abdomen injury, coach Mike LaFleur said Monday.",
+   "published": "2026-12-22T07:02:17Z",
+   "published_at": "2026-12-22T07:02:17Z",
+   "first_seen_at": "2026-12-22T14:32:07+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Cardinals to start Beck at QB vs. Saints with Slovis recovering from injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Davante Adams"
+   ],
+   "headline": "Rams hopeful Adams can play vs. Seahawks with WR returning to practice",
+   "summary": "Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks.",
+   "published": "2026-12-22T07:02:17Z",
+   "published_at": "2026-12-22T07:02:17Z",
+   "first_seen_at": "2026-12-22T14:32:07+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Rams hopeful Adams can play vs. Seahawks with WR returning to practice",
+     "url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Bijan Robinson",
+    "Drake London"
+   ],
+   "headline": "Bijan (knee) day-to-day, London in protocol following Falcons win",
+   "summary": "Falcons running back Bijan Robinson has no structural damage in his knee and is day-to-day. Meanwhile, top wideout Drake London is in the concussion protocol.",
+   "published": "2026-12-22T07:02:17Z",
+   "published_at": "2026-12-22T07:02:17Z",
+   "first_seen_at": "2026-12-22T14:32:07+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Bijan (knee) day-to-day, London in protocol following Falcons win",
+     "url": "https://www.espn.com/nfl/story/_/id/50850083/falcons-rb-bijan-robinson-no-structural-damage-knee"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Ja'Marr Chase"
+   ],
+   "headline": "😺 'Top Cats': Panthers resurface Ja'Marr Chase quote, troll Bengals multiple times",
+   "summary": "The trolls came out in bunches during Week 15 of the NFL season, led by the Carolina Panthers.",
+   "published": "2026-12-22T07:02:17Z",
+   "published_at": "2026-12-22T07:02:17Z",
+   "first_seen_at": "2026-12-22T14:32:07+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "😺 'Top Cats': Panthers resurface Ja'Marr Chase quote, troll Bengals multiple times",
+     "url": "https://www.espn.com/nfl/story/_/id/50842743/nfl-week-15-trolls"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Travis Kelce"
+   ],
+   "headline": "‘Travis Kelce Bringing Even Joe (Buck) and Troy (Aikman) Together in Merriment’ — NFL Fans React As ESPN Duo Shares a Laugh During Chiefs-Patriots Despite Tension",
+   "summary": "",
+   "published": "2026-12-22T06:19:55Z",
+   "published_at": "2026-12-22T06:19:55Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Travis Kelce Bringing Even Joe (Buck) and Troy (Aikman) Together in Merriment’ — NFL Fans React As ESPN Duo Shares a Laugh During Chiefs-Patriots Despite Tension",
+     "url": "https://www.profootballnetwork.com/nfl-fans-react-joe-buck-troy-aikman-laugh-travis-kelce-chiefs-patriots"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NE",
+   "players": [
+    "A.J. Brown"
+   ],
+   "headline": "‘He Is an Energy Vampire’ — 4-Time Pro Bowler Urges Patriots To ‘Move On’ From A.J. Brown",
+   "summary": "",
+   "published": "2026-12-22T05:25:42Z",
+   "published_at": "2026-12-22T05:25:42Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘He Is an Energy Vampire’ — 4-Time Pro Bowler Urges Patriots To ‘Move On’ From A.J. Brown",
+     "url": "https://www.profootballnetwork.com/4-time-pro-bowler-urges-patriots-move-on-aj-brown"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NE",
+   "players": [
+    "Eli Raridon"
+   ],
+   "headline": "NFL Week 15 Recap: Immediate fantasy football takeaways from Patriots-Chiefs",
+   "summary": "Patriots tight end Eli Raridon enjoying a career performance and both teams tweaking their receiver rotations were fantasy football storylines to know from Patriots-Chiefs on Monday night.",
+   "published": "2026-12-22T04:25:25Z",
+   "published_at": "2026-12-22T04:25:25Z",
+   "first_seen_at": "2026-12-22T14:32:08+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "NFL Week 15 Recap: Immediate fantasy football takeaways from Patriots-Chiefs",
+     "url": "https://www.pff.com/news/nfl-week-15-recap-immediate-fantasy-football-takeaways-from-patriots-chiefs"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Ja'Marr Chase",
+    "Tee Higgins"
+   ],
+   "headline": "Quick Hits | Notes And Stats As Ja'Marr Chase and Tee Higgins Keep Grabbing Numbers",
+   "summary": "Notes and numbers heading into Tuesday's first day of prep for the Bengals' 4:30 p.m. Saturday game in Indianapolis.",
+   "published": "2026-12-22T04:17:47Z",
+   "published_at": "2026-12-22T04:17:47Z",
+   "first_seen_at": "2026-12-22T14:32:11+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CIN official",
+     "title": "Quick Hits | Notes And Stats As Ja'Marr Chase and Tee Higgins Keep Grabbing Numbers",
+     "url": "https://www.bengals.com/news/quick-hits-notes-and-stats-as-ja-marr-chase-and-tee-higgins-keep-grabbing-numbers"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "‘It’s Not by Accident’ — 5-Time Pro Bowler Ranks Bo Nix’s ‘Clutch Gene’ Ahead of Josh Allen in Buildup to Bills-Broncos Matchup",
+   "summary": "",
+   "published": "2026-12-22T03:56:10Z",
+   "published_at": "2026-12-22T03:56:10Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘It’s Not by Accident’ — 5-Time Pro Bowler Ranks Bo Nix’s ‘Clutch Gene’ Ahead of Josh Allen in Buildup to Bills-Broncos Matchup",
+     "url": "https://www.profootballnetwork.com/bo-nix-clutch-gene-ranked-ahead-josh-allen-bills-broncos"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Tommy DeVito",
+    "Patrick Mahomes"
+   ],
+   "headline": "Patriots versus Chiefs live discussion: Tommy DeVito takes on Patrick Mahomes",
+   "summary": "The Kansas City Chiefs take on the New England Patriots at Arrowhead Stadium. Mike Vrabel’s Patriots held the Vikings to 10 points last week, but still lost. This game might come down to who can handle the ball better. Generally, that favors the home team, especially Mahomes. The Patriots have had a backup quarterback essentially […]",
+   "published": "2026-12-22T01:15:57Z",
+   "published_at": "2026-12-22T01:15:57Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "Patriots versus Chiefs live discussion: Tommy DeVito takes on Patrick Mahomes",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-discussion/167613/patriots-versus-chiefs-live-discussion-tommy-devito-takes-on-patrick-mahomes"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LV",
+   "players": [
+    "Fernando Mendoza"
+   ],
+   "headline": "By the Numbers: Raiders rookies shine in last-minute loss to Broncos",
+   "summary": "Here's a look at the numbers behind Jermod McCoy and Fernando Mendoza's stellar Week 15 showing.",
+   "published": "2026-12-22T00:40:06Z",
+   "published_at": "2026-12-22T00:40:06Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "LV official",
+     "title": "By the Numbers: Raiders rookies shine in last-minute loss to Broncos",
+     "url": "https://www.raiders.com/news/by-the-numbers-raiders-rookies-shine-in-last-minute-loss-to-broncos-nfl-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Amon-Ra St. Brown"
+   ],
+   "headline": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
+   "summary": "St. Brown did not come out of the locker room with the team after halftime on Sunday",
+   "published": "2026-12-21T23:21:23Z",
+   "published_at": "2026-12-21T23:21:23Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
+     "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "George Pickens"
+   ],
+   "headline": "Cowboys' George Pickens 'responded the right way' to benching: Will off-field issues impact his free agency?",
+   "summary": "Coach Brian Schottenheimer disciplined Pickens for the second time in as many years",
+   "published": "2026-12-21T23:08:12Z",
+   "published_at": "2026-12-21T23:08:12Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Cowboys' George Pickens 'responded the right way' to benching: Will off-field issues impact his free agency?",
+     "url": "https://www.cbssports.com/nfl/news/cowboys-george-pickens-responded-right-way-benching-woff-field-issues-impact-free-agency"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Amon-Ra St. Brown"
+   ],
+   "headline": "Dan Campbell gives promising updates on Amon-Ra St. Brown, Blake Miller",
+   "summary": "The Detroit Lions suffered yet another critical injury on Sunday night, with All-Pro receiver Amon-Ra St. Brown leaving the Vikings game with a rib injury. On Monday, Lions coach Dan Campbell offered a vague update, most notably clarifying that St. Brown’s injury won’t be long-term. “This’ll be more about where are we at Wednesday, Thursday. […]",
+   "published": "2026-12-21T22:54:11Z",
+   "published_at": "2026-12-21T22:54:11Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "prideofdetroit.com",
+     "title": "Dan Campbell gives promising updates on Amon-Ra St. Brown, Blake Miller",
+     "url": "https://www.prideofdetroit.com/detroit-lions-news/186254/detroit-lions-injury-updates-amon-ra-st-brown-blake-miller"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ARI",
+   "players": [
+    "Carson Beck"
+   ],
+   "headline": "Carson Beck's Turn Again: Cardinals To Start Rookie QB Against Saints",
+   "summary": "Slovis day-to-day but not healthy enough to play in New Orleans",
+   "published": "2026-12-21T22:40:02Z",
+   "published_at": "2026-12-21T22:40:02Z",
+   "first_seen_at": "2026-12-22T14:32:11+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ARI official",
+     "title": "Carson Beck's Turn Again: Cardinals To Start Rookie QB Against Saints",
+     "url": "https://www.azcardinals.com/news/carson-beck-s-turn-again-cardinals-to-start-rookie-qb-against-saints-kedon-slovis"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Trent McDuffie vs. Jaxon Smith-Njigba is NFL’s matchup of the season",
+   "summary": "The NFL has no shortage of elite wide receiver and cornerback matchups, but few are more intriguing heading into the Los Angeles Rams’ Christmas Day showdown against the Seattle Seahawks than Trent McDuffie vs. Jaxon Smith-Njigba. Two of the league’s premier young talents will go head-to-head in what could be the defining individual matchup of […]",
+   "published": "2026-12-21T22:30:00Z",
+   "published_at": "2026-12-21T22:30:00Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Trent McDuffie vs. Jaxon Smith-Njigba is NFL’s matchup of the season",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-analysis/158014/rams-trent-mcduffie-matchup-jaxon-smith-njigba"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NO",
+   "players": [
+    "Spencer Rattler"
+   ],
+   "headline": "New Orleans Saints quarterback Spencer Rattler provided second straight standout performance",
+   "summary": "He completed 24 of 35 passes for second consecutive week, led offense to second straight 30-point game",
+   "published": "2026-12-21T22:07:29Z",
+   "published_at": "2026-12-21T22:07:29Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NO official",
+     "title": "New Orleans Saints quarterback Spencer Rattler provided second straight standout performance",
+     "url": "https://www.neworleanssaints.com/news/new-orleans-saints-quarterback-spencer-rattler-provided-second-straight-standout-performance"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Brock Purdy"
+   ],
+   "headline": "Steve Young reveals one area where Brock Purdy was better than him",
+   "summary": "Heading into Week 16, San Francisco 49ers star quarterback Brock Purdy has soared as the MVP favorite, eclipsing -1000 odds after another strong performance plus the struggles of others last week. Purdy has easily enjoyed the best year of his career and has been a primary reason why the 49ers, even with their recurring injuries […]",
+   "published": "2026-12-21T21:44:07Z",
+   "published_at": "2026-12-21T21:44:07Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "Steve Young reveals one area where Brock Purdy was better than him",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-news/167592/san-francisco-49ers-news-steve-young-reveals-area-where-brock-purdy-better-than-him"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Tetairoa McMillan"
+   ],
+   "headline": "Tetairoa McMillan on reaching 1,000 yards, his historic day versus the Bengals, and where the Panthers' offense goes from here",
+   "summary": "The receiver reached 1,000-pus yards for the second year in a row on the backs of a historic first half in Week 15. He reflects on the occasion, blocking for a John Metchie touchdown, and what the Panthers' offense can do next on this historical stretch.",
+   "published": "2026-12-21T21:24:52Z",
+   "published_at": "2026-12-21T21:24:52Z",
+   "first_seen_at": "2026-12-22T14:32:11+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "Tetairoa McMillan on reaching 1,000 yards, his historic day versus the Bengals, and where the Panthers' offense goes from here",
+     "url": "https://www.panthers.com/news/tetairoa-mcmillan-on-reaching-1-000-yards-his-historic-day-versus-the-bengals-and-where-the-panthers-offense-goes-from-here"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "George Pickens"
+   ],
+   "headline": "Stephen Jones addresses decision on George Pickens at outset of Cowboys vs. Rams",
+   "summary": "Stephen Jones spoke about the Cowboys' decision regarding George Pickens at the start of the matchup against the Rams in Los Angeles.",
+   "published": "2026-12-21T21:11:08Z",
+   "published_at": "2026-12-21T21:11:08Z",
+   "first_seen_at": "2026-12-22T14:32:11+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "DAL official",
+     "title": "Stephen Jones addresses decision on George Pickens at outset of Cowboys vs. Rams",
+     "url": "https://www.dallascowboys.com/news/stephen-jones-addresses-decision-to-sit-george-pickens-at-outset-of-cowboys-vs-rams"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "JAX",
+   "players": [
+    "Trevor Lawrence"
+   ],
+   "headline": "Day After Division-Clinching Win Over Texans in Week 15: Lawrence Progressing, Van Lanen Out for Regular Season",
+   "summary": "QB Trevor Lawrence to do the “majority of the work” this week for the AFC South champion Jaguars, with LT Cole Van Lanen expected to miss the rest of the regular season with an ankle injury sustained in a division-clinching victory over the Houston Texans Sunday",
+   "published": "2026-12-21T20:54:25Z",
+   "published_at": "2026-12-21T20:54:25Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "JAX official",
+     "title": "Day After Division-Clinching Win Over Texans in Week 15: Lawrence Progressing, Van Lanen Out for Regular Season",
+     "url": "https://www.jaguars.com/news/day-after-division-clinching-win-over-texans-in-week-15-lawrence-progressing-van-lanen-out-for-regular-season"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "IND",
+   "players": [
+    "Anthony Richardson"
+   ],
+   "headline": "5 Colts Things: Titans take away Anthony Richardson Sr.'s deep ball, CJ Allen & Grover Stewart will 'miss some time,' why Spencer Shrader's contract extension happened",
+   "summary": "The Colts fell to 4-10 in 2026 with Sunday's 20-14 loss to the Tennessee Titans at Nissan Stadium in Nashville.",
+   "published": "2026-12-21T20:51:51Z",
+   "published_at": "2026-12-21T20:51:51Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "IND official",
+     "title": "5 Colts Things: Titans take away Anthony Richardson Sr.'s deep ball, CJ Allen & Grover Stewart will 'miss some time,' why Spencer Shrader's contract extension happened",
+     "url": "https://www.colts.com/news/5-colts-things-titans-take-away-anthony-richardson-sr-s-deep-ball-cj-allen-grover-stewart-will-miss-some-time-why-spencer-shrader-s-contract-extension-happened"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LV",
+   "players": [
+    "Fernando Mendoza"
+   ],
+   "headline": "How the Raiders’ change at quarterback has exposed the importance of pocket management",
+   "summary": "The Las Vegas Raiders went from having the NFL's lowest pressure-to-sack rate under Kirk Cousins to its highest under Fernando Mendoza. PFF's advanced data illustrates how much influence quarterbacks have over their own pressure and sack totals — and highlights an important area of development for the rookie quarterback.",
+   "published": "2026-12-21T20:28:04Z",
+   "published_at": "2026-12-21T20:28:04Z",
+   "first_seen_at": "2026-12-22T14:32:08+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "How the Raiders’ change at quarterback has exposed the importance of pocket management",
+     "url": "https://www.pff.com/news/nfl-fernando-mendoza-raiders-pressure-sack-rate"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Brock Purdy"
+   ],
+   "headline": "We have to stop listening to former NFL players talk about Brock Purdy",
+   "summary": "The San Francisco 49ers can clinch the NFC’s top seed with a win over the Kansas City Chiefs and some help from other NFC competitors. Yet it’s Monday, and the conversation on social media is still about Brock Purdy and how many other quarterbacks can “operate the system.” When I say this conversation is as […]",
+   "published": "2026-12-21T20:01:00Z",
+   "published_at": "2026-12-21T20:01:00Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "We have to stop listening to former NFL players talk about Brock Purdy",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-analysis/167584/we-have-to-stop-listening-to-former-nfl-players-talk-about-brock-purdy"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Sam Darnold"
+   ],
+   "headline": "Next Gen Stat Of The Week: Pass Protection Helps Sam Darnold & Seahawks Offense Thrive",
+   "summary": "The Seahawks protected Sam Darnold well in their Week 15 win over the Eagles.",
+   "published": "2026-12-21T19:59:04Z",
+   "published_at": "2026-12-21T19:59:04Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Next Gen Stat Of The Week: Pass Protection Helps Sam Darnold & Seahawks Offense Thrive",
+     "url": "https://www.seahawks.com/news/next-gen-stat-of-the-week-pass-protection-helps-sam-darnold-seahawks-offense-thrive"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Bryce Young"
+   ],
+   "headline": "Bryce Young remains on (franchise) record pace with recent hot streak",
+   "summary": "If Young keeps up this season's pace over the final three games, he could break Steve Beuerlein's franchise record for passing yards and passing touchdowns in a season, which have stood since 1999 — or two years before Young was born.",
+   "published": "2026-12-21T19:47:37Z",
+   "published_at": "2026-12-21T19:47:37Z",
+   "first_seen_at": "2026-12-22T14:32:11+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "Bryce Young remains on (franchise) record pace with recent hot streak",
+     "url": "https://www.panthers.com/news/bryce-young-remains-on-franchise-record-pace-with-recent-hot-streak-steve-beuerlein-1999-passingyards-touchdowns"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford",
+    "Blake Corum"
+   ],
+   "headline": "5 Interesting Stats from Rams' Week 15 win over Cowboys: Blake Corum highly productive on zone runs, Myles Garrett finds favorable matchup and Matthew Stafford's effectiveness against blitz",
+   "summary": "Here are 5 Interesting Stats from the Rams' Week 15 home victory over the Cowboys, presented by DraftKings Daily Fantasy Sports.",
+   "published": "2026-12-21T19:45:27Z",
+   "published_at": "2026-12-21T19:45:27Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "LAR official",
+     "title": "5 Interesting Stats from Rams' Week 15 win over Cowboys: Blake Corum highly productive on zone runs, Myles Garrett finds favorable matchup and Matthew Stafford's effectiveness against blitz",
+     "url": "https://www.therams.com/news/5-interesting-stats-from-rams-week-15-win-over-cowboys-blake-corum-highly-productive-on-zone-runs-myles-garrett-finds-favorable-matchup-and-matthew-stafford-s-effectiveness-against-blitz"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Zach Charbonnet"
+   ],
+   "headline": "Seahawks could start Joe Mixon against Rams",
+   "summary": "With the Los Angeles Rams facing the Seattle Seahawks in a pivotal game on Friday, they might have to prepare for a running back who hasn’t played in the NFL in two years. The Seahawks can’t confirm if starting running back Zach Charbonnet will be able to return in time from a concussion he suffered […]",
+   "published": "2026-12-21T19:28:29Z",
+   "published_at": "2026-12-21T19:28:29Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Seahawks could start Joe Mixon against Rams",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-injuries/157988/seahawks-rams-joe-mixon-injury"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TB",
+   "players": [
+    "Bucky Irving"
+   ],
+   "headline": "Bucky Irving 'doing better' after hinting at retirement: Buccaneers support star RB through personal matter",
+   "summary": "Irving reportedly has \"positive communication\" with the team amid a personal situation that has played out in public",
+   "published": "2026-12-21T19:16:46Z",
+   "published_at": "2026-12-21T19:16:46Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Bucky Irving 'doing better' after hinting at retirement: Buccaneers support star RB through personal matter",
+     "url": "https://www.cbssports.com/nfl/news/bucky-irving-doing-better-hinting-retirement-buccaneers-support-star-rb-personal-matter"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LV",
+   "players": [
+    "Fernando Mendoza"
+   ],
+   "headline": "Gutierrez: Raiders' youth flashes potential despite growing pains against Broncos",
+   "summary": "\"I think we’re building our chemistry, game by game, and the ultimate goal is to win. However, I believe that our chemistry is growing,\" said Fernando Mendoza after frustrating one-point defeat to Broncos.",
+   "published": "2026-12-21T18:30:16Z",
+   "published_at": "2026-12-21T18:30:16Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "LV official",
+     "title": "Gutierrez: Raiders' youth flashes potential despite growing pains against Broncos",
+     "url": "https://www.raiders.com/news/gutierrez-raiders-youth-flashes-potential-despite-growing-pains-against-broncos"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Bijan Robinson"
+   ],
+   "headline": "Kevin Stefanski: Bijan Robinson's knee 'stiff, swollen' but no structural damage",
+   "summary": "The head coach would classify the running back as day-to-day.",
+   "published": "2026-12-21T18:20:10Z",
+   "published_at": "2026-12-21T18:20:10Z",
+   "first_seen_at": "2026-12-22T14:32:11+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ATL official",
+     "title": "Kevin Stefanski: Bijan Robinson's knee 'stiff, swollen' but no structural damage",
+     "url": "https://www.atlantafalcons.com/news/kevin-stefanski-bijan-robinson-knee-stiff-swollen-no-structural-damage"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Davante Adams"
+   ],
+   "headline": "Injury Updates: Sean McVay says Rams will open Davante Adams' practice window in Week 16 with hope he can play at Seahawks; latest on Josh Wallace and Omar Speights",
+   "summary": "Rams head coach Sean McVay discusses the latest on wide receiver Davante Adams as Adams prepares for a return to practice, as well as updates on inside linebacker Omar Speights and cornerback Josh Wallace heading into Week 16 against the Seahawks.",
+   "published": "2026-12-21T18:11:04Z",
+   "published_at": "2026-12-21T18:11:04Z",
+   "first_seen_at": "2026-12-22T14:32:12+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "LAR official",
+     "title": "Injury Updates: Sean McVay says Rams will open Davante Adams' practice window in Week 16 with hope he can play at Seahawks; latest on Josh Wallace and Omar Speights",
+     "url": "https://www.therams.com/news/rams-injury-updates-will-open-davante-adams-week-16-2026-seahawks-josh-wallace-omar-speights"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Davante Adams"
+   ],
+   "headline": "Davante Adams injury update: Rams open up WR's practice window, have anticipated return date amid playoff push",
+   "summary": "Adams has been sidelined with a hamstring injury since Week 6",
+   "published": "2026-12-21T17:42:44Z",
+   "published_at": "2026-12-21T17:42:44Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Davante Adams injury update: Rams open up WR's practice window, have anticipated return date amid playoff push",
+     "url": "https://www.cbssports.com/nfl/news/davante-adams-injury-update-rams-open-up-practice-window"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Tetairoa McMillan"
+   ],
+   "headline": "NFL Week 15: Team of the Week, Player Awards",
+   "summary": "Caleb Williams, Tetairoa McMillan and Myles Garrett headline PFF's NFL Week 15 Team of the Week. Williams led all quarterbacks in PFF overall grade, McMillan helped the Carolina Panthers clinch the NFC South, and Garrett delivered another dominant pass-rushing performance. Washington Commanders linebacker Sonny Styles earns Rookie of the Week honors.",
+   "published": "2026-12-21T17:35:40Z",
+   "published_at": "2026-12-21T17:35:40Z",
+   "first_seen_at": "2026-12-22T14:32:08+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "NFL Week 15: Team of the Week, Player Awards",
+     "url": "https://www.pff.com/news/nfl-week-15-team-of-the-week-player-awards"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Davante Adams"
+   ],
+   "headline": "Rams open Davante Adams’ practice window, targeting return vs. Seahawks",
+   "summary": "As the Seattle Seahawks and Los Angeles Rams have jostled for position behind the San Francisco 49ers in the NFC West, they’ve done so while navigating a litany of injuries to contributors. On the Rams’ side, they appear set to get a major boost ahead of the teams’ first meeting of the season. Speaking to […]",
+   "published": "2026-12-21T17:33:16Z",
+   "published_at": "2026-12-21T17:33:16Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Rams open Davante Adams’ practice window, targeting return vs. Seahawks",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-news/182925/davante-adams-practice-window-rams-return-vs-seahawks"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Blake Corum"
+   ],
+   "headline": "Blake Corum could break Seahawks’ 100-yard streak",
+   "summary": "Blake Corum might be the best running back in the NFL right now on this side of Jahmyr Gibbs. Can he be the first player to rush for 100 yards against the Seattle Seahawks in over two and a half seasons when the Rams play in the Northwest on Christmas Day? Corum’s last eight games […]",
+   "published": "2026-12-21T17:30:00Z",
+   "published_at": "2026-12-21T17:30:00Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Blake Corum could break Seahawks’ 100-yard streak",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-schedule/157962/rams-blake-corum-seahawks-streak"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Patrick Mahomes"
+   ],
+   "headline": "49ers vs. Chiefs odds: Patrick Mahomes is a home underdog against the Niners",
+   "summary": "The Kansas City Chiefs play on Monday night. They’ll have a slight schedule disadvantage playing on a short week in Week 16 against the San Francisco 49ers. The number could change, depending on what happens between the Chiefs and the New England Patriots to close out Week 15. For now, the 49ers are 2.5-point favorites […]",
+   "published": "2026-12-21T17:00:48Z",
+   "published_at": "2026-12-21T17:00:48Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "49ers vs. Chiefs odds: Patrick Mahomes is a home underdog against the Niners",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-odds/167534/49ers-vs-chiefs-odds-week-16-opening-lines-point-spread-total"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Davante Adams"
+   ],
+   "headline": "Davante Adams could return to face Seahawks on Friday",
+   "summary": "The Los Angeles Rams opened the practice window for star receiver Davante Adams on Monday morning, in the hopes that he will be able to start Friday’s pivotal game against the Seattle Seahawks. Adams has been sidelined for the last eight games, since he suffered a ruptured hamstring during the Rams’ Week 6 loss to […]",
+   "published": "2026-12-21T16:38:53Z",
+   "published_at": "2026-12-21T16:38:53Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Davante Adams could return to face Seahawks on Friday",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-news/157940/rams-davante-adams-activation-injured-reserve-week-16"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders"
+   ],
+   "headline": "2027 NFL mock draft: Jeremiah Smith makes history, Mahomes gets a playmaker, Browns replace Shedeur Sanders",
+   "summary": "Four different quarterbacks are selected in the first 32 picks, and Patrick Mahomes acquires a new playmaker",
+   "published": "2026-12-21T16:33:18Z",
+   "published_at": "2026-12-21T16:33:18Z",
+   "first_seen_at": "2026-12-22T14:32:13+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "2027 NFL mock draft: Jeremiah Smith makes history, Mahomes gets a playmaker, Browns replace Shedeur Sanders",
+     "url": "https://www.cbssports.com/nfl/draft/news/2027-nfl-mock-draft-jeremiah-smith-history-mahomes-playmaker-browns-shedeur-sanders"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Khalil Shakir"
+   ],
+   "headline": "Top 3 things we learned from Bills vs. Bears | Week 15",
+   "summary": "From big performances by DJ Moore and Khalil Shakir to a much-needed response from the pass rush, here are three things we learned from Buffalo's Week 15 win.",
+   "published": "2026-12-21T16:31:36Z",
+   "published_at": "2026-12-21T16:31:36Z",
+   "first_seen_at": "2026-12-22T14:32:11+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "BUF official",
+     "title": "Top 3 things we learned from Bills vs. Bears | Week 15",
+     "url": "https://www.buffalobills.com/news/top-3-things-we-learned-from-bills-vs-bears-week-15"
+    }
+   ]
+  }
+ ],
+ "method": "DETERMINISTIC_FEEDS",
+ "model": "deterministic feed ingest (no model)",
+ "beats": [
+  "Feeds"
+ ],
+ "sources_unique": 49,
+ "outlets_unique": 23,
+ "feeds_generated_at": "2026-12-22T14:32:07+00:00"
+}
