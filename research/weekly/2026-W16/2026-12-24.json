@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:57:03Z",
+  "generated_at": "2026-12-24T17:39:54Z",
   "season": 2026,
   "week": 16,
   "schedule": {
@@ -18,10 +18,10 @@
     ]
   },
   "clocks": {
-    "research_as_of": "2026-12-24T13:57:03Z",
-    "injuries_as_of": "week 16 PARTIAL · 29 of 32 clubs filed",
-    "roster_as_of": "2026-12-24T07:04:47Z",
-    "schedule_as_of": "2026-12-24T13:45:18Z"
+    "research_as_of": "2026-12-24T17:39:54Z",
+    "injuries_as_of": "week 16 PARTIAL · 30 of 32 clubs filed",
+    "roster_as_of": "2026-12-24T17:02:54Z",
+    "schedule_as_of": "2026-12-24T17:39:52Z"
   },
   "injury_report": {
     "status": "PARTIALLY_FILED",
@@ -71,6 +71,15 @@
         "report_status": null,
         "report_primary_injury": null,
         "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "ARI",
+        "gsis_id": "00-0040534",
+        "full_name": "Ke'Shawn Williams",
+        "position": "WR",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
       },
       {
         "team": "ARI",
@@ -2575,6 +2584,51 @@
         "practice_status": "Limited Participation in Practice"
       },
       {
+        "team": "TB",
+        "gsis_id": "00-0033914",
+        "full_name": "Alex Anzalone",
+        "position": "LB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
+        "team": "TB",
+        "gsis_id": "00-0034989",
+        "full_name": "Justin Skule",
+        "position": "T",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "TB",
+        "gsis_id": "00-0036411",
+        "full_name": "Antoine Winfield Jr.",
+        "position": "S",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Limited Participation in Practice"
+      },
+      {
+        "team": "TB",
+        "gsis_id": "00-0038817",
+        "full_name": "Evan Deckers",
+        "position": "LS",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Full Participation in Practice"
+      },
+      {
+        "team": "TB",
+        "gsis_id": "00-0039361",
+        "full_name": "Bucky Irving",
+        "position": "RB",
+        "report_status": null,
+        "report_primary_injury": null,
+        "practice_status": "Did Not Participate In Practice"
+      },
+      {
         "team": "TEN",
         "gsis_id": "00-0034805",
         "full_name": "John Franklin-Myers",
@@ -2728,7 +2782,7 @@
         "practice_status": "Limited Participation in Practice"
       }
     ],
-    "teams": 29,
+    "teams": 30,
     "teams_filed": [
       "ARI",
       "ATL",
@@ -2757,20 +2811,20 @@
       "PIT",
       "SEA",
       "SF",
+      "TB",
       "TEN",
       "WAS"
     ],
     "teams_expected": 32,
     "teams_pending": [
       "DET",
-      "NYG",
-      "TB"
+      "NYG"
     ],
     "with_designation": 14
   },
   "jobs": {
     "status": "PUBLISHED",
-    "effective_at": "2026-12-24T07:01:37Z",
+    "effective_at": "2026-12-24T17:01:17Z",
     "teams": 32,
     "kickers": {
       "ARI": {
@@ -18001,16 +18055,16 @@
     {
       "source": "injuries_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-24T07:01:31Z",
+      "retrieved_at": "2026-12-24T17:01:18Z",
       "status": "OK",
-      "rows": 5165
+      "rows": 5171
     },
     {
       "source": "depth_charts_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-24T07:01:59Z",
+      "retrieved_at": "2026-12-24T17:01:27Z",
       "status": "OK",
-      "rows": 950093
+      "rows": 952549
     },
     {
       "source": "snap_counts_2026.parquet",
@@ -18029,7 +18083,7 @@
     }
   ],
   "unknowns": [
-    "official injury report for week 16: 3 of 32 clubs have not filed yet (DET, NYG, TB) — no designation for their players means NOT REPORTED, not healthy",
+    "official injury report for week 16: 2 of 32 clubs have not filed yet (DET, NYG) — no designation for their players means NOT REPORTED, not healthy",
     "route participation: nflverse does not publish per-player routes in this dataset, so role is measured by snap share and targets, not routes",
     "press, unofficial depth charts and transactions: SOURCE UNAVAILABLE from this environment"
   ],
@@ -18054,6 +18108,10 @@
       },
       {
         "key": "ARI:Kedon Slovis",
+        "now": "None"
+      },
+      {
+        "key": "ARI:Ke'Shawn Williams",
         "now": "None"
       },
       {
@@ -18710,6 +18768,26 @@
       },
       {
         "key": "SF:Upton Stout",
+        "now": "None"
+      },
+      {
+        "key": "TB:Alex Anzalone",
+        "now": "None"
+      },
+      {
+        "key": "TB:Justin Skule",
+        "now": "None"
+      },
+      {
+        "key": "TB:Antoine Winfield Jr.",
+        "now": "None"
+      },
+      {
+        "key": "TB:Evan Deckers",
+        "now": "None"
+      },
+      {
+        "key": "TB:Bucky Irving",
         "now": "None"
       },
       {
