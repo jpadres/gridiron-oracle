@@ -1,0 +1,1343 @@
+{
+ "date": "2026-12-26",
+ "schema_version": 2,
+ "items": [
+  {
+   "beat": "Feeds",
+   "team": "TB",
+   "players": [
+    "Bucky Irving"
+   ],
+   "headline": "Bucs vs. Falcons final injury report: Bucky Irving, Antoine Winfield Jr. ruled out",
+   "summary": "The Tampa Bay Buccaneers released their final injury report Friday ahead of Sunday’s divisional matchup against the Atlanta Falcons, officially ruling out two players. Running back Bucky Irving (ankle/personal) will miss his second consecutive game after being listed as a non-participant throughout the week. Irving continues to be away from the team amid uncertainty surrounding […]",
+   "published": "2026-12-26T13:25:32Z",
+   "published_at": "2026-12-26T13:25:32Z",
+   "first_seen_at": "2026-12-26T13:39:40+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Bucs vs. Falcons final injury report: Bucky Irving, Antoine Winfield Jr. ruled out",
+     "url": "https://sports.yahoo.com/nfl/articles/bucs-vs-falcons-final-injury-132532834.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Rams’ Trent McDuffie shoulders blame for Christmas Day loss to Seahawks: ‘I let Rams Nation down’",
+   "summary": "SEATTLE — Trent McDuffie was supposed to be the antidote to Jaxon Smith-Njigba. On Christmas night, even $124 million couldn’t buy the Los Angeles Rams a cure. After Smith-Njigba torched...",
+   "published": "2026-12-26T13:15:00Z",
+   "published_at": "2026-12-26T13:15:00Z",
+   "first_seen_at": "2026-12-26T13:39:40+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Rams’ Trent McDuffie shoulders blame for Christmas Day loss to Seahawks: ‘I let Rams Nation down’",
+     "url": "https://sports.yahoo.com/nfl/articles/rams-trent-mcduffie-shoulders-blame-131500271.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Antonio Williams"
+   ],
+   "headline": "Five Washington Commanders key to beating Vikings, saving season in NFL Week 16",
+   "summary": "Count Antonio Williams, Trey Amos and Odafe Oweh among Commanders who must play well to beat Vikings",
+   "published": "2026-12-26T13:00:00Z",
+   "published_at": "2026-12-26T13:00:00Z",
+   "first_seen_at": "2026-12-26T13:39:40+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Five Washington Commanders key to beating Vikings, saving season in NFL Week 16",
+     "url": "https://sports.yahoo.com/nfl/articles/five-washington-commanders-key-beating-130000630.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Davante Adams"
+   ],
+   "headline": "Rams’ Sean McVay reveals why Davante Adams was ruled out against Seahawks on Christmas Day",
+   "summary": "SEATTLE — There were moments on Wednesday afternoon, when the California Post and other members of the media watched an open portion of the Los Angeles Rams practice ahead of...",
+   "published": "2026-12-26T13:00:00Z",
+   "published_at": "2026-12-26T13:00:00Z",
+   "first_seen_at": "2026-12-26T13:39:40+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Rams’ Sean McVay reveals why Davante Adams was ruled out against Seahawks on Christmas Day",
+     "url": "https://sports.yahoo.com/nfl/articles/rams-sean-mcvay-reveals-why-130000220.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Jayden Daniels"
+   ],
+   "headline": "Five Washington Commanders key to beating Vikings in NFL Week 16",
+   "summary": "Many Commanders fans emerged from the rubble that was a Week 15 loss to the Atlanta Falcons looking beyond this season. Head coach Dan Quinn’s job status, Jayden Daniels’ fit within David Blough’s offense and the roster’s overall deficiencies have been subject to more debate than Saturday’s game against the Minnesota Vikings. That makes […]",
+   "published": "2026-12-26T13:00:00Z",
+   "published_at": "2026-12-26T13:00:00Z",
+   "first_seen_at": "2026-12-26T13:39:41+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "hogshaven.com",
+     "title": "Five Washington Commanders key to beating Vikings in NFL Week 16",
+     "url": "https://www.hogshaven.com/washington-commanders-analysis/464365/washington-commanders-preview-minnesota-vikings-week-16-antonio-williams-odafe-oweh-week16"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Quinshon Judkins"
+   ],
+   "headline": "Browns RB Judkins to return from 2-game absence vs. Ravens",
+   "summary": "Browns running back Quinshon Judkins will return to the lineup and play in Sunday's road game against the Ravens after missing the last two games because of a concussion.",
+   "published": "2026-12-26T12:39:00Z",
+   "published_at": "2026-12-26T12:39:00Z",
+   "first_seen_at": "2026-12-26T13:39:33+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Browns RB Judkins to return from 2-game absence vs. Ravens",
+     "url": "https://www.espn.com/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TEN",
+   "players": [
+    "Carnell Tate"
+   ],
+   "headline": "Titans rookie WR Tate ruled out vs. Raiders with ankle injury",
+   "summary": "The Titans will be without rookie wide receiver Carnell Tate when they face the Raiders on Sunday. Tate was ruled out after missing practice this week due to an ankle injury.",
+   "published": "2026-12-26T12:39:00Z",
+   "published_at": "2026-12-26T12:39:00Z",
+   "first_seen_at": "2026-12-26T13:39:33+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Titans rookie WR Tate ruled out vs. Raiders with ankle injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ARI",
+   "players": [
+    "Jeremiyah Love"
+   ],
+   "headline": "Cardinals RB Love to play, will be on snap count vs. Saints",
+   "summary": "Cardinals rookie running back Jeremiyah Love was activated to the 53-man roster Friday, and the plan is for him to play Sunday against the Saints, albeit under a watchful eye, coach Mike LaFleur said Friday.",
+   "published": "2026-12-26T12:39:00Z",
+   "published_at": "2026-12-26T12:39:00Z",
+   "first_seen_at": "2026-12-26T13:39:33+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Cardinals RB Love to play, will be on snap count vs. Saints",
+     "url": "https://www.espn.com/nfl/story/_/id/50879364/cardinals-rb-jeremiyah-love-play-play-count"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Jaxon Smith-Njigba on pace for a record 1,965 receiving yards",
+   "summary": "Seahawks receiver Jaxon Smith-Njigba continues to have a great season.",
+   "published": "2026-12-26T12:37:18Z",
+   "published_at": "2026-12-26T12:37:18Z",
+   "first_seen_at": "2026-12-26T13:39:40+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Jaxon Smith-Njigba on pace for a record 1,965 receiving yards",
+     "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-pace-record-123718267.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Joe Burrow"
+   ],
+   "headline": "3 players who must play better for the Bengals to win the AFC North",
+   "summary": "Joe Burrow has not played well enough over the last month of the season.",
+   "published": "2026-12-26T12:00:00Z",
+   "published_at": "2026-12-26T12:00:00Z",
+   "first_seen_at": "2026-12-26T13:39:40+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "3 players who must play better for the Bengals to win the AFC North",
+     "url": "https://sports.yahoo.com/nfl/articles/3-players-must-play-better-120000603.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "PHI",
+   "players": [
+    "Cole Payton"
+   ],
+   "headline": "Eagles News: No reason not to play Cole Payton at this point",
+   "summary": "Philadelphia Eagles news and links for 12/26/26.",
+   "published": "2026-12-26T11:53:45Z",
+   "published_at": "2026-12-26T11:53:45Z",
+   "first_seen_at": "2026-12-26T13:39:40+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Eagles News: No reason not to play Cole Payton at this point",
+     "url": "https://sports.yahoo.com/nfl/articles/eagles-news-no-reason-not-115345378.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Amon-Ra St. Brown"
+   ],
+   "headline": "Is Amon-Ra St. Brown playing this week? Latest updates on Lions WR",
+   "summary": "The Lions are playing the Giants on 'Monday Night Football' in Week 16. Will Amon-Ra St. Brown be able to play? Here are the latest updates.",
+   "published": "2026-12-26T11:31:04Z",
+   "published_at": "2026-12-26T11:31:04Z",
+   "first_seen_at": "2026-12-26T13:39:40+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Is Amon-Ra St. Brown playing this week? Latest updates on Lions WR",
+     "url": "https://sports.yahoo.com/nfl/articles/amon-ra-st-brown-playing-113104364.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "‘Who Can Read Lips?’ ‘We’re Seeing Josh Allen Unleashed, In Full’ — NFL Fans React as Bills Star Fires 4-Word Parting Shot at Broncos Fans",
+   "summary": "",
+   "published": "2026-12-26T09:33:23Z",
+   "published_at": "2026-12-26T09:33:23Z",
+   "first_seen_at": "2026-12-26T13:39:41+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Who Can Read Lips?’ ‘We’re Seeing Josh Allen Unleashed, In Full’ — NFL Fans React as Bills Star Fires 4-Word Parting Shot at Broncos Fans",
+     "url": "https://www.profootballnetwork.com/josh-allen-shouts-broncos-fans-bills-win-fans-react"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Sam Darnold"
+   ],
+   "headline": "Sam Darnold Leads Seahawks Offense To Another Efficient, Turnover-Free Outing In Week 16",
+   "summary": "Sam Darnold and the offense played turnover-free football for the fourth straight week to help the Seahawks to a 20-13 win over the Rams.",
+   "published": "2026-12-26T08:33:58Z",
+   "published_at": "2026-12-26T08:33:58Z",
+   "first_seen_at": "2026-12-26T13:39:39+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Sam Darnold Leads Seahawks Offense To Another Efficient, Turnover-Free Outing In Week 16",
+     "url": "https://www.seahawks.com/news/sam-darnold-leads-seahawks-offense-to-another-efficient-turnover-free-performance-in-week-16"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Jaxon Smith-Njigba Once Again Shines In Seahawks' Win Over Rams: 'We need to get the MVP going'",
+   "summary": "Jaxon Smith-Njigba added another superlative performance to a season full of them to help the Seahawks to a 20-13 win over the Rams.",
+   "published": "2026-12-26T08:03:55Z",
+   "published_at": "2026-12-26T08:03:55Z",
+   "first_seen_at": "2026-12-26T13:39:39+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Jaxon Smith-Njigba Once Again Shines In Seahawks' Win Over Rams: 'We need to get the MVP going'",
+     "url": "https://www.seahawks.com/news/remarkable-mvp-best-in-the-world-jaxon-smith-njigba-once-again-shines-in-the-seahawks-week-16-win-over-the-rams"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Jaxon Smith-Njigba made more NFL history against the Rams",
+   "summary": "The push for Seattle Seahawks receiver Jaxon Smith-Njigba to surpass Calvin Johnson’s all-time single season mark for receiving yards will come down to the wire, but that doesn’t mean JSN hasn’t done things that no other receiver has ever done. With his 9 catches for 121 yards and touchdown against the Los Angeles Rams, JSN […]",
+   "published": "2026-12-26T07:35:15Z",
+   "published_at": "2026-12-26T07:35:15Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Jaxon Smith-Njigba made more NFL history against the Rams",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/183382/seahawks-jaxon-smith-njigba-made-more-nfl-history-vs-rams"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "Bills declare Christmas miracle after Moore returns from injury scare to catch pivotal TD",
+   "summary": "DJ Moore bounced back from what looked like a terrible injury to catch the game-deciding TD off a 46-yard heave from Josh Allen.",
+   "published": "2026-12-26T07:26:41Z",
+   "published_at": "2026-12-26T07:26:41Z",
+   "first_seen_at": "2026-12-26T13:39:33+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Bills declare Christmas miracle after Moore returns from injury scare to catch pivotal TD",
+     "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "JSN torches All-Pro McDuffie to keep pace for single-season receiving record",
+   "summary": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+   "published": "2026-12-26T07:26:41Z",
+   "published_at": "2026-12-26T07:26:41Z",
+   "first_seen_at": "2026-12-26T13:39:33+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "JSN torches All-Pro McDuffie to keep pace for single-season receiving record",
+     "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CHI",
+   "players": [
+    "Kyle Monangai"
+   ],
+   "headline": "Packers' Franklin adamant he did not try to injure Bears RB Monangai",
+   "summary": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
+   "published": "2026-12-26T07:26:41Z",
+   "published_at": "2026-12-26T07:26:41Z",
+   "first_seen_at": "2026-12-26T13:39:33+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Packers' Franklin adamant he did not try to injure Bears RB Monangai",
+     "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Mike Evans"
+   ],
+   "headline": "Receivers Evans, Samuel among four 49ers ruled out vs. Chiefs on Sunday",
+   "summary": "The 49ers will be without four key starters for Sunday afternoon's game against the Chiefs, including receivers Mike Evans and Deebo Samuel.",
+   "published": "2026-12-26T07:26:41Z",
+   "published_at": "2026-12-26T07:26:41Z",
+   "first_seen_at": "2026-12-26T13:39:33+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Receivers Evans, Samuel among four 49ers ruled out vs. Chiefs on Sunday",
+     "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Bijan Robinson",
+    "Drake London"
+   ],
+   "headline": "Falcons without star RB Robinson, WR London vs. Buccaneers",
+   "summary": "Running back Bijan Robinson and wide receiver Drake London have both been ruled out for the Falcons for their game Sunday against the Buccaneers.",
+   "published": "2026-12-26T07:26:41Z",
+   "published_at": "2026-12-26T07:26:41Z",
+   "first_seen_at": "2026-12-26T13:39:33+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "title": "Falcons without star RB Robinson, WR London vs. Buccaneers",
+     "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Davante Adams"
+   ],
+   "headline": "Sean McVay on Davante Adams not playing in Week 16 against Seahawks: 'Just wasn't ready yet'",
+   "summary": "Rams head coach Sean McVay explains why the team decided against having wide receiver Davante Adams play in Week 16.",
+   "published": "2026-12-26T06:30:33Z",
+   "published_at": "2026-12-26T06:30:33Z",
+   "first_seen_at": "2026-12-26T13:39:38+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "LAR official",
+     "title": "Sean McVay on Davante Adams not playing in Week 16 against Seahawks: 'Just wasn't ready yet'",
+     "url": "https://www.therams.com/news/sean-mcvay-on-davante-adams-not-playing-in-week-16-2026-against-seahawks-just-wasn-t-ready-yet"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford"
+   ],
+   "headline": "Is this the end for Matthew Stafford?",
+   "summary": "The Rams could be eliminated from the playoffs on Sunday, will Stafford play again if they are?",
+   "published": "2026-12-26T06:19:54Z",
+   "published_at": "2026-12-26T06:19:54Z",
+   "first_seen_at": "2026-12-26T13:39:40+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Is this the end for Matthew Stafford?",
+     "url": "https://sports.yahoo.com/nfl/articles/end-matthew-stafford-061954757.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Matthew Stafford",
+    "Ty Simpson"
+   ],
+   "headline": "Has Matthew Stafford played final Rams game?",
+   "summary": "The Los Angeles Rams are on the brink of playoff elimination after losing to the Seattle Seahawks on Friday, so what does Matthew Stafford have to gain by playing the final two games? What do the Rams have to lose by starting Ty Simpson instead? If the Minnesota Vikings beat the Washington Commanders on Sunday, […]",
+   "published": "2026-12-26T06:19:54Z",
+   "published_at": "2026-12-26T06:19:54Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Has Matthew Stafford played final Rams game?",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-news/158308/matthew-stafford-rams-last-game-career"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford"
+   ],
+   "headline": "‘Matthew Stafford Gets More Roughing Calls Than Anyone Else,’ ‘Exceptionally Weak’ — NFL World Reacts to Controversial Penalty in Rams-Seahawks Clash",
+   "summary": "",
+   "published": "2026-12-26T05:59:29Z",
+   "published_at": "2026-12-26T05:59:29Z",
+   "first_seen_at": "2026-12-26T13:39:41+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Matthew Stafford Gets More Roughing Calls Than Anyone Else,’ ‘Exceptionally Weak’ — NFL World Reacts to Controversial Penalty in Rams-Seahawks Clash",
+     "url": "https://www.profootballnetwork.com/nfl-world-reacts-controversial-roughing-penalty-rams-seahawks-matthew-stafford"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "‘Filthy!’ ‘Jaxon Smith-Njigba Just Ended The Rams’ Season’ — NFL World Running Out of Words for Seahawks WR After Christmas Night Win Over Rams",
+   "summary": "",
+   "published": "2026-12-26T05:03:05Z",
+   "published_at": "2026-12-26T05:03:05Z",
+   "first_seen_at": "2026-12-26T13:39:41+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Filthy!’ ‘Jaxon Smith-Njigba Just Ended The Rams’ Season’ — NFL World Running Out of Words for Seahawks WR After Christmas Night Win Over Rams",
+     "url": "https://www.profootballnetwork.com/jaxon-smith-njigba-seahawks-rams-reaction-122526"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford"
+   ],
+   "headline": "Winners & Losers: Matthew Stafford throws away Rams season",
+   "summary": "Matthew Stafford tosses two interceptions in what will likely be his final game as a Ram",
+   "published": "2026-12-26T04:55:26Z",
+   "published_at": "2026-12-26T04:55:26Z",
+   "first_seen_at": "2026-12-26T13:39:40+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Winners & Losers: Matthew Stafford throws away Rams season",
+     "url": "https://sports.yahoo.com/nfl/articles/winners-losers-matthew-stafford-throws-045526726.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford"
+   ],
+   "headline": "Winners & Losers: Matthew Stafford throws away Rams season",
+   "summary": "The 2026 season came to an abrupt end for the Los Angeles Rams. They lost to the Seattle Seahawks 13-20. LA is effectively eliminated from postseason contention, unless the Minnesota Vikings miraculously finish the year winless. Star players that are usually the reason why the Rams win were largely the reason why they fell short […]",
+   "published": "2026-12-26T04:55:26Z",
+   "published_at": "2026-12-26T04:55:26Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Winners & Losers: Matthew Stafford throws away Rams season",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-scores-results/158328/rams-seahawks-winners-losers-matthew-stafford"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford",
+    "Blake Corum"
+   ],
+   "headline": "Rams’ playoff life down to hope and prayer after stunner in Seattle",
+   "summary": "Los Angeles Rams head coach Sean McVay, quarterback Matthew Stafford and running back Blake Corum.SEATTLE — The Rams’ postseason hopes didn’t die Friday night in their 20-13 loss to the...",
+   "published": "2026-12-26T04:37:04Z",
+   "published_at": "2026-12-26T04:37:04Z",
+   "first_seen_at": "2026-12-26T13:39:40+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Rams’ playoff life down to hope and prayer after stunner in Seattle",
+     "url": "https://sports.yahoo.com/nfl/articles/rams-playoff-life-down-hope-043704343.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford",
+    "Blake Corum"
+   ],
+   "headline": "Rams vs. Seahawks final score: Playoff hopes all but crushed",
+   "summary": "The Los Angeles Rams (8-7) lost to the Seattle Seahawks (10-5) by a final score of 20-13 in Week 16 of the NFL season. With the Rams season functionally on the line, Sean McVay opted to use his former MVP quarterback in Matthew Stafford over his current best offensive player in Blake Corum. Stafford threw […]",
+   "published": "2026-12-26T04:17:54Z",
+   "published_at": "2026-12-26T04:17:54Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Rams vs. Seahawks final score: Playoff hopes all but crushed",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-scores-results/158296/rams-seahawks-christmas-stafford-final-score"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CHI",
+   "players": [
+    "Caleb Williams"
+   ],
+   "headline": "‘Darnell Wright Is So Afraid of Micah (Parsons’) Speed’ — 6-Time Pro Bowler Sounds Off on Bears OL’s Failure To Protect Caleb Williams",
+   "summary": "",
+   "published": "2026-12-26T04:13:14Z",
+   "published_at": "2026-12-26T04:13:14Z",
+   "first_seen_at": "2026-12-26T13:39:41+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Darnell Wright Is So Afraid of Micah (Parsons’) Speed’ — 6-Time Pro Bowler Sounds Off on Bears OL’s Failure To Protect Caleb Williams",
+     "url": "https://www.profootballnetwork.com/6-time-pro-bowler-sounds-off-darnell-wright-micah-parsons-caleb-williams"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford"
+   ],
+   "headline": "Matthew Stafford second in Rams franchise history in passing yards",
+   "summary": "In Friday's Christmas game against the Seahawks, quarterback Matthew Stafford reached second in the Rams' franchise history in passing yards.",
+   "published": "2026-12-26T04:10:00Z",
+   "published_at": "2026-12-26T04:10:00Z",
+   "first_seen_at": "2026-12-26T13:39:38+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "LAR official",
+     "title": "Matthew Stafford second in Rams franchise history in passing yards",
+     "url": "https://www.therams.com/news/matthew-stafford-second-in-rams-franchise-history-in-passing-yards-seahawks-week-16-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Khalil Shakir"
+   ],
+   "headline": "Bills 24, Broncos 20 | Final Score, recap + highlights",
+   "summary": "Khalil Shakir had seven catches for 103 yards and a touchdown in the win. The wideout now has consecutive games with 100+ receiving yards for the first time in his career.",
+   "published": "2026-12-26T01:25:36Z",
+   "published_at": "2026-12-26T01:25:36Z",
+   "first_seen_at": "2026-12-26T13:39:36+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "BUF official",
+     "title": "Bills 24, Broncos 20 | Final Score, recap + highlights",
+     "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford"
+   ],
+   "headline": "Rams versus Seahawks live discussion: Can Matthew Stafford keep his team’s playoff hopes alive?",
+   "summary": "The 9-5 Los Angeles Rams travel north to take on the Seattle Seahawks in a battle for the final NFC playoff spot. The Rams have split their last four games, with two losses sandwiched between two wins. Seattle has won three in a row since blowing a second-half lead against the 49ers in Week 12. […]",
+   "published": "2026-12-26T00:59:09Z",
+   "published_at": "2026-12-26T00:59:09Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "Rams versus Seahawks live discussion: Can Matthew Stafford keep his team’s playoff hopes alive?",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-discussion/167780/rams-versus-seahawks-live-discussion-can-matthew-stafford-keep-his-teams-playoff-hopes-alive"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Zach Charbonnet"
+   ],
+   "headline": "Key special teamer Irv Charles among Seahawks inactives vs. Rams",
+   "summary": "The inactives have been announced for the Christmas Day showdown between the Seattle Seahawks and Los Angeles Rams. As expected, Josh Jobe and Zach Charbonnet are among the seven inactives after they were ruled on Thursday with their respective injuries. Nick Mullens remains the emergency third QB while Jalen Milroe serves as the backup QB. […]",
+   "published": "2026-12-25T23:55:56Z",
+   "published_at": "2026-12-25T23:55:56Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Key special teamer Irv Charles among Seahawks inactives vs. Rams",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183303/seahawks-vs-rams-inactives-key-special-teamer-irv-charles-out"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CHI",
+   "players": [
+    "Kyle Monangai"
+   ],
+   "headline": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
+   "summary": "Chicago is reportedly worried about Monangai's MCL but believe his ACL is intact.",
+   "published": "2026-12-25T23:13:17Z",
+   "published_at": "2026-12-25T23:13:17Z",
+   "first_seen_at": "2026-12-26T13:39:41+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
+     "url": "https://www.cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ARI",
+   "players": [
+    "Jeremiyah Love"
+   ],
+   "headline": "Jeremiyah Love Hopes To Show Who He Can Be In Return To Game Action",
+   "summary": "Rookie running back will play Sunday against Saints",
+   "published": "2026-12-25T22:42:16Z",
+   "published_at": "2026-12-25T22:42:16Z",
+   "first_seen_at": "2026-12-26T13:39:36+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ARI official",
+     "title": "Jeremiyah Love Hopes To Show Who He Can Be In Return To Game Action",
+     "url": "https://www.azcardinals.com/news/jeremiyah-love-hopes-to-show-who-he-can-be-in-return-to-game-action"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Amon-Ra St. Brown"
+   ],
+   "headline": "Detroit Lions injury report: Amon-Ra St. Brown ‘returns’ to practice",
+   "summary": "Detroit Lions players have Friday off to spend Christmas with their families, but the team was still due an estimated injury report. And that brought good news to the Lions, who estimated that star receiver Amon-Ra St. Brown would have returned to practice after missing Thursday’s session with a rib injury. Here’s a full recap […]",
+   "published": "2026-12-25T22:22:19Z",
+   "published_at": "2026-12-25T22:22:19Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "prideofdetroit.com",
+     "title": "Detroit Lions injury report: Amon-Ra St. Brown ‘returns’ to practice",
+     "url": "https://www.prideofdetroit.com/detroit-lions-news/186653/detroit-lions-injury-report-amon-ra-st-brown-returns-to-practice"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "HOU",
+   "players": [
+    "Joe Mixon"
+   ],
+   "headline": "Joe Mixon to make Seahawks debut vs. Rams following practice squad elevation",
+   "summary": "The Seattle Seahawks are (once again) banged up at running back, which means veteran Joe Mixon will get his first NFL snaps since the 2024 season in a pivotal Christmas tilt versus the Los Angeles Rams. On Friday afternoon, the team confirmed practice squad elevations for the former Cincinnati Bengals and Houston Texans star, as […]",
+   "published": "2026-12-25T22:11:09Z",
+   "published_at": "2026-12-25T22:11:09Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Joe Mixon to make Seahawks debut vs. Rams following practice squad elevation",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-roster/183294/nfl-news-joe-mixon-to-make-seahawks-debut-vs-rams-following-practice-squad-elevation"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CHI",
+   "players": [
+    "Rome Odunze"
+   ],
+   "headline": "Seahawks playoff picture: Packers loss to Bears boosts Seahawks in Wild Card hunt",
+   "summary": "The NFL’s Christmas Day 2026 slate began with the Chicago Bears knocking off the Green Bay Packers in a 21-19 thriller, with the Bears defense stopping the Packers’ game-tying two-point conversion with 1:16 left in regulation. Rome Odunze nearly botched the game by failing to recover an onside kick, but linebacker T.J. Edwards saved the […]",
+   "published": "2026-12-25T21:27:58Z",
+   "published_at": "2026-12-25T21:27:58Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Seahawks playoff picture: Packers loss to Bears boosts Seahawks in Wild Card hunt",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/183289/seahawks-playoff-picture-packers-vs-bears-seattle-nfl-wild-card-odds"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Mike Evans"
+   ],
+   "headline": "49ers rule out 4 starters for their matchup against the Chiefs",
+   "summary": "The San Francisco 49ers’ final injury report is out for their upcoming matchup against the Kansas City Chiefs. Four starters were ruled out. The following players won’t play this Sunday: WR Mike Evans (Achilles)CB Deommodore Lenoir (knee)RG Dominick Puni (knee)WR Deebo Samuel (shoulder) Despite Evans saying he wanted to play this week, it felt like […]",
+   "published": "2026-12-25T21:19:56Z",
+   "published_at": "2026-12-25T21:19:56Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "49ers rule out 4 starters for their matchup against the Chiefs",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/167773/49ers-rule-out-4-starters-for-their-matchup-against-the-chiefs"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "Bills versus Broncos live discussion: Can Bo Nix pull off the upset against Josh Allen?",
+   "summary": "The Buffalo Bills are on the road to face the Denver Broncos. We’ve watched the Bills take down the Packers and the Bears in recent weeks, after trailing in both games. We’re also two weeks removed from Buffalo losing to the Patriots. Which team shows up here? My guess is the one that trailed the […]",
+   "published": "2026-12-25T21:15:00Z",
+   "published_at": "2026-12-25T21:15:00Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "Bills versus Broncos live discussion: Can Bo Nix pull off the upset against Josh Allen?",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-discussion/167761/bills-versus-broncos-live-discussion-can-bo-nix-pull-off-the-upset-against-josh-allen"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NE",
+   "players": [
+    "Rhamondre Stevenson",
+    "Tommy DeVito"
+   ],
+   "headline": "Injury Report Analysis: QB Tommy DeVito, RB Rhamondre Stevenson questionable for Sunday's game vs. the Jets",
+   "summary": "DeVito (chest) and Stevenson (knee) are officially questionbale after being limited in practice this week.",
+   "published": "2026-12-25T21:05:21Z",
+   "published_at": "2026-12-25T21:05:21Z",
+   "first_seen_at": "2026-12-26T13:39:39+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NE official",
+     "title": "Injury Report Analysis: QB Tommy DeVito, RB Rhamondre Stevenson questionable for Sunday's game vs. the Jets",
+     "url": "https://www.patriots.com/news/injury-report-analysis-qb-tommy-devito-rb-rhamondre-stevenson-questionable-for-sunday-s-game-vs-the-jets"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TEN",
+   "players": [
+    "Carnell Tate"
+   ],
+   "headline": "Quick Hits on the Titans From Friday of Raiders Week",
+   "summary": "-Receiver Carnell Tate has officially been ruled out for Sunday’s game.",
+   "published": "2026-12-25T21:05:12Z",
+   "published_at": "2026-12-25T21:05:12Z",
+   "first_seen_at": "2026-12-26T13:39:40+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "TEN official",
+     "title": "Quick Hits on the Titans From Friday of Raiders Week",
+     "url": "https://www.tennesseetitans.com/news/quick-hits-on-the-titans-from-friday-of-raiders-week-x9035"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Jalen Coker",
+    "Darren Waller"
+   ],
+   "headline": "Three takeaways from Friday, including hope for Jalen Coker and Darren Waller",
+   "summary": "Dave Canales said he's still hopeful they can get the starting wide receiver back for Sunday's game against the Steelers, and he's not counting out veteran tight end Darren Waller, despite his doubtful designation.",
+   "published": "2026-12-25T21:03:12Z",
+   "published_at": "2026-12-25T21:03:12Z",
+   "first_seen_at": "2026-12-26T13:39:36+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "Three takeaways from Friday, including hope for Jalen Coker and Darren Waller",
+     "url": "https://www.panthers.com/news/three-takeaways-from-friday-including-hope-for-jalen-coker-and-darren-waller-jaycee-horn-ikem-ekwonu"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Bijan Robinson",
+    "Drake London"
+   ],
+   "headline": "Falcons injury report: Bijan Robinson, Drake London ruled out vs. Buccaneers",
+   "summary": "The Falcons will be without their standout offensive weapons on Sunday as well as a second-year defender.",
+   "published": "2026-12-25T20:29:19Z",
+   "published_at": "2026-12-25T20:29:19Z",
+   "first_seen_at": "2026-12-26T13:39:36+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ATL official",
+     "title": "Falcons injury report: Bijan Robinson, Drake London ruled out vs. Buccaneers",
+     "url": "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-drake-london-out-buccaneers"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Jalen Coker",
+    "Darren Waller"
+   ],
+   "headline": "Week 16 Friday Injury Report: Pat Jones out, Jalen Coker questionable",
+   "summary": "The Panthers will be without the veteran outside linebacker for the third time in four games. They also listed tight end Darren Waller as doubtful again, and wide receiver Jalen Coker questionable after he missed the last two days of practice.",
+   "published": "2026-12-25T20:24:21Z",
+   "published_at": "2026-12-25T20:24:21Z",
+   "first_seen_at": "2026-12-26T13:39:36+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "Week 16 Friday Injury Report: Pat Jones out, Jalen Coker questionable",
+     "url": "https://www.panthers.com/news/week-16-friday-injury-report-pat-jones-out-jalen-coker-questionable"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Sam Darnold"
+   ],
+   "headline": "Sam Darnold can win back hope, while the Seahawks can close the book on the Rams",
+   "summary": "What a difference three weeks can make, eh? Following the Seattle Seahawks’ disastrous collapse in Santa Clara, it felt like the defending Super Bowl champions were a dead team walking. The NFC West was essentially gone, the playoffs were becoming a pipe dream, and a significant portion of the fanbase was ready to move on […]",
+   "published": "2026-12-25T18:34:30Z",
+   "published_at": "2026-12-25T18:34:30Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Sam Darnold can win back hope, while the Seahawks can close the book on the Rams",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/183270/sam-darnold-can-win-back-hope-while-seahawks-can-close-rams"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Caleb Williams",
+    "Jordan Love"
+   ],
+   "headline": "Packers versus Bears live discussion: Jordan Love takes on Caleb Williams",
+   "summary": "Merry Christmas, everybody. Whether you’re a football or basketball fan, today should be a good day for sports. The day kicks off with the Chicago Bears hosting the Green Bay Packers, in a virtual must-win game for the road team. Entering this game, Green Bay has a 17% chance to make the playoffs. A loss […]",
+   "published": "2026-12-25T18:06:00Z",
+   "published_at": "2026-12-25T18:06:00Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "Packers versus Bears live discussion: Jordan Love takes on Caleb Williams",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-discussion/167758/packers-versus-bears-live-discussion-jordan-love-takes-on-caleb-williams"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "Trevor Lawrence"
+   ],
+   "headline": "Here We Goooo: Cowboys look to overcome strong Jaguars front, contain Trevor Lawrence",
+   "summary": "In this week's Here We Goooo, a dive into how the Cowboys run game will have to match up against the Jaguars' strong defensive line, where Dallas needs to play well defensive and more ahead of Sunday Night Football.",
+   "published": "2026-12-25T17:00:48Z",
+   "published_at": "2026-12-25T17:00:48Z",
+   "first_seen_at": "2026-12-26T13:39:37+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "DAL official",
+     "title": "Here We Goooo: Cowboys look to overcome strong Jaguars front, contain Trevor Lawrence",
+     "url": "https://www.dallascowboys.com/news/here-we-goooo-cowboys-look-to-overcome-strong-jaguars-front-contain-trevor-lawrence"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "Bills vs. Broncos prediction: AFC's top seed on the line in Christmas Day showdown",
+   "summary": "Josh Allen and the Bills look to maintain their grip on the AFC's top seed against Bo Nix and a surging Broncos team on Christmas Day",
+   "published": "2026-12-25T14:28:57Z",
+   "published_at": "2026-12-25T14:28:57Z",
+   "first_seen_at": "2026-12-26T13:39:41+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Bills vs. Broncos prediction: AFC's top seed on the line in Christmas Day showdown",
+     "url": "https://www.cbssports.com/nfl/news/bills-vs-broncos-prediction-odds-where-to-watch-christmas-nfl-schedule"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TB",
+   "players": [
+    "Jalen McMillan"
+   ],
+   "headline": "Performance Preview: Week 14 Luminary – Jalen McMillan, Josiah Trotter or Yaya Diaby?",
+   "summary": "Our pick-to-click style competition has rounded the corner into the final stretch and the prize is still up for grabs…Who can predict which Buc will stand out above the rest on Sunday in Atlanta?",
+   "published": "2026-12-25T14:00:00Z",
+   "published_at": "2026-12-25T14:00:00Z",
+   "first_seen_at": "2026-12-26T13:39:40+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "TB official",
+     "title": "Performance Preview: Week 14 Luminary – Jalen McMillan, Josiah Trotter or Yaya Diaby?",
+     "url": "https://www.buccaneers.com/news/performance-preview-week-14-luminary-jalen-mcmillan-josiah-trotter-yaya-diaby"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BUF",
+   "players": [
+    "Josh Allen"
+   ],
+   "headline": "NFL Week 16 picks, odds: Best best for Christmas, including Josh Allen's revenge game",
+   "summary": "Josh Allen and the Bills look to avenge last year's playoff heartbreak against Denver, while the Seahawks and Rams clash in another Christmas showdown",
+   "published": "2026-12-25T13:57:46Z",
+   "published_at": "2026-12-25T13:57:46Z",
+   "first_seen_at": "2026-12-26T13:39:41+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "NFL Week 16 picks, odds: Best best for Christmas, including Josh Allen's revenge game",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-odds-best-best-christmas"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Bijan Robinson"
+   ],
+   "headline": "Falcons vs. Buccaneers injury report: Bijan Robinson not practicing",
+   "summary": "Greetings, Falcoholics! Week 16 is here as the Atlanta Falcons and Tampa Bay Buccaneers prepare to face off this Sunday, for the second time this season. We have some key injuries we are monitoring, so let’s take a look at the injury reports as of Thursday. The Falcons fit in a practice on the team’s […]",
+   "published": "2026-12-25T13:54:33Z",
+   "published_at": "2026-12-25T13:54:33Z",
+   "first_seen_at": "2026-12-26T13:39:41+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "thefalcoholic.com",
+     "title": "Falcons vs. Buccaneers injury report: Bijan Robinson not practicing",
+     "url": "https://www.thefalcoholic.com/atlanta-falcons-injuries/99820/falcons-vs-buccaneers-injury-report-bijan-robinson-knee-drake-london-concussion"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Jaxson Dart"
+   ],
+   "headline": "Lions vs. Giants 5 Qs preview: J.J. McCarthy is a gunslinger—and New York has to live and die by it",
+   "summary": "After losing Jaxson Dart in Week 2 and swinging a trade for J.J. McCarthy, the 2026 season has been anything but conventional for the New York Giants—yet they’ve somehow clawed their way to the top of the NFC East heading into this Week 16 clash with the Detroit Lions on “Monday Night Football.” We connected […]",
+   "published": "2026-12-25T13:00:00Z",
+   "published_at": "2026-12-25T13:00:00Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "prideofdetroit.com",
+     "title": "Lions vs. Giants 5 Qs preview: J.J. McCarthy is a gunslinger—and New York has to live and die by it",
+     "url": "https://www.prideofdetroit.com/detroit-lions-analysis/186573/detroit-lions-new-york-giants-preview-jj-mccarthy-pass-rush-secondary-injuries"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Jonathon Brooks"
+   ],
+   "headline": "For Jonathon Brooks and those who have walked with him, every step is a journey",
+   "summary": "The Panthers running back won the team's Ed Block Courage Award for his struggle back from injury, and the way he handled it. But he handled it alongside a team of professionals who guided him every step of the way, just as his father did.",
+   "published": "2026-12-25T12:04:25Z",
+   "published_at": "2026-12-25T12:04:25Z",
+   "first_seen_at": "2026-12-26T13:39:36+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "For Jonathon Brooks and those who have walked with him, every step is a journey",
+     "url": "https://www.panthers.com/news/for-jonathon-brooks-and-those-who-have-walked-with-him-every-step-is-a-journey-ed-block-courage-award-father"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Jayden Daniels"
+   ],
+   "headline": "Commanders fans pick Sonny Styles over Jayden Daniels – survey results",
+   "summary": "Who will have the greater NFL career? When we asked Hogs Haven readers, in this week’s Reacts survey, which player will ultimately have the greater NFL career — rookie linebacker Sonny Styles or third-year quarterback Jayden Daniels — the answer was surprisingly one-sided. Visit our partners at FanDuel It would be easy to dismiss a […]",
+   "published": "2026-12-25T12:00:00Z",
+   "published_at": "2026-12-25T12:00:00Z",
+   "first_seen_at": "2026-12-26T13:39:41+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "hogshaven.com",
+     "title": "Commanders fans pick Sonny Styles over Jayden Daniels – survey results",
+     "url": "https://www.hogshaven.com/washington-commanders-discussion/464291/commanders-fans-pick-sonny-styles-over-jayden-daniels-survey-results"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "The 10 best NFL player matchups to watch in Week 16",
+   "summary": "Seahawks receiver Jaxon Smith-Njigba vs. Rams cornerback Trent McDuffie headlines the best NFL player matchups to follow in a loaded Week 16 slate.",
+   "published": "2026-12-25T11:15:00Z",
+   "published_at": "2026-12-25T11:15:00Z",
+   "first_seen_at": "2026-12-26T13:39:33+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "The 10 best NFL player matchups to watch in Week 16",
+     "url": "https://www.pff.com/news/the-10-best-nfl-player-matchups-to-watch-in-week-16-2"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Cam Skattebo"
+   ],
+   "headline": "NY Giants news: J.J. McCarthy, Cam Skattebo, more",
+   "summary": "Good morning, New York Giants fans! Here are the stories you need to know for Christmas Day 2026. All of the key ways J.J. McCarthy is evolving for the Giants — and shedding the ‘bust’ label | New York Post J.J. McCarthy is reading defenses, throwing more changeups and learning that boring can be better. As […]",
+   "published": "2026-12-25T11:00:00Z",
+   "published_at": "2026-12-25T11:00:00Z",
+   "first_seen_at": "2026-12-26T13:39:42+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "bigblueview.com",
+     "title": "NY Giants news: J.J. McCarthy, Cam Skattebo, more",
+     "url": "https://www.bigblueview.com/new-york-giants-news/185299/j-j-mccarthy-evolution-cam-skattebo-more"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "WAS",
+   "players": [
+    "Antonio Williams"
+   ],
+   "headline": "Fantasy Football: Rookie output for every NFC team",
+   "summary": "With the 2026 fantasy football regular season complete, it's an apt time to examine the contributions every team received from rookies. The Commanders lead the way thanks to production from Antonio Williams, while the Lions were among the teams with zero such points.",
+   "published": "2026-12-25T10:00:00Z",
+   "published_at": "2026-12-25T10:00:00Z",
+   "first_seen_at": "2026-12-26T13:39:33+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "Fantasy Football: Rookie output for every NFC team",
+     "url": "https://www.pff.com/news/fantasy-football-rookie-output-for-every-nfc-team"
+    }
+   ]
+  }
+ ],
+ "method": "DETERMINISTIC_FEEDS",
+ "model": "deterministic feed ingest (no model)",
+ "beats": [
+  "Feeds"
+ ],
+ "sources_unique": 49,
+ "outlets_unique": 22,
+ "feeds_generated_at": "2026-12-26T13:39:33+00:00"
+}
