@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:26:45Z",
+  "generated_at": "2026-12-31T18:37:00Z",
   "season": 2026,
   "week": 17,
   "schedule": {
@@ -18,10 +18,10 @@
     ]
   },
   "clocks": {
-    "research_as_of": "2026-12-31T16:26:45Z",
+    "research_as_of": "2026-12-31T18:37:00Z",
     "injuries_as_of": "week 17 PARTIAL · 30 of 32 clubs filed",
-    "roster_as_of": "2026-12-31T07:02:33Z",
-    "schedule_as_of": "2026-12-31T16:15:21Z"
+    "roster_as_of": "2026-12-31T17:02:27Z",
+    "schedule_as_of": "2026-12-31T18:35:20Z"
   },
   "injury_report": {
     "status": "PARTIALLY_FILED",
@@ -3040,7 +3040,7 @@
   },
   "jobs": {
     "status": "PUBLISHED",
-    "effective_at": "2026-12-31T07:01:28Z",
+    "effective_at": "2026-12-31T17:01:04Z",
     "teams": 32,
     "kickers": {
       "ARI": {
@@ -18219,16 +18219,16 @@
     {
       "source": "injuries_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-31T07:01:36Z",
+      "retrieved_at": "2026-12-31T17:01:07Z",
       "status": "OK",
       "rows": 5538
     },
     {
       "source": "depth_charts_2026.parquet",
       "kind": "NFLVERSE_FILE",
-      "retrieved_at": "2026-12-31T07:01:39Z",
+      "retrieved_at": "2026-12-31T17:01:13Z",
       "status": "OK",
-      "rows": 984719
+      "rows": 987197
     },
     {
       "source": "snap_counts_2026.parquet",
