@@ -1,0 +1,1349 @@
+{
+ "date": "2027-01-01",
+ "schema_version": 2,
+ "items": [
+  {
+   "beat": "Feeds",
+   "team": "BAL",
+   "players": [
+    "Derrick Henry"
+   ],
+   "headline": "Derrick Henry's electric 'TNF' performance helps Ravens RB rewrite franchise, NFL record books",
+   "summary": "The numbers say that Henry stands among the greatest running backs of all time.",
+   "published": "2027-01-01T05:31:21Z",
+   "published_at": "2027-01-01T05:31:21Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "Derrick Henry's electric 'TNF' performance helps Ravens RB rewrite franchise, NFL record books",
+     "url": "https://www.cbssports.com/nfl/news/derrick-henry-ravens-tnf-performance-franchise-nfl-record-books"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Joe Burrow"
+   ],
+   "headline": "Joe Burrow, Bengals keep battling, claim AFC North title: TNF winners, losers",
+   "summary": "The Cincinnati Bengals defeated the Baltimore Ravens to win the AFC North. But winners and losers of the \"TNF\" contest go beyond that.",
+   "published": "2027-01-01T05:08:05Z",
+   "published_at": "2027-01-01T05:08:05Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Joe Burrow, Bengals keep battling, claim AFC North title: TNF winners, losers",
+     "url": "https://sports.yahoo.com/nfl/articles/joe-burrow-bengals-keep-battling-050805880.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Joe Burrow",
+    "Ja'Marr Chase"
+   ],
+   "headline": "Thursday Night Football: Bengals clinch AFC North with 37-30 overtime win",
+   "summary": "Ja'Marr Chase caught 12 passes for 185 yards and three TDs, and Joe Burrow threw for 410 yards and four TDs.",
+   "published": "2027-01-01T04:51:43Z",
+   "published_at": "2027-01-01T04:51:43Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Thursday Night Football: Bengals clinch AFC North with 37-30 overtime win",
+     "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-bengals-clinch-045143028.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CLE",
+   "players": [
+    "Shedeur Sanders"
+   ],
+   "headline": "‘Taking Cheap Shots,’ ‘Totally Disrespectful’ — NFL Fans Take Issue With Former Bengals HC Marvin Lewis’ Criticism of Browns QB Shedeur Sanders",
+   "summary": "",
+   "published": "2027-01-01T04:15:53Z",
+   "published_at": "2027-01-01T04:15:53Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Taking Cheap Shots,’ ‘Totally Disrespectful’ — NFL Fans Take Issue With Former Bengals HC Marvin Lewis’ Criticism of Browns QB Shedeur Sanders",
+     "url": "https://www.profootballnetwork.com/shedeur-sanders-marvin-lewis-criticism-fans-browns-react"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Malik Nabers"
+   ],
+   "headline": "Giants using Pro Bowl shutout as extra motivation: ‘Go take the respect’",
+   "summary": "“Respect is earned,” receiver Malik Nabers said, “but sometimes you have to take it.”",
+   "published": "2027-01-01T03:27:21Z",
+   "published_at": "2027-01-01T03:27:21Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Giants using Pro Bowl shutout as extra motivation: ‘Go take the respect’",
+     "url": "https://sports.yahoo.com/nfl/articles/giants-using-pro-bowl-shutout-032721908.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford"
+   ],
+   "headline": "Full practice for Matthew Stafford Thursday",
+   "summary": "Los Angeles Rams QB Matthew Stafford fully practices Thursday",
+   "published": "2027-01-01T03:09:23Z",
+   "published_at": "2027-01-01T03:09:23Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Full practice for Matthew Stafford Thursday",
+     "url": "https://sports.yahoo.com/nfl/articles/full-practice-matthew-stafford-thursday-030923827.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Jaxon Smith-Njigba back at practice Thursday",
+   "summary": "Seattle Seahawks WR Jaxon Smith-Njigba fully practices Thursday",
+   "published": "2027-01-01T02:55:35Z",
+   "published_at": "2027-01-01T02:55:35Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Jaxon Smith-Njigba back at practice Thursday",
+     "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-back-practice-025535248.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Drake London",
+    "Bijan Robinson"
+   ],
+   "headline": "Falcons vs. Saints injury report: Bijan Robinson, Drake London log full practices",
+   "summary": "Happy New Year, Falcoholics! As we enter a new year, we hope that the Falcons will also turn a corner, as on Thursday they were involved in some very embarrassing news on former first-round pick James Pearce Jr., which you can read about that here. With that, we re-focus ourselves on the rest of the […]",
+   "published": "2027-01-01T02:54:52Z",
+   "published_at": "2027-01-01T02:54:52Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Falcons vs. Saints injury report: Bijan Robinson, Drake London log full practices",
+     "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-saints-injury-report-025452131.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "George Pickens"
+   ],
+   "headline": "George Pickens gives two-word answer when asked about relationship with Cowboys coach",
+   "summary": "George Pickens gave a two-word answer when asked about his relationship with Dallas Cowboys head coach Brian Schottenheimer.",
+   "published": "2027-01-01T02:49:29Z",
+   "published_at": "2027-01-01T02:49:29Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "George Pickens gives two-word answer when asked about relationship with Cowboys coach",
+     "url": "https://sports.yahoo.com/nfl/articles/george-pickens-gives-two-word-024929488.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BAL",
+   "players": [
+    "Derrick Henry"
+   ],
+   "headline": "Derrick Henry Sets Ravens Rushing Record",
+   "summary": "Derrick Henry is now the Ravens’ all-time leader in rushing touchdowns.",
+   "published": "2027-01-01T02:33:10Z",
+   "published_at": "2027-01-01T02:33:10Z",
+   "first_seen_at": "2027-01-01T07:32:56+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "BAL official",
+     "title": "Derrick Henry Sets Ravens Rushing Record",
+     "url": "https://www.baltimoreravens.com/news/derrick-henry-sets-ravens-rushing-record"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BAL",
+   "players": [
+    "Derrick Henry"
+   ],
+   "headline": "Derrick Henry passes Jamal Lewis for most rushing TDs in team history",
+   "summary": "Derrick Henry was stopped on fourth down on the Ravens' first drive.",
+   "published": "2027-01-01T02:06:37Z",
+   "published_at": "2027-01-01T02:06:37Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Derrick Henry passes Jamal Lewis for most rushing TDs in team history",
+     "url": "https://sports.yahoo.com/nfl/articles/derrick-henry-passes-jamal-lewis-020637503.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "MIN",
+   "players": [
+    "Carson Wentz"
+   ],
+   "headline": "Vikings Waive QB Carson Wentz",
+   "summary": "The Vikings aren’t rostering four quarterbacks anymore",
+   "published": "2027-01-01T01:49:01Z",
+   "published_at": "2027-01-01T01:49:01Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Vikings Waive QB Carson Wentz",
+     "url": "https://sports.yahoo.com/nfl/articles/vikings-waive-qb-carson-wentz-014901828.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CIN",
+   "players": [
+    "Joe Burrow",
+    "Ja'Marr Chase"
+   ],
+   "headline": "Joe Burrow's TD pass to Ja'Marr Chase gives Bengals 7-0 lead",
+   "summary": "Bengals quarterback Joe Burrow threw for 292 yards and four touchdowns in the first game against the Ravens, with one of those going to Ja'Marr Chase.",
+   "published": "2027-01-01T01:40:41Z",
+   "published_at": "2027-01-01T01:40:41Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "Joe Burrow's TD pass to Ja'Marr Chase gives Bengals 7-0 lead",
+     "url": "https://sports.yahoo.com/nfl/articles/joe-burrows-td-pass-jamarr-014041838.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "George Pickens"
+   ],
+   "headline": "George Pickens breaks media silence after $100K fine, declines to talk about his relationship with Brian Schottenheimer: 'Next question'",
+   "summary": "Pickens showed up for a post-practice media scrum and was asked about his future with the Cowboys, his relationship with team leadership and whether or not he shows up on time to work.",
+   "published": "2027-01-01T01:28:17Z",
+   "published_at": "2027-01-01T01:28:17Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "George Pickens breaks media silence after $100K fine, declines to talk about his relationship with Brian Schottenheimer: 'Next question'",
+     "url": "https://sports.yahoo.com/nfl/breaking-news/article/george-pickens-breaks-media-silence-after-100k-fine-declines-to-talk-about-his-relationship-with-brian-schottenheimer-next-question-013209623.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NE",
+   "players": [
+    "TreVeyon Henderson"
+   ],
+   "headline": "TreVeyon Henderson unable to practice Thursday",
+   "summary": "New England Patriots RB TreVeyon Henderson remains sidelined Thursday",
+   "published": "2027-01-01T01:16:52Z",
+   "published_at": "2027-01-01T01:16:52Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "title": "TreVeyon Henderson unable to practice Thursday",
+     "url": "https://sports.yahoo.com/nfl/articles/treveyon-henderson-unable-practice-thursday-011652633.html"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "KC",
+   "players": [
+    "Travis Kelce",
+    "Patrick Mahomes"
+   ],
+   "headline": "‘All Got Robbed’ — Patrick Mahomes’ Trainer Believes 5 Chiefs Players, Including Travis Kelce, Got Snubbed From Pro Bowl Roster",
+   "summary": "",
+   "published": "2027-01-01T01:08:07Z",
+   "published_at": "2027-01-01T01:08:07Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘All Got Robbed’ — Patrick Mahomes’ Trainer Believes 5 Chiefs Players, Including Travis Kelce, Got Snubbed From Pro Bowl Roster",
+     "url": "https://www.profootballnetwork.com/patrick-mahomes-trainer-travis-kelce-pro-bowl"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Christian McCaffrey"
+   ],
+   "headline": "‘Absolutely Brutal for the 49ers,’ ‘Hope He’s Alright’ — NFL Fans React as Christian McCaffrey Faces Week 17 Uncertainty Due to Health Issue",
+   "summary": "",
+   "published": "2027-01-01T00:46:23Z",
+   "published_at": "2027-01-01T00:46:23Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Absolutely Brutal for the 49ers,’ ‘Hope He’s Alright’ — NFL Fans React as Christian McCaffrey Faces Week 17 Uncertainty Due to Health Issue",
+     "url": "https://www.profootballnetwork.com/christian-mccaffrey-49ers-health-issue"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "Seahawks Mailbag: Jaxon Smith-Njigba's Growing MVP Case, Seattle's Big Pro Bowl Snub & More",
+   "summary": "You had Seahawks questions; we have answers.",
+   "published": "2027-01-01T00:31:20Z",
+   "published_at": "2027-01-01T00:31:20Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "SEA official",
+     "title": "Seahawks Mailbag: Jaxon Smith-Njigba's Growing MVP Case, Seattle's Big Pro Bowl Snub & More",
+     "url": "https://www.seahawks.com/news/seahawks-mailbag-jaxon-smith-njigba-s-growing-mvp-case-seattle-s-big-pro-bowl-snub-more"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Zach Charbonnet"
+   ],
+   "headline": "Seahawks-Panthers injury update: Josh Jobe downgraded in Thursday practice",
+   "summary": "The Seattle Seahawks’ penultimate practice for Week 17 against the Carolina Panthers is a promising one for the running back room, as it looks like Zach Charbonnet will be available for Sunday’s pivotal contest. Charbonnet has been a full participant in practice in back-to-back days, putting him closer to being ready to return from the […]",
+   "published": "2027-01-01T00:27:41Z",
+   "published_at": "2027-01-01T00:27:41Z",
+   "first_seen_at": "2027-01-01T07:33:01+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Seahawks-Panthers injury update: Josh Jobe downgraded in Thursday practice",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183766/seahawks-panthers-injury-update-josh-jobe-downgraded-thursday-practice"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BAL",
+   "players": [
+    "Lamar Jackson"
+   ],
+   "headline": "What Happened to Lamar Jackson, and Has He Played His Final Game for the Ravens? Why the Star QB Is Out for TNF vs. Bengals in Week 17",
+   "summary": "",
+   "published": "2027-01-01T00:27:08Z",
+   "published_at": "2027-01-01T00:27:08Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "What Happened to Lamar Jackson, and Has He Played His Final Game for the Ravens? Why the Star QB Is Out for TNF vs. Bengals in Week 17",
+     "url": "https://www.profootballnetwork.com/what-happened-lamar-jackson-ravens-out-tnf-bengals-week-17-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BAL",
+   "players": [
+    "Adam Randall"
+   ],
+   "headline": "Adam Randall, Bilhal Kone Set to Make NFL Debuts vs. Bengals",
+   "summary": "Ravens defensive linemen Aeneas Peebles and Rayshaun Benny are both inactive.",
+   "published": "2027-01-01T00:02:20Z",
+   "published_at": "2027-01-01T00:02:20Z",
+   "first_seen_at": "2027-01-01T07:32:56+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "BAL official",
+     "title": "Adam Randall, Bilhal Kone Set to Make NFL Debuts vs. Bengals",
+     "url": "https://www.baltimoreravens.com/news/ravens-bengals-inactives-adam-randall-bilhal-kone-debut-secondary-kyle-hamilton-marlon-humphrey-chidobe-awuzie-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "George Pickens"
+   ],
+   "headline": "‘It Was Nice While It Lasted,’ ‘He Gone’ — Cowboys Fans Have Their Say After George Pickens’ Cryptic Response on Future in Dallas",
+   "summary": "",
+   "published": "2027-01-01T00:00:23Z",
+   "published_at": "2027-01-01T00:00:23Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘It Was Nice While It Lasted,’ ‘He Gone’ — Cowboys Fans Have Their Say After George Pickens’ Cryptic Response on Future in Dallas",
+     "url": "https://www.profootballnetwork.com/george-pickens-cowboys-future-fans-react"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Darren Waller"
+   ],
+   "headline": "Week 17 Thursday Injury Report: Darren Waller held out on Thursday",
+   "summary": "The Panthers were without guard Damien Lewis again, and there were some limited participants, but most of the key performers were on the field Thursday for the final practice of 2026.",
+   "published": "2026-12-31T23:45:06Z",
+   "published_at": "2026-12-31T23:45:06Z",
+   "first_seen_at": "2027-01-01T07:32:56+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "Week 17 Thursday Injury Report: Darren Waller held out on Thursday",
+     "url": "https://www.panthers.com/news/week-17-thursday-injury-report-darren-waller-held-out-on-thursday"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Christian McCaffrey"
+   ],
+   "headline": "49ers' Christian McCaffrey expected to miss Week 17 game against Eagles with kidney issue, per report",
+   "summary": "McCaffrey did not practice on Thursday because of the kidney problem",
+   "published": "2026-12-31T23:38:32Z",
+   "published_at": "2026-12-31T23:38:32Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "49ers' Christian McCaffrey expected to miss Week 17 game against Eagles with kidney issue, per report",
+     "url": "https://www.cbssports.com/nfl/news/49ers-christian-mccaffrey-to-miss-week-17-game-kidney-issue"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "George Pickens"
+   ],
+   "headline": "‘He Hates Him,’ ‘It Is So Embarrassing’ — NFL Fans React As George Pickens Refuses To Talk About Relationship With Cowboys HC Brian Schottenheimer",
+   "summary": "",
+   "published": "2026-12-31T23:37:58Z",
+   "published_at": "2026-12-31T23:37:58Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘He Hates Him,’ ‘It Is So Embarrassing’ — NFL Fans React As George Pickens Refuses To Talk About Relationship With Cowboys HC Brian Schottenheimer",
+     "url": "https://www.profootballnetwork.com/george-pickens-brian-schottenheimer-fans"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Christian McCaffrey",
+    "Mike Evans"
+   ],
+   "headline": "Christian McCaffrey misses practice with ‘kidney issue’; a defensive starter pops up on the injury report",
+   "summary": "There were a few changes to the San Francisco 49ers injury report. After missing Wednesday with their typical rest days, Keenan Allen, Fred Warner, and Trent Williams all returned to practice. Safety Ji’Ayir Brown (groin), right guard Dominick Puni (knee), EDGE Mykel Williams (concussion), and wide receivers Deebo Samuel (shoulder) and Mike Evans (Achilles) missed […]",
+   "published": "2026-12-31T23:20:56Z",
+   "published_at": "2026-12-31T23:20:56Z",
+   "first_seen_at": "2027-01-01T07:33:01+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ninersnation.com",
+     "title": "Christian McCaffrey misses practice with ‘kidney issue’; a defensive starter pops up on the injury report",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/168003/christian-mccaffrey-misses-practice-with-a-new-injury-a-defensive-starter-pops-up-on-the-injury-report"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "George Pickens"
+   ],
+   "headline": "George Pickens' Cowboys future remains murky after contentious interview about benchings, behavior",
+   "summary": "After weeks of avoiding reporters, Pickens returned to the microphone with sharp responses, evasive answers and little interest in addressing the controversies surrounding him",
+   "published": "2026-12-31T23:15:04Z",
+   "published_at": "2026-12-31T23:15:04Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "George Pickens' Cowboys future remains murky after contentious interview about benchings, behavior",
+     "url": "https://www.cbssports.com/nfl/news/george-pickens-cowboys-future-2026-interview"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Jared Goff"
+   ],
+   "headline": "‘I Wish I Could Root for Him More Often’ — Jared Goff Makes Feelings Clear on Relationship With Ben Johnson Ahead of Lions-Bears Matchup",
+   "summary": "",
+   "published": "2026-12-31T23:13:27Z",
+   "published_at": "2026-12-31T23:13:27Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘I Wish I Could Root for Him More Often’ — Jared Goff Makes Feelings Clear on Relationship With Ben Johnson Ahead of Lions-Bears Matchup",
+     "url": "https://www.profootballnetwork.com/jared-goff-ben-johnson-lions-bears"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYJ",
+   "players": [
+    "Geno Smith",
+    "Cade Klubnik"
+   ],
+   "headline": "Jets-Vikings Game Preview | Fight Fire with Fire",
+   "summary": "Geno Smith or Cade Klubnik to Start at QB; Kirk Cousins Returns with the ‘Vikes",
+   "published": "2026-12-31T23:08:56Z",
+   "published_at": "2026-12-31T23:08:56Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NYJ official",
+     "title": "Jets-Vikings Game Preview | Fight Fire with Fire",
+     "url": "https://www.newyorkjets.com/news/jets-vikings-game-preview-fight-fire-with-fire"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Cam Skattebo"
+   ],
+   "headline": "‘I Think John Harbaugh Has Reached His Lifetime Limit of Dealing With Cam Skattebo’ — NFL Insider Reacts to Giants HC’s Viral Exchange With RB",
+   "summary": "",
+   "published": "2026-12-31T22:55:26Z",
+   "published_at": "2026-12-31T22:55:26Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘I Think John Harbaugh Has Reached His Lifetime Limit of Dealing With Cam Skattebo’ — NFL Insider Reacts to Giants HC’s Viral Exchange With RB",
+     "url": "https://www.profootballnetwork.com/mike-florio-john-harbaugh-cam-skattebo"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Chuba Hubbard"
+   ],
+   "headline": "Others disappointed for Chuba Hubbard, who has bigger goals than Pro Bowl",
+   "summary": "The Panthers running back, who is second in the league in yards from scrimmage and touchdowns, was not named to the Pro Bowl. That surprised and angered teammates, but Hubbard said he has other things on his mind heading into this week's game against Seattle.",
+   "published": "2026-12-31T22:18:59Z",
+   "published_at": "2026-12-31T22:18:59Z",
+   "first_seen_at": "2027-01-01T07:32:56+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CAR official",
+     "title": "Others disappointed for Chuba Hubbard, who has bigger goals than Pro Bowl",
+     "url": "https://www.panthers.com/news/others-disappointed-for-chuba-hubbard-who-has-bigger-goals-than-pro-bowl"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CAR",
+   "players": [
+    "Chuba Hubbard"
+   ],
+   "headline": "‘Never Seen Anything Like This,’ ‘An All-Time Whiff’ — Colin Cowherd Reacts to Panthers Stars Chuba Hubbard, Tetairoa McMillan’s Pro Bowl Snubs",
+   "summary": "",
+   "published": "2026-12-31T22:17:11Z",
+   "published_at": "2026-12-31T22:17:11Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Never Seen Anything Like This,’ ‘An All-Time Whiff’ — Colin Cowherd Reacts to Panthers Stars Chuba Hubbard, Tetairoa McMillan’s Pro Bowl Snubs",
+     "url": "https://www.profootballnetwork.com/chuba-hubbard-tetairoa-mcmillan-pro-bowl-snubs"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "CeeDee Lamb",
+    "George Pickens",
+    "Dak Prescott"
+   ],
+   "headline": "Dak Prescott on Pro Bowl teammates, George Pickens, Giants rematch & more",
+   "summary": "Cowboys QB Dak Prescott discussed his offensive teammates CeeDee Lamb and Cooper Beebe earning a Pro Bowl nod, George Pickens, and Sunday's upcoming rematch against the New York Giants.",
+   "published": "2026-12-31T22:07:21Z",
+   "published_at": "2026-12-31T22:07:21Z",
+   "first_seen_at": "2027-01-01T07:32:56+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "DAL official",
+     "title": "Dak Prescott on Pro Bowl teammates, George Pickens, Giants rematch & more",
+     "url": "https://www.dallascowboys.com/news/dak-prescott-on-pro-bowl-teammates-george-pickens-giants-rematch-more"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Jared Goff"
+   ],
+   "headline": "NOTEBOOK: How Lions' defense is 'totally different' heading into Bears rematch",
+   "summary": "Tim Twentyman covers all the Detroit Lions news of the day including a veteran presence on defense, quarterback Jared Goff vs. the blitz and more.",
+   "published": "2026-12-31T21:57:42Z",
+   "published_at": "2026-12-31T21:57:42Z",
+   "first_seen_at": "2027-01-01T07:32:56+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "DET official",
+     "title": "NOTEBOOK: How Lions' defense is 'totally different' heading into Bears rematch",
+     "url": "https://www.detroitlions.com/news/notebook-how-lions-defense-is-totally-different-heading-into-bears-rematch-wonnum-clark-white"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "CHI",
+   "players": [
+    "Rome Odunze"
+   ],
+   "headline": "Bears WR Rome Odunze honored as 2026 Jeff Dickerson Good Guy Award recipient",
+   "summary": "Receiver Rome Odunze on Thursday was presented with the 2026 Jeff Dickerson Good Guy Award by the Chicago chapter of the Pro Football Writers of America.",
+   "published": "2026-12-31T21:56:13Z",
+   "published_at": "2026-12-31T21:56:13Z",
+   "first_seen_at": "2027-01-01T07:32:56+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "CHI official",
+     "title": "Bears WR Rome Odunze honored as 2026 Jeff Dickerson Good Guy Award recipient",
+     "url": "https://www.chicagobears.com/news/bears-wr-rome-odunze-honored-as-2026-jeff-dickerson-good-guy-award-recipient"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Jameis Winston"
+   ],
+   "headline": "‘Are You Better Off Waiting for Another Bo Nix Situation?’ — Mike Florio Speculates About Aaron Rodgers’ Future As Giants Rely on Jameis Winston",
+   "summary": "",
+   "published": "2026-12-31T21:42:19Z",
+   "published_at": "2026-12-31T21:42:19Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "profootballnetwork.com",
+     "title": "‘Are You Better Off Waiting for Another Bo Nix Situation?’ — Mike Florio Speculates About Aaron Rodgers’ Future As Giants Rely on Jameis Winston",
+     "url": "https://www.profootballnetwork.com/mike-florio-aaron-rodgers-giants-jameis-winston"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DAL",
+   "players": [
+    "George Pickens"
+   ],
+   "headline": "George Pickens breaks silence going into final matchup vs. Giants",
+   "summary": "After weeks of mostly radio silence, George Pickens addressed media on New Year's Eve, speaking on the upcoming matchup vs. the Giants and the headlines surrounding him.",
+   "published": "2026-12-31T21:24:01Z",
+   "published_at": "2026-12-31T21:24:01Z",
+   "first_seen_at": "2027-01-01T07:32:56+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "DAL official",
+     "title": "George Pickens breaks silence going into final matchup vs. Giants",
+     "url": "https://www.dallascowboys.com/news/george-pickens-breaks-silence-going-into-final-matchup-vs-giants"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYJ",
+   "players": [
+    "Geno Smith"
+   ],
+   "headline": "Jets Injury Report | Week 17 vs. Vikings- Thursday",
+   "summary": "QB Geno Smith (Knee) Limited on Thursday",
+   "published": "2026-12-31T21:00:00Z",
+   "published_at": "2026-12-31T21:00:00Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NYJ official",
+     "title": "Jets Injury Report | Week 17 vs. Vikings- Thursday",
+     "url": "https://www.newyorkjets.com/news/jets-injury-report-week-17-vs-vikings-thursday-12-31-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Drake London"
+   ],
+   "headline": "Falcons injury report: Drake London returns to full participation",
+   "summary": "London is in concussion protocol.",
+   "published": "2026-12-31T20:44:41Z",
+   "published_at": "2026-12-31T20:44:41Z",
+   "first_seen_at": "2027-01-01T07:32:55+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ATL official",
+     "title": "Falcons injury report: Drake London returns to full participation",
+     "url": "https://www.atlantafalcons.com/news/falcons-injury-report-drake-london-returns-to-full-participation"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Carson Wentz",
+    "Jameis Winston",
+    "J.J. McCarthy"
+   ],
+   "headline": "QB Carson Wentz waived by Vikings — should the NY Giants claim him?",
+   "summary": "The New York Giants are scrambling for quarterback depth going into their final two games of the season, where they can clinch their first NFC East title since 2011. J.J. McCarthy fractured his thumb in Week 16 against the Detroit Lions, and he won’t play in the fiunal two regular-season game This has Jameis Winston […]",
+   "published": "2026-12-31T19:41:19Z",
+   "published_at": "2026-12-31T19:41:19Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "bigblueview.com",
+     "title": "QB Carson Wentz waived by Vikings — should the NY Giants claim him?",
+     "url": "https://www.bigblueview.com/new-york-giants-roster/186225/qb-carson-wentz-waived-vikings-giants-potential-claim"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "MIN",
+   "players": [
+    "Carson Wentz"
+   ],
+   "headline": "Vikings Waive QB Carson Wentz",
+   "summary": "",
+   "published": "2026-12-31T18:50:02Z",
+   "published_at": "2026-12-31T18:50:02Z",
+   "first_seen_at": "2027-01-01T07:32:57+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "MIN official",
+     "title": "Vikings Waive QB Carson Wentz",
+     "url": "https://www.vikings.com/news/carson-wentz-quarterback-waived-roster-move"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Matthew Stafford",
+    "Davante Adams"
+   ],
+   "headline": "Why pretend that Davante Adams will be back in 2027?",
+   "summary": "Under no circumstances should Davante Adams return to the Los Angeles Rams for the 2027 season. In fact, the Rams probably moved on from Adams a year too late. The same can be said of other aging stars like Matthew Stafford, Kevin Dotson, and Tyler Higbee. Los Angeles is battling to stay above .500 mainly […]",
+   "published": "2026-12-31T18:08:14Z",
+   "published_at": "2026-12-31T18:08:14Z",
+   "first_seen_at": "2027-01-01T07:33:01+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Why pretend that Davante Adams will be back in 2027?",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-free-agency/158840/davante-adams-free-agency-rams-2027"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "TB",
+   "players": [
+    "Davante Adams",
+    "Puka Nacua"
+   ],
+   "headline": "Explosive Plays and Early Momentum | Rams-Bucs Tale of the Tape",
+   "summary": "With Puka Nacua and Davante Adams out, the Rams have not produced nearly as many downfield passing plays as they did last year, and Tampa Bay's defense has been strong in that area",
+   "published": "2026-12-31T18:00:00Z",
+   "published_at": "2026-12-31T18:00:00Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "TB official",
+     "title": "Explosive Plays and Early Momentum | Rams-Bucs Tale of the Tape",
+     "url": "https://www.buccaneers.com/news/explosive-plays-early-momentum-rams-bucs-tale-of-the-tape"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SF",
+   "players": [
+    "Brock Purdy"
+   ],
+   "headline": "NFL on CBS breaks nearly 20-year-old record: Chiefs-49ers game becomes most-watched Sunday game in NFL history",
+   "summary": "More than 34 million viewers tuned in to see Kansas City's defense shut down Brock Purdy, eclipsing a regular-season benchmark set by the Patriots and Cowboys in 2007",
+   "published": "2026-12-31T17:23:03Z",
+   "published_at": "2026-12-31T17:23:03Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cbssports.com",
+     "title": "NFL on CBS breaks nearly 20-year-old record: Chiefs-49ers game becomes most-watched Sunday game in NFL history",
+     "url": "https://www.cbssports.com/nfl/news/cbs-breaks-nearly-20-year-old-record-chiefs-49ers-most-watched-sunday-game-history"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYJ",
+   "players": [
+    "Cade Klubnik"
+   ],
+   "headline": "Jets QB Cade Klubnik Named Pepsi NFL Rookie of the Week",
+   "summary": "Klubnik was 18-of-27 Passing for 260 Yards and 2 TDs Against Patriots",
+   "published": "2026-12-31T16:05:49Z",
+   "published_at": "2026-12-31T16:05:49Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NYJ official",
+     "title": "Jets QB Cade Klubnik Named Pepsi NFL Rookie of the Week",
+     "url": "https://www.newyorkjets.com/news/cade-klubnik-named-nfl-pepsi-rookie-of-the-week-12-31-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LA",
+   "players": [
+    "Ty Simpson"
+   ],
+   "headline": "Ty Simpson says he’s ready, what else do you need to hear?",
+   "summary": "Ty Simpson says he’s ready to go for the Los Angeles Rams, and Sean McVay expressed confidence that Simpson is ready for an increased roll. The Rams say Simpson is ready, and they’ll have to hope the rookie is ready as his roll on the team just leveled up with Stetson Bennett being suspended two […]",
+   "published": "2026-12-31T14:52:07Z",
+   "published_at": "2026-12-31T14:52:07Z",
+   "first_seen_at": "2027-01-01T07:33:01+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "turfshowtimes.com",
+     "title": "Ty Simpson says he’s ready, what else do you need to hear?",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-news/158825/rams-simpson-bennett-stafford-mcvay-playoffs"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ATL",
+   "players": [
+    "Bijan Robinson"
+   ],
+   "headline": "Bijan Robinson, Chris Lindstrom are 2026 Pro Bowlers",
+   "summary": "The Atlanta Falcons have had a tough year, to put it mildly, and thus are only sending a couple of players to the Pro Bowl. They’re probably the players you expect. Bijan Robinson and Chris Lindstrom were both selected to the Pro Bowl. It’s Bijan’s third straight year and Lindstrom’s fifth straight season with the […]",
+   "published": "2026-12-31T14:37:38Z",
+   "published_at": "2026-12-31T14:37:38Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "thefalcoholic.com",
+     "title": "Bijan Robinson, Chris Lindstrom are 2026 Pro Bowlers",
+     "url": "https://www.thefalcoholic.com/atlanta-falcons-news/100057/bijan-robinson-chris-lindstrom-are-2026-pro-bowlers"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Sam Darnold"
+   ],
+   "headline": "Seahawks News: Five Seahawks make initial Pro Bowl roster",
+   "summary": "In Today’s Links: Sam Darnold and his improvements are being recognized, who will be the Seattle Seahawks’ QB1 next season, how our squad can take advantage of the Carolina Panthers, a mock draft, the playoff picture, and more. Tho a few prominent names were left of the Pro Bowl roster, most of our boys are […]",
+   "published": "2026-12-31T14:26:36Z",
+   "published_at": "2026-12-31T14:26:36Z",
+   "first_seen_at": "2027-01-01T07:33:01+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "fieldgulls.com",
+     "title": "Seahawks News: Five Seahawks make initial Pro Bowl roster",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-news/183703/seahawks-news-five-seahawks-make-initial-pro-bowl-roster"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NO",
+   "players": [
+    "Chris Olave"
+   ],
+   "headline": "Morning Break: Saints teammates recognize Chris Olave, Chase Young joins Pro Bowl roster",
+   "summary": "A collection of headlines and news about the Saints and the NFL for Thursday, December 31",
+   "published": "2026-12-31T14:25:24Z",
+   "published_at": "2026-12-31T14:25:24Z",
+   "first_seen_at": "2027-01-01T07:32:57+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NO official",
+     "title": "Morning Break: Saints teammates recognize Chris Olave, Chase Young joins Pro Bowl roster",
+     "url": "https://www.neworleanssaints.com/news/morning-break-saints-recognize-chris-olave-announce-roster-moves-new-orleans-news-headlines-12-31-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "SEA",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ],
+   "headline": "The 10 best NFL player matchups to watch in Week 17",
+   "summary": "Seahawks receiver Jaxon Smith-Njigba vs. Panthers cornerback Mike Jackson headlines the 10 best NFL player matchups to follow in Week 17.",
+   "published": "2026-12-31T14:14:32Z",
+   "published_at": "2026-12-31T14:14:32Z",
+   "first_seen_at": "2027-01-01T07:32:55+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "The 10 best NFL player matchups to watch in Week 17",
+     "url": "https://www.pff.com/news/the-10-best-nfl-player-matchups-to-watch-in-week-17-2"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "IND",
+   "players": [
+    "Jonathan Taylor"
+   ],
+   "headline": "How Jonathan Taylor's impact on Colts goes beyond Pro Bowl selection",
+   "summary": "Taylor on Wednesday was named to his fourth Pro Bowl, but the Colts opted to keep him in Indianapolis earlier this season for more than his on-field production.",
+   "published": "2026-12-31T13:11:52Z",
+   "published_at": "2026-12-31T13:11:52Z",
+   "first_seen_at": "2027-01-01T07:32:57+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "IND official",
+     "title": "How Jonathan Taylor's impact on Colts goes beyond Pro Bowl selection",
+     "url": "https://www.colts.com/news/how-jonathan-taylor-s-impact-on-colts-goes-beyond-pro-bowl-selection"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYJ",
+   "players": [
+    "Geno Smith",
+    "Garrett Wilson"
+   ],
+   "headline": "Garrett Wilson on a Never-Ending Pursuit of Perfection",
+   "summary": "Geno Smith: 'I Don’t Think Anyone Should Take Him for Granted'",
+   "published": "2026-12-31T13:10:00Z",
+   "published_at": "2026-12-31T13:10:00Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NYJ official",
+     "title": "Garrett Wilson on a Never-Ending Pursuit of Perfection",
+     "url": "https://www.newyorkjets.com/news/garrett-wilson-on-jets-never-ending-pursuit-of-perfection-12-31-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYJ",
+   "players": [
+    "Omar Cooper Jr."
+   ],
+   "headline": "Stock Report | Jets Getting the Better of Rivals in Rematches",
+   "summary": "Rookie WR Omar Cooper Jr. Showing Impact with Stretch of Good Health",
+   "published": "2026-12-31T13:10:00Z",
+   "published_at": "2026-12-31T13:10:00Z",
+   "first_seen_at": "2027-01-01T07:32:58+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "NYJ official",
+     "title": "Stock Report | Jets Getting the Better of Rivals in Rematches",
+     "url": "https://www.newyorkjets.com/news/stock-report-aaron-glenn-jets-getting-the-better-of-rivals-in-rematches-12-31-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "NYG",
+   "players": [
+    "Cam Skattebo"
+   ],
+   "headline": "NY Giants coach John Harbaugh ‘offended’ by idea Cam Skattebo was benched",
+   "summary": "New York Giants head coach John Harbaugh said on Tuesday he was offended by the idea that he benched running back Cam Skattebo in the second half of Monday’s game against the Detroit Lions because of a sideline interaction between the two that was caught on camera. “Complete BS.” “Insulting.” “Offended.” Those were all words […]",
+   "published": "2026-12-31T13:04:07Z",
+   "published_at": "2026-12-31T13:04:07Z",
+   "first_seen_at": "2027-01-01T07:33:00+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "bigblueview.com",
+     "title": "NY Giants coach John Harbaugh ‘offended’ by idea Cam Skattebo was benched",
+     "url": "https://www.bigblueview.com/new-york-giants-news/186157/john-harbaugh-offended-cam-skattebo-argument-nenching-complete-bs"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "BAL",
+   "players": [
+    "Lamar Jackson"
+   ],
+   "headline": "Bengals vs. Ravens odds, expert picks, and our prediction for Week 17 matchup",
+   "summary": "The Cincinnati Bengals are hosting the Baltimore Ravens for Thursday Night Football, which also happens to be on New Year’s Eve. The Ravens will be down a lot of the bigger names we are used to seeing. Lamar Jackson doesn’t look like he will even return this season, as Baltimore has been eliminated from playoff […]",
+   "published": "2026-12-31T12:05:00Z",
+   "published_at": "2026-12-31T12:05:00Z",
+   "first_seen_at": "2027-01-01T07:33:01+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "cincyjungle.com",
+     "title": "Bengals vs. Ravens odds, expert picks, and our prediction for Week 17 matchup",
+     "url": "https://www.cincyjungle.com/cincinnati-bengals-odds/210287/bengals-vs-ravens-predictions-week-17-picks"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "LAR",
+   "players": [
+    "Blake Corum"
+   ],
+   "headline": "Fantasy Football: Players with strong grades but disappointing fantasy seasons",
+   "summary": "Rams running back Blake Corum is among the players who graded near the top of their 2026 positional ranks but failed to convert that success into fantasy scoring.",
+   "published": "2026-12-31T11:00:00Z",
+   "published_at": "2026-12-31T11:00:00Z",
+   "first_seen_at": "2027-01-01T07:32:55+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "Fantasy Football: Players with strong grades but disappointing fantasy seasons",
+     "url": "https://www.pff.com/news/fantasy-football-players-with-strong-grades-but-disappointing-fantasy-seasons"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "DET",
+   "players": [
+    "Jahmyr Gibbs"
+   ],
+   "headline": "How Jahmyr Gibbs has emerged as a legitimate NFL MVP candidate in 2026",
+   "summary": "Detroit Lions running back Jahmyr Gibbs is generating legitimate MVP buzz in 2026. His historic PFF overall grade, unrivaled tackle-breaking ability and elite receiving production have him on course for one of the greatest running back seasons of the past two decades.",
+   "published": "2026-12-31T10:45:00Z",
+   "published_at": "2026-12-31T10:45:00Z",
+   "first_seen_at": "2027-01-01T07:32:55+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "How Jahmyr Gibbs has emerged as a legitimate NFL MVP candidate in 2026",
+     "url": "https://www.pff.com/news/nfl-jahmyr-gibbs-detroit-lions-mvp-historic-season-2026"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "MIA",
+   "players": [
+    "Caleb Douglas"
+   ],
+   "headline": "NFL rookie rankings: Highest-graded players after Week 16",
+   "summary": "Washington Commanders linebacker Sonny Styles overtakes Emmanuel McNeil-Warren atop PFF's 2026 NFL rookie rankings, while Miami Dolphins wide receiver Caleb Douglas climbs into the top five after a career-best performance.",
+   "published": "2026-12-31T10:30:00Z",
+   "published_at": "2026-12-31T10:30:00Z",
+   "first_seen_at": "2027-01-01T07:32:55+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "NFL rookie rankings: Highest-graded players after Week 16",
+     "url": "https://www.pff.com/news/nfl-rookie-rankings"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": null,
+   "players": [
+    "Javonte Williams",
+    "Malik Nabers",
+    "Bryce Young"
+   ],
+   "headline": "Fantasy Football Week 17: Start ’em, sit ’em",
+   "summary": "Both Javonte Williams and Malik Nabers are smart plays for fantasy football championship weekend with the Giants taking on the Cowboys, while Bryce Young owners should operate with caution as the Panthers meet the Seahawks.",
+   "published": "2026-12-31T10:00:00Z",
+   "published_at": "2026-12-31T10:00:00Z",
+   "first_seen_at": "2027-01-01T07:32:55+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "PFF",
+     "title": "Fantasy Football Week 17: Start ’em, sit ’em",
+     "url": "https://www.pff.com/news/fantasy-football-week-17-start-em-sit-em"
+    }
+   ]
+  },
+  {
+   "beat": "Feeds",
+   "team": "ARI",
+   "players": [
+    "Trey McBride"
+   ],
+   "headline": "Trey McBride, Budda Baker Again Named To Pro Bowl",
+   "summary": "Cardinals get two representatives for updated honor",
+   "published": "2026-12-31T03:00:38Z",
+   "published_at": "2026-12-31T03:00:38Z",
+   "first_seen_at": "2027-01-01T07:32:55+00:00",
+   "source_type": "RSS",
+   "method": "DETERMINISTIC_FEEDS",
+   "schema_version": 2,
+   "sources": [
+    {
+     "outlet": "ARI official",
+     "title": "Trey McBride, Budda Baker Again Named To Pro Bowl",
+     "url": "https://www.azcardinals.com/news/trey-mcbride-budda-baker-again-named-to-pro-bowl-2026-cardinals"
+    }
+   ]
+  }
+ ],
+ "method": "DETERMINISTIC_FEEDS",
+ "model": "deterministic feed ingest (no model)",
+ "beats": [
+  "Feeds"
+ ],
+ "sources_unique": 48,
+ "outlets_unique": 23,
+ "feeds_generated_at": "2027-01-01T07:32:54+00:00"
+}
